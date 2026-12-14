@@ -8060,7 +8060,7 @@ var STOCKS_DATABASE = {
     "name": "AEON Thana Sinsap (Thailand) Public Company Limited",
     "business_summary": "AEON Thana Sinsap (Thailand) Public Company Limited provides various retail finance services in Thailand and internationally. It operates through Retail Finance Services and Other Business segments. The company offers credit cards, hire purchase, personal loans, and other services; and debt collection and insurance brokerage services, as well as microfinance services. In addition, it engages in non-life and life insurance brokerage services; retail finance business; securitization projects; and non-performing assets management business. The company was founded in 1992 and is headquartered in Bangkok, Thailand.",
     "current_price": 89.5,
-    "pe_ratio": 7.55,
+    "pe_ratio": 7.51,
     "dividend_yield": 6.7,
     "high_1m": 90.25,
     "low_1m": 88.25,
@@ -23233,7 +23233,7 @@ var STOCKS_DATABASE = {
     "name": "Airports of Thailand Public Company Limited",
     "business_summary": "Airports of Thailand Public Company Limited, together with its subsidiaries, engages in the airport business in Thailand. The company engages in airport management, hotel business, ground service business, security business, and management of perishable goods projects. It operates six international airports, including Suvarnabhumi Airport, Don Mueang International Airport, Chiang Mai International Airport, Hat Yai International Airport, Phuket International Airport and Mae Fah Luang - Chiang Rai International Airport. The company is involved in the hotel and restaurant business; and operation and management of the project on perishable goods at Suvarnabhumi Airport. In addition, it offers ground equipment, security services, and manages projects, as well as ground, warehouse, and cleaning services. Airports of Thailand Public Company Limited was founded in 1979 and is headquartered in Bangkok, Thailand.",
     "current_price": 52.25,
-    "pe_ratio": 39.58,
+    "pe_ratio": 38.7,
     "dividend_yield": 1.55,
     "high_1m": 61.34,
     "low_1m": 51.75,
@@ -34591,7 +34591,7 @@ var STOCKS_DATABASE = {
     "name": "Assetwise Public Company Limited",
     "business_summary": "Assetwise Public Company Limited engages in property development and other real estate activities in Thailand. The company develops condominiums, and horizontal residential properties, including single houses, townhomes, and home offices. It also engages in real estate development leasing; and real estate consignment and lease agency activities. The company is involved in investment in digital assets and technology; health beauty; and entertainment businesses. Assetwise Public Company Limited was incorporated in 2005 and is based in Bangkok, Thailand.",
     "current_price": 7.42,
-    "pe_ratio": 4.5,
+    "pe_ratio": 4.55,
     "dividend_yield": 6.74,
     "high_1m": 7.6,
     "low_1m": 7.12,
@@ -43891,7 +43891,7 @@ var STOCKS_DATABASE = {
     "name": "Bangkok Bank Public Company Limited",
     "business_summary": "Bangkok Bank Public Company Limited provides various commercial banking products and services in Thailand and internationally. It operates through Domestic Banking, International Banking, Investment Banking, and Others segments. The company provides various personal banking products and services, including savings, current, fixed deposit, foreign currency deposit, securities trading, and other accounts; home and personal loans, as well as loans for pensioners; mutual funds; bonds and debentures; life and non-life bancassurance products; payment, funds transfer, currency exchange and foreign instrument, and SMS services; debit, credit, travel, and prepaid cards; and internet and mobile banking, ATM, and other services. It also offers business banking products and services comprising operating accounts; e-bank confirmation on blockchain, loans for SMEs, and electronic guarantee services, as well as online payments for buyers/dealers; securities services, such as custodian, mutual fund supervisor, provident fund registrar, securities registrar, and debenture holders' representative services; payment, collection, liquid management, and merchant services; digital banking services; and commercial cards. In addition, the company provides trade finance, remittances, export and import, project, corporate finance, electronic, capital market, project and structured finance, and financial advisory services, as well as business property insurance, and FX and interest rate risk management services. Further, it offers fund management, securities, and assets management services. The company was founded in 1944 and is headquartered in Bangkok, Thailand.",
     "current_price": 179.0,
-    "pe_ratio": 9.16,
+    "pe_ratio": 9.05,
     "dividend_yield": 5.59,
     "high_1m": 187.0,
     "low_1m": 176.0,
@@ -50981,7 +50981,7 @@ var STOCKS_DATABASE = {
     "name": "B.Grimm Power Public Company Limited",
     "business_summary": "B.Grimm Power Public Company Limited, together with its subsidiaries, engages in the development, financing, construction, and operation of green-field power plants in Thailand and internationally. The company operates through Electricity Generating and Other Businesses segments. The Electricity Generation segment generates and distributes electricity for the government sectors and industrial users and procure and wholesale liquefied natural gas. The Other Businesses segment provides investment holding, maintenance, and operating services for power plants. It generates electricity through solar, hydro, and wind power; invests in electric, solar, and renewable power business; develops electricity generation systems; and manages smart grid networks. The company is also involved in solar power plant project management; procurement and wholesale natural gas; land development for power plant project; and operation and maintenance service, as well as management consulting. In addition, it It generates and distributes electricity for the government sectors and industrial users. The company operates in Vietnam, Cambodia, the United States, the Republic of Korea, and the Philippines. B.Grimm Power Public Company Limited was founded in 1878 and is headquartered in Bangkok, Thailand.",
     "current_price": 20.0,
-    "pe_ratio": 29.41,
+    "pe_ratio": 28.99,
     "dividend_yield": 2.06,
     "high_1m": 22.9,
     "low_1m": 18.75,
@@ -53180,13 +53180,14 @@ var STOCKS_DATABASE = {
     "symbol": "BILIBILI01",
     "name": "Bilibili Inc.",
     "business_summary": "Bilibili Inc. provides online entertainment services for the young generations in the People's Republic of China. It offers a range of digital content, including professional user generated videos (PUGV), mobile games, and value-added services, such as live broadcasting, occupationally generated videos, audio drama on Maoer, comics on Bilibili Comic, PUGV content in fan charging program and premium courses, and Bilibili premium courses and community-based avatar decoration. The company also provides advertising services; and IP derivatives and other services. In addition, it engages in the business and technology development activities; e-commerce business; and video, comics, and game distribution activities. Bilibili Inc. was founded in 2009 and is headquartered in Shanghai, the People's Republic of China.",
-    "current_price": 2.04,
+    "current_price": 2.12,
     "pe_ratio": 0.12,
     "dividend_yield": 0.0,
-    "high_1m": 2.24,
+    "high_1m": 2.22,
     "low_1m": 1.69,
     "support_levels": [
-      1.72
+      1.72,
+      2.04
     ],
     "resistance_levels": [
       2.34,
@@ -54089,6 +54090,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 2.04
+      },
+      {
+        "date": "2026-12-14",
+        "close": 2.12
       }
     ]
   },
@@ -55716,7 +55721,7 @@ var STOCKS_DATABASE = {
     "name": "Berli Jucker Public Company Limited",
     "business_summary": "Berli Jucker Public Company Limited manufactures, distributes, and services for packaging, consumer, healthcare and technical, and modern retail supply chain businesses in Thailand. It designs, manufactures, markets, and distributes glass, aluminum cans, and plastic packaging products. The company also provides Cellox facial tissues and toilet paper, Zilk toilet papers, Maxmo multi-purpose papers, Tasto potato chips, Dozo rice crackers, Party and Campus extruded snacks, Parrot soaps, and Dermapon baby soaps; and logistics services. It distributes pharmaceutical and healthcare products, medical imaging, and medical equipment and supplies; solutions for graphic, stationery, and specialty products; and industrial chemical ingredients, engineering products and systems, galvanized steel structures, and digital printing technology. The company also operates network of multiple physical and online store; and wholesale business serving B2B customer, bookstore, coffee shop, and drug store businesses. It provides food supplements and cosmetics; offers customs clearing, warehousing, transportation, and distribution services; manufactures snack food and dairy products; operates a non-alcohol beverage shop; sells imaging products, construction supplies, and animal feeds; and provides confectionery, sanitary paper, tofu, soymilk, and kimchi products. The company also offers agent and investment services; rental spaces; seminar and training center; consultant services for product analysis and data collection; land transport and freight services; solar and wind power, real estate, bill payment, information, franchise, and e-commerce services; distributor of security equipment and service maintenance; and real estate consulting and merchandise sourcing services, as well as invests in energy business; trades in equipment for power systems; and retails books and magazines. Berli Jucker Public Company Limited was founded in 1882 and is based in Bangkok, Thailand.",
     "current_price": 21.7,
-    "pe_ratio": 13.4,
+    "pe_ratio": 13.07,
     "dividend_yield": 2.44,
     "high_1m": 22.35,
     "low_1m": 18.7,
@@ -56266,7 +56271,7 @@ var STOCKS_DATABASE = {
     "name": "BJC Heavy Industries Public Company Limited",
     "business_summary": "BJC Heavy Industries Public Company Limited manufactures and sells fabricated steel and equipment and provides modularization services in Thailand and internationally. It operates through Contract Revenues and Service Income segments. The company fabricates steel into various steel structures by cutting, bending, welding, and assembling structural steel, steel pipes, and components for use in piping spools, reformers and heaters, pressure vessels, and storage tanks. It also executes large-scale modularization projects; builds steel structures for mines, power plants, and industrial plants; and manufactures and sells a range of precast concrete products, including core loc breakwater, port construction materials, railway sleepers, pre-stressed concrete panels, and large files for use in the construction of harbors, bridges, and railways. In addition, the company provides built-up beams, as well as grating, galvanizing, and post-weld heat treatment services. Further, it serves oil and gas, mining, petrochemical, refining, power, and other industries. BJC Heavy Industries Public Company Limited was incorporated in 1994 and is headquartered in Rayong, Thailand.",
     "current_price": 2.72,
-    "pe_ratio": 20.92,
+    "pe_ratio": 22.67,
     "dividend_yield": 2.51,
     "high_1m": 3.08,
     "low_1m": 2.68,
@@ -56828,9 +56833,9 @@ var STOCKS_DATABASE = {
       0.83,
       0.86
     ],
-    "upcoming_xd": "2027-01-12",
+    "upcoming_xd": "2027-01-13",
     "upcoming_dividend_amount": 0.06,
-    "upcoming_payment_date": "2027-01-27",
+    "upcoming_payment_date": "2027-01-28",
     "dividend_history": [
       {
         "date": "2025-05-26",
@@ -81775,7 +81780,7 @@ var STOCKS_DATABASE = {
     "current_price": 5.16,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 5.75,
+    "high_1m": 5.7,
     "low_1m": 4.84,
     "support_levels": [
       4.84,
@@ -82274,6 +82279,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-09",
         "close": 5.06
+      },
+      {
+        "date": "2026-12-14",
+        "close": 5.16
       }
     ]
   },
@@ -89338,7 +89347,7 @@ var STOCKS_DATABASE = {
     "name": "Chiang Mai Ram Medical Business Public Company Limited",
     "business_summary": "Chiang Mai Ram Medical Business Public Company Limited provides medical services in Thailand. It operates hospitals under the Lanna Hospital name, as well as engages in the sales of medicine and medical supplies. The company was founded in 1974 and is headquartered in Chiang Mai, Thailand. Chiang Mai Ram Medical Business Public Company Limited is a subsidiary of Vibhavadi Medical Center Public Company Limited.",
     "current_price": 1.25,
-    "pe_ratio": 1.95,
+    "pe_ratio": 1.98,
     "dividend_yield": 8.34,
     "high_1m": 1.26,
     "low_1m": 1.18,
@@ -89885,7 +89894,7 @@ var STOCKS_DATABASE = {
     "symbol": "CNROBOAI23",
     "name": "CNROBOAI23_DR CNROBOAI#INVX",
     "business_summary": "ข้อมูลธุรกิจสำหรับหุ้นนี้ยังไม่พร้อมใช้งานในระบบ",
-    "current_price": 2.0,
+    "current_price": 2.02,
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 2.06,
@@ -90387,6 +90396,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-09",
         "close": 1.93
+      },
+      {
+        "date": "2026-12-14",
+        "close": 2.02
       }
     ]
   },
@@ -90394,7 +90407,7 @@ var STOCKS_DATABASE = {
     "symbol": "CNSTAR5023",
     "name": "CNSTAR5023_DR CNSTAR50#INVX",
     "business_summary": "ข้อมูลธุรกิจสำหรับหุ้นนี้ยังไม่พร้อมใช้งานในระบบ",
-    "current_price": 7.28,
+    "current_price": 7.24,
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 7.72,
@@ -91328,6 +91341,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 7.28
+      },
+      {
+        "date": "2026-12-14",
+        "close": 7.24
       }
     ]
   },
@@ -96184,7 +96201,7 @@ var STOCKS_DATABASE = {
     "name": "Castle Peak Holdings Public Company Limited",
     "business_summary": "Castle Peak Holdings Public Company Limited, together with its subsidiaries, engages in the manufacture and sale of garments in Thailand and internationally. The company operates in two segments, Garment Manufacturing and Development of Real Estate for Sale. It offers jackets, coats, vests, shirts, and pants for men, women, and kids under the BERGHAUS, PETER MILLAR, L.L.BEAN, J GALLERY, LANDS' END, G/FORE, and GENTEAL brands. The company was founded in 1981 and is based in Bangkok, Thailand.",
     "current_price": 10.25,
-    "pe_ratio": 4.04,
+    "pe_ratio": 4.07,
     "dividend_yield": 7.32,
     "high_1m": 11.3,
     "low_1m": 9.6,
@@ -101593,7 +101610,7 @@ var STOCKS_DATABASE = {
     "name": "Thai Credit Bank Public Company Limited",
     "business_summary": "Thai Credit Bank Public Company Limited provides financial services in Thailand. The company operates in two segments, e-Wallet Business and Banking Business. It offers saving deposits, current accounts, and fixed or certificate of deposits; business loans, such as SMEs and micro finance, and retail loans secured by residential property; and housing loans and home for cash, as well as personal loans, gold loans, and treasury activities. The company was formerly known as The Thai Credit Retail Bank Public Company Limited and changed its name to Thai Credit Bank Public Company Limited in September 2023. The company was incorporated in 1970 and is headquartered in Bangkok, Thailand. Thai Credit Bank Public Company Limited operates as a subsidiary of Vnb Holding Company Limited.",
     "current_price": 25.8,
-    "pe_ratio": 7.13,
+    "pe_ratio": 6.99,
     "dividend_yield": 3.8,
     "high_1m": 27.9,
     "low_1m": 23.3,
@@ -108115,7 +108132,7 @@ var STOCKS_DATABASE = {
     "name": "Delta Electronics (Thailand) Public Company Limited",
     "business_summary": "Delta Electronics (Thailand) Public Company Limited, together with its subsidiaries, researches and develops, manufactures, and distributes electronic products. The company operates through four segments: Power Electronics, Mobility, Infrastructure, and Automation. It offers inductors, RF inductors, transformers, networking products, EMI filters, solenoids, current sensing resistors, and power modules; power and system products, such as USB socket outlets, medical power, industrial power supplies, industrial battery charging, high voltage power, embedded power, and adapters; DC brushless fans and blowers, motors, thermal management products, cabinet thermal solutions, indoor air quality solutions, and automotive fans; EV powertrain systems; and display and visualization, mobile power, industrial power, and medical power products, as well as healthcare devices. The company also provides building automation products comprising building management and control system, LED lighting, smart surveillance, indoor air quality, healthy lighting, and building energy management system products; industrial automation products; data center, telecom power systems, networking systems, and UPS and datacenter infrastructure solutions; EV charging and energy storage systems, renewable energy, industrial battery charging, healthcare devices, industrial equipment, energy IoT, and display and visualization products; and visual display and smart education solutions. In addition, it offers industrial and building automation, data center, telecom energy, smart energy, displays and monitoring, and EV charging solutions. Further, the company rents properties; and manufactures and trades electric vehicle, as well as engages in holding business. It operates in Thailand, the United States, Germany, Singapore, China, India, Taiwan, the Netherlands, Hungary, Malaysia, and internationally. The company was incorporated in 1988 and is based in Samut Prakan, Thailand.",
     "current_price": 169.0,
-    "pe_ratio": 71.31,
+    "pe_ratio": 69.83,
     "dividend_yield": 0.36,
     "high_1m": 195.5,
     "low_1m": 167.0,
@@ -112374,7 +112391,7 @@ var STOCKS_DATABASE = {
     "name": "Dohome Public Company Limited",
     "business_summary": "Dohome Public Company Limited, together with its subsidiaries, engages in the retailing and wholesaling of construction materials, office equipment, and household products in Thailand. The company offers construction materials products, such as steel sections, skirting boards, cement and other infrastructure products, etc.; repair materials products, including tools agriculture, gardening and plumbing equipment, electric equipment, sanitary equipment, etc.; and decoration materials products comprising electrical appliances, home furniture appliances, home decorations, bedding, gift shops, etc. It is also involved in the production and distribution of electricity; and property investment activities, as well as provides training services. Dohome Public Company Limited was founded in 1983 and is headquartered in Pathum Thani, Thailand.",
     "current_price": 3.32,
-    "pe_ratio": 15.81,
+    "pe_ratio": 15.09,
     "dividend_yield": 13.0,
     "high_1m": 3.5,
     "low_1m": 3.18,
@@ -125783,9 +125800,9 @@ var STOCKS_DATABASE = {
     "resistance_levels": [
       67.75
     ],
-    "upcoming_xd": "2027-01-12",
+    "upcoming_xd": "2027-01-13",
     "upcoming_dividend_amount": 2.55,
-    "upcoming_payment_date": "2027-01-27",
+    "upcoming_payment_date": "2027-01-28",
     "dividend_history": [
       {
         "date": "2025-04-22",
@@ -126469,11 +126486,11 @@ var STOCKS_DATABASE = {
     "current_price": 2.86,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 3.2,
+    "high_1m": 3.14,
     "low_1m": 2.26,
     "support_levels": [
       2.26,
-      2.49
+      2.72
     ],
     "resistance_levels": [
       4.16,
@@ -126923,6 +126940,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 2.62
+      },
+      {
+        "date": "2026-12-14",
+        "close": 2.86
       }
     ]
   },
@@ -136157,7 +136178,7 @@ var STOCKS_DATABASE = {
     "current_price": 0.83,
     "pe_ratio": null,
     "dividend_yield": 17.65,
-    "high_1m": 1.03,
+    "high_1m": 1.01,
     "low_1m": 0.81,
     "support_levels": [
       0.81,
@@ -136888,6 +136909,10 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-11",
+        "close": 0.83
+      },
+      {
+        "date": "2026-12-14",
         "close": 0.83
       }
     ]
@@ -140145,7 +140170,7 @@ var STOCKS_DATABASE = {
     "name": "GFPT Public Company Limited",
     "business_summary": "GFPT Public Company Limited, together with its subsidiaries, produces and distributes frozen and cooked chicken products in Thailand. The company engages in the evisceration chicken, parent chickens farm and chick distribution, and processed food production and distribution activities; boiler, breeder, and grandparent chicken farming activities; and production and distribution of feed mill for various kinds of land animals and aquatic animals. It also exports its products. The company was incorporated in 1981 and is headquartered in Bangkok, Thailand.",
     "current_price": 9.68,
-    "pe_ratio": 5.18,
+    "pe_ratio": 5.23,
     "dividend_yield": 2.07,
     "high_1m": 9.85,
     "low_1m": 9.34,
@@ -140696,7 +140721,7 @@ var STOCKS_DATABASE = {
     "name": "Global Green Chemicals Public Company Limited",
     "business_summary": "Global Green Chemicals Public Company Limited engages in the production, distribution, and transportation of oleochemicals products in Thailand, the People's Republic of China, India, Korea, and internationally. The company operates in Methyl Ester and Fatty Alcohols segments. It provides methyl ester, which is used as an ingredient in biodiesel as alternative chemicals; ethanol that is used as renewable energy; and fatty alcohols that are used in various goods, including plasticizers, solvents, flavorings, fragrances, detergents, foam stabilizers, lubricant, cosmetics, plastic intermediates, shampoo, paints and coatings, textile and leather auxiliaries and printing inks. The company also offers refined glycerine, which is used for pharmaceutical and medical products, creams and lotions, oral care, resins, plastics, and tobacco; and used as a means of emollient to provide lubrication and moisture for personal care products, as well as an emulsifier for other industrial applications. In addition, it is involved in sourcing and distributing raw materials and food ingredients in the beverage, dairy and non-diary, culinary and savory, confectionary and bakery, and nutraceutical. Further, the company provides high value products and sustainable products under the C12-14 Alkyl Benzoate and Biosovell brand names. The company was formerly known as Thai Oleochemicals Company Limited. The company was incorporated in 2005 and is headquartered in Bangkok, Thailand. Global Green Chemicals Public Company Limited is a subsidiary of PTT Global Chemical Public Company Limited.",
     "current_price": 6.18,
-    "pe_ratio": 7.82,
+    "pe_ratio": 8.03,
     "dividend_yield": 4.05,
     "high_1m": 6.18,
     "low_1m": 5.03,
@@ -148724,7 +148749,7 @@ var STOCKS_DATABASE = {
     "name": "Hana Microelectronics Public Company Limited",
     "business_summary": "Hana Microelectronics Public Company Limited, together with its subsidiaries, engages in the manufacture and trading of electronic components. The company provides printed circuit board assemblies, chip-on-board and flex assembly and test, lamination, coil, winding, integrated circuit assemblies and tests, and LED packaging and test services. It also offers electronics manufacturing, and outsourced semiconductor assembly and testing services IC, MEMS, sensors, TO Can, system in packages, optocouplers, and SMT. In addition, the company Liquid Crystal Microdisplays, radio frequency identification RFID devices, SMT and labour-intensive microelectronics assemblies, and IC power management silicon and silicon carbide (SiC) wafer devices. It operates in the United States, Singapore, Malaysia, China, Bulgaria, and internationally. Hana Microelectronics Public Company Limited was founded in 1978 and is headquartered in Bangkok, Thailand.",
     "current_price": 40.2,
-    "pe_ratio": 28.71,
+    "pe_ratio": 28.11,
     "dividend_yield": 2.49,
     "high_1m": 48.47,
     "low_1m": 40.2,
@@ -151431,7 +151456,7 @@ var STOCKS_DATABASE = {
     "symbol": "HITACHI24",
     "name": "Hitachi, Ltd.",
     "business_summary": "Hitachi, Ltd. provides digital system and services, green energy and mobility, and connective industry solutions in Japan and internationally. It operates through Digital Systems & Services, Energy, Mobility, Connective Industries, and Others segments. The company offers system integration, consulting, cloud services, storage, servers, software, and ATMs; finance solutions, social infrastructure information systems, public IT solutions, industrial internet of things, digital engineering, control system, and cloud services; and IT products, such as data management and storage. It also provides energy power grids, clean, nuclear, renewable energy, transmission, distribution, digital service, service and consulting, and utility solutions; and railway systems, such as rolling stock, signaling, supervision, telecommunications, and ticketing and payment solutions; automotive automation, including automotive assembly, glass applications, press automation, powertrain, paint and sealer applications, and tyre and wheel systems; and e-mobility solutions, as well as elevators and escalators, home appliances, air conditioners, industry and distribution solution, water and environment solutions, and industrial machinery. In addition, the company offers semiconductor manufacturing equipment; electron microscopes and atomic force microscopes; analytical systems, such as spectrophotometers, thermal analysis and chromatography systems, x-ray fluorescence analyzers, silicon drift detectors, potentiometric titrator, laser induced breakdown spectroscopy, and magnetic induction devices; clinical analyzers, and treatment and diagnostics solutions. Further, it provides automated manufacturing and robotic technologies, industrial & portable air compressors, industrial equipment systems, build-to-order industrial equipment, water environment solution, ATM and cash recycling. Hitachi, Ltd. was founded in 1910 and is headquartered in Tokyo, Japan.",
-    "current_price": 1.4,
+    "current_price": 1.42,
     "pe_ratio": 0.04,
     "dividend_yield": 1.02,
     "high_1m": 1.54,
@@ -152038,6 +152063,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 1.4
+      },
+      {
+        "date": "2026-12-14",
+        "close": 1.42
       }
     ]
   },
@@ -153124,14 +153153,13 @@ var STOCKS_DATABASE = {
     "symbol": "HORIZON23",
     "name": "Horizon Robotics",
     "business_summary": "Horizon Robotics, an investment holding company, provides automotive solutions for passenger vehicles in China. The company operates in two segments, Automotive Solutions and Non-Automotive Solutions. It offers Horizon Mono, a front-camera advanced driver assistance system solution; Horizon SuperDrive, full-scenario automated driving and parking solution; and Horizon Journey, an automotive grade product for energy and smart driving solutions. The company also provides non-automotive solutions that enable device manufacturers to design and manufacture devices and appliances. In addition, it engages in the development and sale of software products and provision of related services; and research and development activities. Horizon Robotics was incorporated in 2015 and is headquartered in Beijing, China.",
-    "current_price": 0.88,
+    "current_price": 0.93,
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 1.05,
     "low_1m": 0.77,
     "support_levels": [
-      0.77,
-      0.84
+      0.92
     ],
     "resistance_levels": [
       1.06,
@@ -153626,6 +153654,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-09",
         "close": 0.87
+      },
+      {
+        "date": "2026-12-14",
+        "close": 0.93
       }
     ]
   },
@@ -203111,7 +203143,7 @@ var STOCKS_DATABASE = {
     "name": "Lanna Resources Public Company Limited",
     "business_summary": "Lanna Resources Public Company Limited, together with its subsidiaries, manufacture and distributes coal. It operates through three segments: Domestic Coal, Overseas Coal, and Ethanol Division. The company also purchases and sells coal; produces and distributes ethanol, and soil amendment substances; and generates and distributes power. In addition, it is involved in wood pellet production and distribution; and renewable energy, coal trading, and ocean freight transport businesses. It operates in Thailand, India, Singapore, Indonesia, the United Arab Emirates, and China. The company was founded in 1985 and is headquartered in Bangkok, Thailand. Lanna Resources Public Company Limited is a subsidiary of Siam City Cement Public Company Limited.",
     "current_price": 14.75,
-    "pe_ratio": 6.44,
+    "pe_ratio": 6.47,
     "dividend_yield": 6.78,
     "high_1m": 15.1,
     "low_1m": 14.5,
@@ -219077,7 +219109,7 @@ var STOCKS_DATABASE = {
     "name": "M.C.S. Steel Public Company Limited",
     "business_summary": "M.C.S. Steel Public Company Limited, together with its subsidiaries, engages in the design, production, and distribution of structural steel products for building construction in Thailand, China, and Japan. The company fabricates high-rise steel structure buildings, power plants, bridges, and general steel works. It is also involved in welder training and real estate activities; engineering and design services for stockyards, built-up H and built-up columns; provision of parts; CNC auto drill line, fabrication, and welding services; and quality assurance, pre-assembly, shot blasing/painting, and transportation/stock services. The company exports its products to Japan and internationally. The company was formerly known as M.C.S. HOKOKU CO., LTD. and changed its name to M.C.S. Steel Public Company Limited in 2001. M.C.S. Steel Public Company Limited was incorporated in 1992 and is headquartered in Phra Nakhon Si Ayutthaya, Thailand.",
     "current_price": 7.92,
-    "pe_ratio": 4.58,
+    "pe_ratio": 4.6,
     "dividend_yield": 8.84,
     "high_1m": 8.0,
     "low_1m": 7.64,
@@ -221739,7 +221771,7 @@ var STOCKS_DATABASE = {
     "symbol": "MEITUAN23",
     "name": "Meituan",
     "business_summary": "Meituan operates as a technology driven retail company in the People's Republic of China, Hong Kong, Macao, Taiwan, and internationally. It operates through Core Local Commerce and New Initiatives segments. The company offers daily goods and services, such as food delivery, in-store, hotel and travel booking, and other services and sales; bike sharing, e-moped sharing, power banks and micro-credit; and operates Kuailv and Xiaoxiang Supermarkets. It also sells goods from B2B food distribution services; provides online marketing services to merchants; e-commerce; multimedia information technology; online retail platform; cloud computing; and merchant information advisory services. The company was formerly known as Meituan Dianping and changed its name to Meituan in October 2020. Meituan was founded in 2003 and is headquartered in Beijing, China.",
-    "current_price": 1.94,
+    "current_price": 1.95,
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 1.95,
@@ -222433,6 +222465,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 1.94
+      },
+      {
+        "date": "2026-12-14",
+        "close": 1.95
       }
     ]
   },
@@ -243821,7 +243857,7 @@ var STOCKS_DATABASE = {
     "name": "N.D. Rubber Public Company Limited",
     "business_summary": "N.D. Rubber Public Company Limited, together with its subsidiaries, manufactures and distributes motorcycle tires and tubes in Thailand and internationally. It operates through Tires, Tubes, Battery, Rubber Part, Shoe, and Other Products segments. The company manufactures and distributes rubber and synthetic products for automobiles and motorcycles; distributes batteries for automobiles and motorcycles, as well as provides related services; and distributes bicycle tires and tubes, as well as distributes footwear. It also produces and distributes electricity from solar energy, including testing, inspection, repairing, and certification services for electrical components and electronic devices. The company was founded in 1990 and is based in Chonburi, Thailand.",
     "current_price": 1.55,
-    "pe_ratio": 12.92,
+    "pe_ratio": 11.92,
     "dividend_yield": 2.26,
     "high_1m": 1.87,
     "low_1m": 1.39,
@@ -271184,15 +271220,15 @@ var STOCKS_DATABASE = {
     "symbol": "PETROCN80",
     "name": "PetroChina Company Limited",
     "business_summary": "PetroChina Company Limited, together with its subsidiaries, engages in a range of petroleum related products, services, and activities in Mainland China and internationally. It operates through the Oil and Gas and New Energy; Refining, Chemicals and New Materials; Sales; and Natural Gas Sales Segments. The Oil, Gas and New Energy Resource segment engages in the exploration, development, transportation, production, and marketing of crude oil and natural gas, as well as is involved in the new energy resource business. The Refining, Chemicals and New Materials segment refines crude oil and petroleum products; and produces and markets primary petrochemical products, derivative chemical products, and other chemical products; as well as engages in new materials business. The Sales segment is involved in the marketing of refined and non-oil products, and trading business. The Natural Gas Sales segment engages in the transmission and sale of natural gas. It is also involved in the exploration, development, and production of oil sands and coalbed methane; trading of crude oil and petrochemical products; investment in refining; storage, chemical engineering, storage facilities, service station, and transportation facilities and related businesses; chemical technology development; and provision of technology transfer and technical services. The company was incorporated in 1999 and is headquartered in Beijing, the People's Republic of China. PetroChina Company Limited operates as a subsidiary of China National Petroleum Corporation.",
-    "current_price": 4.02,
-    "pe_ratio": 0.83,
+    "current_price": 3.86,
+    "pe_ratio": 0.8,
     "dividend_yield": 5.49,
     "high_1m": 4.54,
-    "low_1m": 3.98,
+    "low_1m": 3.86,
     "support_levels": [
+      3.4,
       3.51,
-      3.86,
-      3.99
+      3.86
     ],
     "resistance_levels": [
       4.27,
@@ -271696,6 +271732,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-09",
         "close": 4.22
+      },
+      {
+        "date": "2026-12-14",
+        "close": 3.86
       }
     ]
   },
@@ -273662,7 +273702,7 @@ var STOCKS_DATABASE = {
     "name": "Phol Dhanya Public Company Limited",
     "business_summary": "Phol Dhanya Public Company Limited, together with its subsidiaries, distributes occupational safety, health, and environmental products in Thailand and internationally. The company operates in three segments: Trading in Health and Safety Products, Water Treatment System, and Other Operation. It offers personal protective equipment, such as hand protection, fire fighting suit, protective cloths, hearing protection, face protection, head protection, respirators protection, and safety shoes and glasses. The company also provides workplace safety equipment, including system containment systems, emergency showers, portable ventilators, positive respirators, fall protection gear, measurement devices, leak and spill control, and lockout tagout; fire suppression systems, such as clean agents; and cleanroom products comprising sticky rollers, cleanroom shoes and gloves, hair covers, and cleanroom accessory. In addition, it engages in the design, production, construction, and installation of water treatment systems; and distribution of equipment and services, as well as provision of control systems and maintenance of machinery and equipment related to water treatment systems. Further, the company provides design and engineering, structural work, installation and monitoring, analysis laboratory, maintenance, and after-sales services. Additionally, it operates PPE vending machines. Phol Dhanya Public Company Limited was incorporated in 1961 and is headquartered in Pathum Thani, Thailand.",
     "current_price": 3.44,
-    "pe_ratio": 9.05,
+    "pe_ratio": 9.3,
     "dividend_yield": 7.85,
     "high_1m": 3.48,
     "low_1m": 3.26,
@@ -283553,13 +283593,14 @@ var STOCKS_DATABASE = {
     "symbol": "POPMART23",
     "name": "Pop Mart International Group Limited",
     "business_summary": "Pop Mart International Group Limited, an investment holding company, designs, develops, and sells pop toys in the People's Republic of China, Hong Kong, Macau, Taiwan, and internationally. The company offers blind boxes. It sells its products through a network of retail stores and roboshops; online channels, including Tmall flagship store, DouYin, Pop Draw, and other online channels; and wholesale channels and others. The company also provides internet technology, customer, and technology development services; and operates playgrounds, as well as engages in investment and exhibition activities. Pop Mart International Group Limited was founded in 2010 and is headquartered in Beijing, the People's Republic of China.",
-    "current_price": 1.37,
+    "current_price": 1.46,
     "pe_ratio": null,
     "dividend_yield": 1.75,
     "high_1m": 1.5,
     "low_1m": 1.36,
     "support_levels": [
-      1.3
+      1.3,
+      1.4
     ],
     "resistance_levels": [
       1.5,
@@ -284487,6 +284528,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 1.37
+      },
+      {
+        "date": "2026-12-14",
+        "close": 1.46
       }
     ]
   },
@@ -291545,22 +291590,26 @@ var STOCKS_DATABASE = {
     "name": "Primo Service Solutions Public Company Limited",
     "business_summary": "Primo Service Solutions Public Company Limited provides property management services primarily in Thailand. The company operates through four segments: Engineering Consultation and Design, Real Estate Management, Real Estate After Sales Service, and Others. It provides construction and project management, inspection, property sales, luxury management, hotel and residence management, cleaning, and interior design services. The company also engages in the real estate agency and service, life and non-life insurance brokerage, interior decoration, advertisement, and software development activities; and operation of an UPM academy. The company was incorporated in 2011 and is based in Samut Prakan, Thailand. Primo Service Solutions Public Company limited is a subsidiary of Origin Property Public Company Limited.",
     "current_price": 3.32,
-    "pe_ratio": 9.76,
+    "pe_ratio": 10.06,
     "dividend_yield": 5.65,
-    "high_1m": 3.32,
-    "low_1m": 2.3,
+    "high_1m": 2.91,
+    "low_1m": 2.02,
     "support_levels": [
-      3.28
+      2.88
     ],
     "resistance_levels": [
-      3.54,
-      3.68,
-      3.92
+      3.11,
+      3.23,
+      3.44
     ],
     "upcoming_xd": "2026-12-14",
-    "upcoming_dividend_amount": 0.19,
+    "upcoming_dividend_amount": 0.41,
     "upcoming_payment_date": "2026-12-29",
     "dividend_history": [
+      {
+        "date": "2026-12-14",
+        "amount": 0.4062
+      },
       {
         "date": "2026-05-06",
         "amount": 0.1875
@@ -291585,487 +291634,487 @@ var STOCKS_DATABASE = {
     "history": [
       {
         "date": "2025-12-11",
-        "close": 4.21
-      },
-      {
-        "date": "2025-12-15",
-        "close": 4.14
-      },
-      {
-        "date": "2025-12-17",
-        "close": 4.06
-      },
-      {
-        "date": "2025-12-19",
-        "close": 4.06
-      },
-      {
-        "date": "2025-12-23",
-        "close": 4.06
-      },
-      {
-        "date": "2025-12-25",
-        "close": 4.1
-      },
-      {
-        "date": "2025-12-29",
-        "close": 4.06
-      },
-      {
-        "date": "2026-01-05",
-        "close": 4.08
-      },
-      {
-        "date": "2026-01-07",
-        "close": 4.08
-      },
-      {
-        "date": "2026-01-09",
-        "close": 4.06
-      },
-      {
-        "date": "2026-01-13",
-        "close": 4.02
-      },
-      {
-        "date": "2026-01-15",
-        "close": 4.1
-      },
-      {
-        "date": "2026-01-19",
-        "close": 4.04
-      },
-      {
-        "date": "2026-01-21",
-        "close": 4.06
-      },
-      {
-        "date": "2026-01-23",
-        "close": 4.06
-      },
-      {
-        "date": "2026-01-27",
-        "close": 4.06
-      },
-      {
-        "date": "2026-01-29",
-        "close": 4.04
-      },
-      {
-        "date": "2026-02-02",
-        "close": 4.08
-      },
-      {
-        "date": "2026-02-04",
-        "close": 4.04
-      },
-      {
-        "date": "2026-02-06",
-        "close": 4.06
-      },
-      {
-        "date": "2026-02-10",
-        "close": 4.12
-      },
-      {
-        "date": "2026-02-12",
-        "close": 4.21
-      },
-      {
-        "date": "2026-02-16",
-        "close": 4.12
-      },
-      {
-        "date": "2026-02-18",
-        "close": 4.23
-      },
-      {
-        "date": "2026-02-20",
-        "close": 4.29
-      },
-      {
-        "date": "2026-02-24",
-        "close": 4.27
-      },
-      {
-        "date": "2026-02-26",
-        "close": 4.17
-      },
-      {
-        "date": "2026-03-02",
-        "close": 3.96
-      },
-      {
-        "date": "2026-03-05",
-        "close": 3.85
-      },
-      {
-        "date": "2026-03-09",
-        "close": 3.81
-      },
-      {
-        "date": "2026-03-11",
-        "close": 3.85
-      },
-      {
-        "date": "2026-03-13",
-        "close": 3.83
-      },
-      {
-        "date": "2026-03-17",
-        "close": 3.85
-      },
-      {
-        "date": "2026-03-19",
-        "close": 3.83
-      },
-      {
-        "date": "2026-03-23",
-        "close": 3.64
-      },
-      {
-        "date": "2026-03-25",
-        "close": 3.79
-      },
-      {
-        "date": "2026-03-27",
-        "close": 3.76
-      },
-      {
-        "date": "2026-03-31",
-        "close": 3.76
-      },
-      {
-        "date": "2026-04-02",
-        "close": 3.81
-      },
-      {
-        "date": "2026-04-07",
-        "close": 3.72
-      },
-      {
-        "date": "2026-04-09",
-        "close": 3.72
-      },
-      {
-        "date": "2026-04-16",
-        "close": 3.74
-      },
-      {
-        "date": "2026-04-20",
-        "close": 3.77
-      },
-      {
-        "date": "2026-04-22",
-        "close": 3.76
-      },
-      {
-        "date": "2026-04-24",
-        "close": 3.72
-      },
-      {
-        "date": "2026-04-28",
-        "close": 3.77
-      },
-      {
-        "date": "2026-04-30",
-        "close": 3.81
-      },
-      {
-        "date": "2026-05-06",
-        "close": 3.92
-      },
-      {
-        "date": "2026-05-08",
-        "close": 3.92
-      },
-      {
-        "date": "2026-05-12",
-        "close": 3.86
-      },
-      {
-        "date": "2026-05-14",
-        "close": 3.86
-      },
-      {
-        "date": "2026-05-18",
         "close": 3.7
       },
       {
-        "date": "2026-05-20",
-        "close": 3.62
+        "date": "2025-12-15",
+        "close": 3.63
       },
       {
-        "date": "2026-05-22",
-        "close": 3.5
-      },
-      {
-        "date": "2026-05-26",
-        "close": 3.44
-      },
-      {
-        "date": "2026-05-28",
-        "close": 3.5
-      },
-      {
-        "date": "2026-06-02",
-        "close": 3.48
-      },
-      {
-        "date": "2026-06-05",
-        "close": 3.46
-      },
-      {
-        "date": "2026-06-09",
-        "close": 3.38
-      },
-      {
-        "date": "2026-06-11",
-        "close": 3.4
-      },
-      {
-        "date": "2026-06-15",
-        "close": 3.36
-      },
-      {
-        "date": "2026-06-17",
-        "close": 3.34
-      },
-      {
-        "date": "2026-06-19",
-        "close": 3.32
-      },
-      {
-        "date": "2026-06-23",
-        "close": 3.28
-      },
-      {
-        "date": "2026-06-25",
-        "close": 3.3
-      },
-      {
-        "date": "2026-06-29",
-        "close": 3.3
-      },
-      {
-        "date": "2026-07-01",
-        "close": 3.3
-      },
-      {
-        "date": "2026-07-03",
-        "close": 3.38
-      },
-      {
-        "date": "2026-07-07",
-        "close": 3.38
-      },
-      {
-        "date": "2026-07-09",
-        "close": 3.38
-      },
-      {
-        "date": "2026-07-13",
-        "close": 3.4
-      },
-      {
-        "date": "2026-07-15",
-        "close": 3.42
-      },
-      {
-        "date": "2026-07-17",
+        "date": "2025-12-17",
         "close": 3.56
       },
       {
-        "date": "2026-07-21",
+        "date": "2025-12-19",
         "close": 3.56
       },
       {
-        "date": "2026-07-23",
-        "close": 3.52
-      },
-      {
-        "date": "2026-07-27",
-        "close": 3.54
-      },
-      {
-        "date": "2026-07-31",
+        "date": "2025-12-23",
         "close": 3.56
       },
       {
-        "date": "2026-08-04",
-        "close": 3.68
+        "date": "2025-12-25",
+        "close": 3.6
       },
       {
-        "date": "2026-08-06",
-        "close": 3.68
+        "date": "2025-12-29",
+        "close": 3.56
       },
       {
-        "date": "2026-08-10",
-        "close": 3.66
-      },
-      {
-        "date": "2026-08-13",
-        "close": 3.62
-      },
-      {
-        "date": "2026-08-17",
+        "date": "2026-01-05",
         "close": 3.58
       },
       {
-        "date": "2026-08-19",
-        "close": 3.54
+        "date": "2026-01-07",
+        "close": 3.58
       },
       {
-        "date": "2026-08-21",
-        "close": 3.54
+        "date": "2026-01-09",
+        "close": 3.56
       },
       {
-        "date": "2026-08-25",
-        "close": 3.5
+        "date": "2026-01-13",
+        "close": 3.53
       },
       {
-        "date": "2026-08-27",
+        "date": "2026-01-15",
+        "close": 3.6
+      },
+      {
+        "date": "2026-01-19",
+        "close": 3.55
+      },
+      {
+        "date": "2026-01-21",
+        "close": 3.56
+      },
+      {
+        "date": "2026-01-23",
+        "close": 3.56
+      },
+      {
+        "date": "2026-01-27",
+        "close": 3.56
+      },
+      {
+        "date": "2026-01-29",
+        "close": 3.55
+      },
+      {
+        "date": "2026-02-02",
+        "close": 3.58
+      },
+      {
+        "date": "2026-02-04",
+        "close": 3.55
+      },
+      {
+        "date": "2026-02-06",
+        "close": 3.56
+      },
+      {
+        "date": "2026-02-10",
+        "close": 3.61
+      },
+      {
+        "date": "2026-02-12",
+        "close": 3.7
+      },
+      {
+        "date": "2026-02-16",
+        "close": 3.61
+      },
+      {
+        "date": "2026-02-18",
+        "close": 3.71
+      },
+      {
+        "date": "2026-02-20",
+        "close": 3.76
+      },
+      {
+        "date": "2026-02-24",
+        "close": 3.75
+      },
+      {
+        "date": "2026-02-26",
+        "close": 3.66
+      },
+      {
+        "date": "2026-03-02",
         "close": 3.48
       },
       {
-        "date": "2026-08-31",
-        "close": 3.46
-      },
-      {
-        "date": "2026-09-02",
+        "date": "2026-03-05",
         "close": 3.38
       },
       {
-        "date": "2026-09-04",
-        "close": 3.46
+        "date": "2026-03-09",
+        "close": 3.35
       },
       {
-        "date": "2026-09-08",
-        "close": 3.54
-      },
-      {
-        "date": "2026-09-10",
-        "close": 3.52
-      },
-      {
-        "date": "2026-09-14",
-        "close": 3.46
-      },
-      {
-        "date": "2026-09-16",
-        "close": 3.42
-      },
-      {
-        "date": "2026-09-18",
-        "close": 3.44
-      },
-      {
-        "date": "2026-09-22",
-        "close": 3.48
-      },
-      {
-        "date": "2026-09-24",
-        "close": 3.52
-      },
-      {
-        "date": "2026-09-28",
-        "close": 3.48
-      },
-      {
-        "date": "2026-09-30",
-        "close": 3.44
-      },
-      {
-        "date": "2026-10-02",
-        "close": 3.44
-      },
-      {
-        "date": "2026-10-06",
-        "close": 3.46
-      },
-      {
-        "date": "2026-10-08",
-        "close": 3.4
-      },
-      {
-        "date": "2026-10-12",
-        "close": 3.4
-      },
-      {
-        "date": "2026-10-15",
+        "date": "2026-03-11",
         "close": 3.38
       },
       {
-        "date": "2026-10-20",
+        "date": "2026-03-13",
         "close": 3.36
       },
       {
-        "date": "2026-10-22",
+        "date": "2026-03-17",
         "close": 3.38
       },
       {
-        "date": "2026-10-27",
+        "date": "2026-03-19",
         "close": 3.36
       },
       {
-        "date": "2026-10-29",
-        "close": 3.34
-      },
-      {
-        "date": "2026-11-02",
-        "close": 3.22
-      },
-      {
-        "date": "2026-11-04",
-        "close": 3.26
-      },
-      {
-        "date": "2026-11-06",
-        "close": 3.14
-      },
-      {
-        "date": "2026-11-10",
-        "close": 3.18
-      },
-      {
-        "date": "2026-11-12",
-        "close": 3.08
-      },
-      {
-        "date": "2026-11-16",
-        "close": 3.0
-      },
-      {
-        "date": "2026-11-18",
-        "close": 2.98
-      },
-      {
-        "date": "2026-11-20",
-        "close": 2.8
-      },
-      {
-        "date": "2026-11-24",
-        "close": 2.78
-      },
-      {
-        "date": "2026-11-26",
-        "close": 2.48
-      },
-      {
-        "date": "2026-11-30",
-        "close": 2.52
-      },
-      {
-        "date": "2026-12-02",
-        "close": 3.04
-      },
-      {
-        "date": "2026-12-04",
+        "date": "2026-03-23",
         "close": 3.2
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-03-25",
+        "close": 3.33
+      },
+      {
+        "date": "2026-03-27",
         "close": 3.3
+      },
+      {
+        "date": "2026-03-31",
+        "close": 3.3
+      },
+      {
+        "date": "2026-04-02",
+        "close": 3.35
+      },
+      {
+        "date": "2026-04-07",
+        "close": 3.26
+      },
+      {
+        "date": "2026-04-09",
+        "close": 3.26
+      },
+      {
+        "date": "2026-04-16",
+        "close": 3.28
+      },
+      {
+        "date": "2026-04-20",
+        "close": 3.31
+      },
+      {
+        "date": "2026-04-22",
+        "close": 3.3
+      },
+      {
+        "date": "2026-04-24",
+        "close": 3.26
+      },
+      {
+        "date": "2026-04-28",
+        "close": 3.31
+      },
+      {
+        "date": "2026-04-30",
+        "close": 3.35
+      },
+      {
+        "date": "2026-05-06",
+        "close": 3.44
+      },
+      {
+        "date": "2026-05-08",
+        "close": 3.44
+      },
+      {
+        "date": "2026-05-12",
+        "close": 3.39
+      },
+      {
+        "date": "2026-05-14",
+        "close": 3.39
+      },
+      {
+        "date": "2026-05-18",
+        "close": 3.25
+      },
+      {
+        "date": "2026-05-20",
+        "close": 3.18
+      },
+      {
+        "date": "2026-05-22",
+        "close": 3.07
+      },
+      {
+        "date": "2026-05-26",
+        "close": 3.02
+      },
+      {
+        "date": "2026-05-28",
+        "close": 3.07
+      },
+      {
+        "date": "2026-06-02",
+        "close": 3.05
+      },
+      {
+        "date": "2026-06-05",
+        "close": 3.04
+      },
+      {
+        "date": "2026-06-09",
+        "close": 2.97
+      },
+      {
+        "date": "2026-06-11",
+        "close": 2.98
+      },
+      {
+        "date": "2026-06-15",
+        "close": 2.95
+      },
+      {
+        "date": "2026-06-17",
+        "close": 2.93
+      },
+      {
+        "date": "2026-06-19",
+        "close": 2.91
+      },
+      {
+        "date": "2026-06-23",
+        "close": 2.88
+      },
+      {
+        "date": "2026-06-25",
+        "close": 2.9
+      },
+      {
+        "date": "2026-06-29",
+        "close": 2.9
+      },
+      {
+        "date": "2026-07-01",
+        "close": 2.9
+      },
+      {
+        "date": "2026-07-03",
+        "close": 2.97
+      },
+      {
+        "date": "2026-07-07",
+        "close": 2.97
+      },
+      {
+        "date": "2026-07-09",
+        "close": 2.97
+      },
+      {
+        "date": "2026-07-13",
+        "close": 2.98
+      },
+      {
+        "date": "2026-07-15",
+        "close": 3.0
+      },
+      {
+        "date": "2026-07-17",
+        "close": 3.12
+      },
+      {
+        "date": "2026-07-21",
+        "close": 3.12
+      },
+      {
+        "date": "2026-07-23",
+        "close": 3.09
+      },
+      {
+        "date": "2026-07-27",
+        "close": 3.11
+      },
+      {
+        "date": "2026-07-31",
+        "close": 3.12
+      },
+      {
+        "date": "2026-08-04",
+        "close": 3.23
+      },
+      {
+        "date": "2026-08-06",
+        "close": 3.23
+      },
+      {
+        "date": "2026-08-10",
+        "close": 3.21
+      },
+      {
+        "date": "2026-08-13",
+        "close": 3.18
+      },
+      {
+        "date": "2026-08-17",
+        "close": 3.14
+      },
+      {
+        "date": "2026-08-19",
+        "close": 3.11
+      },
+      {
+        "date": "2026-08-21",
+        "close": 3.11
+      },
+      {
+        "date": "2026-08-25",
+        "close": 3.07
+      },
+      {
+        "date": "2026-08-27",
+        "close": 3.05
+      },
+      {
+        "date": "2026-08-31",
+        "close": 3.04
+      },
+      {
+        "date": "2026-09-02",
+        "close": 2.97
+      },
+      {
+        "date": "2026-09-04",
+        "close": 3.04
+      },
+      {
+        "date": "2026-09-08",
+        "close": 3.11
+      },
+      {
+        "date": "2026-09-10",
+        "close": 3.09
+      },
+      {
+        "date": "2026-09-14",
+        "close": 3.04
+      },
+      {
+        "date": "2026-09-16",
+        "close": 3.0
+      },
+      {
+        "date": "2026-09-18",
+        "close": 3.02
+      },
+      {
+        "date": "2026-09-22",
+        "close": 3.05
+      },
+      {
+        "date": "2026-09-24",
+        "close": 3.09
+      },
+      {
+        "date": "2026-09-28",
+        "close": 3.05
+      },
+      {
+        "date": "2026-09-30",
+        "close": 3.02
+      },
+      {
+        "date": "2026-10-02",
+        "close": 3.02
+      },
+      {
+        "date": "2026-10-06",
+        "close": 3.04
+      },
+      {
+        "date": "2026-10-08",
+        "close": 2.98
+      },
+      {
+        "date": "2026-10-12",
+        "close": 2.98
+      },
+      {
+        "date": "2026-10-15",
+        "close": 2.97
+      },
+      {
+        "date": "2026-10-20",
+        "close": 2.95
+      },
+      {
+        "date": "2026-10-22",
+        "close": 2.97
+      },
+      {
+        "date": "2026-10-27",
+        "close": 2.95
+      },
+      {
+        "date": "2026-10-29",
+        "close": 2.93
+      },
+      {
+        "date": "2026-11-02",
+        "close": 2.83
+      },
+      {
+        "date": "2026-11-04",
+        "close": 2.86
+      },
+      {
+        "date": "2026-11-06",
+        "close": 2.76
+      },
+      {
+        "date": "2026-11-10",
+        "close": 2.79
+      },
+      {
+        "date": "2026-11-12",
+        "close": 2.7
+      },
+      {
+        "date": "2026-11-16",
+        "close": 2.63
+      },
+      {
+        "date": "2026-11-18",
+        "close": 2.62
+      },
+      {
+        "date": "2026-11-20",
+        "close": 2.46
+      },
+      {
+        "date": "2026-11-24",
+        "close": 2.44
+      },
+      {
+        "date": "2026-11-26",
+        "close": 2.18
+      },
+      {
+        "date": "2026-11-30",
+        "close": 2.21
+      },
+      {
+        "date": "2026-12-02",
+        "close": 2.67
+      },
+      {
+        "date": "2026-12-04",
+        "close": 2.81
+      },
+      {
+        "date": "2026-12-09",
+        "close": 2.9
       }
     ]
   },
@@ -297355,7 +297404,7 @@ var STOCKS_DATABASE = {
     "name": "Precious Shipping Public Company Limited",
     "business_summary": "Precious Shipping Public Company Limited, a holding company, owns and operates dry bulk ships on a tramp shipping basis in Thailand and internationally. The company is involved in chartering and owning ships, as well as investing in marine transportation and technical management of ships. It also owns and operates 40 vessels, including 6 Supramax, 13 Ultramax, 17 Handysize, and 4 Cement carriers with a total capacity of 1,862,905 deadweight tons. Precious Shipping Public Company Limited was founded in 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 8.76,
-    "pe_ratio": 7.89,
+    "pe_ratio": 7.75,
     "dividend_yield": 4.57,
     "high_1m": 9.14,
     "low_1m": 8.0,
@@ -297905,7 +297954,7 @@ var STOCKS_DATABASE = {
     "name": "P.S.P. Specialties Public Company Limited",
     "business_summary": "P.S.P. Specialties Public Company Limited, together with its subsidiaries, manufactures and sells lubricant and grease oils in Thailand. It operates through Sales and Services segments. The company offers automotive and industrial lubricants, such as passenger car motor, motorcycle, heavy-duty diesel engine, marine engine, hydraulic, industrial engine and gear, turbine, heat transfer, compressor and refrigeration, white, and natural gas engine oil; transmission fluids; coolants; and metal working fluids. It also provides rubber process oil products comprising paraffinic, naphthenic, aromatic, and bio rubber process oil, as well as transformer oil products. In addition, the company offers lithium and lithium complex, calcium, and aluminium grease products; and gasoline and diesel fuel additives, and flushing and engine flush oils. Further, it provides terminalling services; logistics solutions comprising sea and air freight forwarding, and cross-border express services; storage and warehouse; and transportation services. Additionally, the company operates distribution centers; provides and sells chemical recycling services, safety equipment and providing safety training services; trades in fuel, lubricant, and chemicals; and invests in companies. P.S.P. Specialties Public Company Limited was founded in 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.46,
-    "pe_ratio": 8.07,
+    "pe_ratio": 7.69,
     "dividend_yield": 7.74,
     "high_1m": 7.15,
     "low_1m": 6.26,
@@ -300064,7 +300113,7 @@ var STOCKS_DATABASE = {
     "name": "Polyplex (Thailand) Public Company Limited",
     "business_summary": "Polyplex (Thailand) Public Company Limited manufactures and distributes polyester films, metallized films, extrusion-coated films, cast polypropylene films, silicone-coated films, blown films, holographic films, and PET resins in Thailand and internationally. The company offers Sarafil, a range of plastic films, including BOPET, a polyester film; BOPP, a transparent bi-oriented polypropylene film; CPP films, a transparent cast polypropylene film; BLOWN PP for pressure sensitive applications; and sustainable films for carbon footprint reduction. It also provides Saracote, a range of silicone-coated films for use in pressure-sensitive adhesive applications as a carrier film for labels, tapes, roofing shingles, and peel and stick underlayments. In addition, the company offers Saralam, a range of extrusion coated film products comprising BOPET thermal lamination films for brochures, catalogues, menu cards, mark sheets, maps, and other publicity material; metallized BOPET lamination films for UV offset printing and roof insulation applications; and BOPP thermal lamination films for use in textbook covers, brochures, leaflets, sweet boxes, cosmetics, shopping bags, and diaries. Further, it manufactures and distributes recycled plastic products and chips. Polyplex (Thailand) Public Company Limited was incorporated in 2002 and is headquartered in Bangkok, Thailand.",
     "current_price": 13.9,
-    "pe_ratio": 11.12,
+    "pe_ratio": 11.21,
     "dividend_yield": 2.59,
     "high_1m": 14.05,
     "low_1m": 13.37,
@@ -301163,7 +301212,7 @@ var STOCKS_DATABASE = {
     "name": "PTT Exploration and Production Public Company Limited",
     "business_summary": "PTT Exploration and Production Public Company Limited, together with its subsidiaries, engages in the exploration, development, and production of petroleum in Thailand, rest of Southeast Asia, the Middle East, Africa, and internationally. It operates through Exploration and Production; and Other Businesses and Corporate segments. The company is also involved in the gas pipeline transportation and solar power businesses, as well as renewable energy and related activities. In addition, it provides petroleum-related technology, human resource support, and technology and innovation services. The company was founded in 1985 and is based in Bangkok, Thailand. PTT Exploration and Production Public Company Limited is a subsidiary of PTT Public Company Limited.",
     "current_price": 141.0,
-    "pe_ratio": 7.8,
+    "pe_ratio": 7.86,
     "dividend_yield": 6.49,
     "high_1m": 147.5,
     "low_1m": 139.5,
@@ -307800,7 +307849,7 @@ var STOCKS_DATABASE = {
     "name": "Regional Container Lines Public Company Limited",
     "business_summary": "Regional Container Lines Public Company Limited, together with its subsidiaries, engages in the feeder and vessel operations in Thailand, Singapore, Hong Kong, the People's Republic of China, Taiwan, and internationally. It also provides sea freight services for oversized cargo and dangerous goods; and logistics solutions comprising ocean freight/air freight/cross border, inland haulage, multiple drops pick up/delivery, domestic transportation, warehouse management and storage, consolidation center, order fulfillment, packing, loading/unloading, container inspection, fumigation, import/export documentation, customs clearance, and license application services. In addition, the company offers consulting, ship management, cargo consolidation and operation, shipping agency, and transportation and cargo handling services. As of December 31, 2025, its fleet consisted of 46 container vessels covering Northeast Asia, Southeast Asia, Indian sub-continent, South Asia, the Middle East, the Red Sea, and East Africa. Regional Container Lines Public Company Limited was founded in 1979 and is headquartered in Bangkok, Thailand.",
     "current_price": 38.5,
-    "pe_ratio": 3.64,
+    "pe_ratio": 3.66,
     "dividend_yield": 6.49,
     "high_1m": 40.22,
     "low_1m": 36.2,
@@ -312158,7 +312207,7 @@ var STOCKS_DATABASE = {
     "name": "Rojana Industrial Park Public Company Limited",
     "business_summary": "Rojana Industrial Park Public Company Limited, together with its subsidiaries, engages in the manufacture and sale of electricity from solar cell system in Thailand. The company operates through Real Estate Development and Related Service, Electricity Generating, and Production and Distribution Industrial Water segments. It also offers industrial water and wastewater treatment services; develops real estate properties; operates a renewable solar rooftop on the roof. In addition, the company imports and distributes pharmaceutical and medical goods; manufactures electricity from solar cell systems; and performs real estate business development. Rojana Industrial Park Public Company Limited was founded in 1988 and is headquartered in Bangkok, Thailand.",
     "current_price": 5.5,
-    "pe_ratio": 3.53,
+    "pe_ratio": 3.55,
     "dividend_yield": 9.09,
     "high_1m": 5.85,
     "low_1m": 5.3,
@@ -326830,7 +326879,7 @@ var STOCKS_DATABASE = {
     "name": "Srisawad Corporation Public Company Limited",
     "business_summary": "Srisawad Corporation Public Company Limited, together with its subsidiaries, provides financial services in Thailand and internationally. It operates through Hire Purchase; Loan; and Asset Management segment. The company provides loan granting, non-performing assets management, PICO finance loan, and credit sales services; and management and consulting services for retail credit systems. It also offers loan and debt collection; digital loan platform; and secured loans. In addition, the company provides motorcycles, car, truck, agricultural vehicle, home and land, and motorcycle hire purchase loans, as well as car, travel, truck, loan protection, personal accident, health, home, and accident insurance. Further, it invests in other companies; and engages in real estate business and activities related to real estate. It provides its services online. The company was formerly known as Srisawad Power 1979 Public Company Limited and changed its name to Srisawad Corporation Public Company Limited in July 2017. Srisawad Corporation Public Company Limited was founded in 1979 and is based in Bangkok, Thailand.",
     "current_price": 20.6,
-    "pe_ratio": 6.15,
+    "pe_ratio": 6.22,
     "dividend_yield": 3.4,
     "high_1m": 22.8,
     "low_1m": 20.4,
@@ -329030,7 +329079,7 @@ var STOCKS_DATABASE = {
     "name": "SCB X Public Company Limited",
     "business_summary": "SCB X Public Company Limited engages in the banking, consumer and digital finance, and platform and technology businesses in Thailand and internationally. It operates through Corporate, SME, Retail, and Others segments. The company offers commercial banking and associated financial management services; CardX for credit and personal loans; AutoX for vehicle title loans; MONIX for digital lending through the FINNIX app; ABACUS Digital for digital lending through the Money Thunder app; Alpha X for luxury financing services; InnovestX, an integrated investing platform; SCB 10X, a technology investment arm; Token X, an initial coin offering portal; and Point X, a point redemption service. It also engages in the hire purchase, leasing, and refinancing business for cars, motorcycles, and watercraft; title loans; credit cards, personal loans, and nano finance for non-banks; debt collection; life and non-life insurance brokerage; strategic data and AI partner business; AI-powered digital lending platform business; investment in and incubation of tech ventures related to blockchain, digital assets, the Metaverse, Web 3.0, and DeepTech; data analytics business; securities business, including fund management and investment services covering various assets such as Thai and foreign stocks, mutual funds, bonds, and digital assets; asset fractionalization and TKX enterprise solutions; consulting services for digital technology development and solutions; lending and retail lending; asset investigation; and specialized technology services. In addition, the company develops and manages customer loyalty programs; purchases, transfers, and manages non-performing assets from financial institutions and financial business operators; leases office buildings; and provides training and seminars. It serves corporate, commercial, SME, and individual customers, as well as small businesses. SCB X Public Company Limited was founded in 1906 and is headquartered in Bangkok, Thailand.",
     "current_price": 153.5,
-    "pe_ratio": 12.23,
+    "pe_ratio": 12.27,
     "dividend_yield": 7.35,
     "high_1m": 156.0,
     "low_1m": 149.5,
@@ -337344,6 +337393,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 3.5
+      },
+      {
+        "date": "2026-12-14",
+        "close": 3.6
       }
     ]
   },
@@ -337351,7 +337404,7 @@ var STOCKS_DATABASE = {
     "symbol": "SEAGATE80",
     "name": "Seagate Technology Holdings plc",
     "business_summary": "Seagate Technology Holdings plc engages in providing data storage solutions in Singapore, the United States, the Netherlands, and internationally. The company offers External and internal hard drives; external and internal solid-state drives (SSDs); enterprise hard drives and SSDs; data storage systems; network attached storage (NAS) hard drives; video and analytics hard drives; and hyperscale and cloud solution. It offers its products for Healthcare, Media & Entertainment, Surveillance & Security, and telecommunication industry. The company sells its products primarily to original equipment manufacturers, distributors, and retailers. The company was founded in 1978 and is based in Singapore.",
-    "current_price": 1.92,
+    "current_price": 1.93,
     "pe_ratio": null,
     "dividend_yield": 1.57,
     "high_1m": 2.32,
@@ -337623,6 +337676,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 1.88
+      },
+      {
+        "date": "2026-12-14",
+        "close": 1.93
       }
     ]
   },
@@ -360195,14 +360252,13 @@ var STOCKS_DATABASE = {
     "symbol": "SOFTBANK23",
     "name": "SoftBank Group Corp.",
     "business_summary": "SoftBank Group Corp. provides telecommunication services in Japan and internationally. It operates through Investment Business of Holding Companies, SoftBank Vision Funds, SoftBank, AI Computing Business, and Other segments. The company offers mobile services and broadband services to retail customers; mobile communications and solutions services to enterprise customers; ICT services products to enterprise customers; media, advertising and commerce services; and payment and financial services. It also offers design of semiconductor IP, chips, and related technology; development and sale of semiconductor chips; and sale of software tools and provision of related services. In addition, the company provides solar power plant development, construction and operation, and data center development and construction; robotics-related business; and owns professional baseball team; operation of baseball games; management and maintenance of baseball stadium and other sports facilities; and distribution of video, voice, and data content via media. Further, it engages in alternative investment management; IoT business, certification service business, security solution business, and Linux/OSS business; operation of comprehensive IT information site; mail-order sale of stationery and services; operational support of brands' own e-commerce website; and operation of fashion coordination app. Additionally, the company is involved in the genetic testing, utilization of medical data, and AI application. The company was formerly known as SoftBank Corp. and changed its name to SoftBank Group Corp. in July 2015. SoftBank Group Corp. was incorporated in 1981 and is headquartered in Tokyo, Japan.",
-    "current_price": 1.31,
+    "current_price": 1.4,
     "pe_ratio": 0.03,
     "dividend_yield": 0.3,
-    "high_1m": 1.58,
+    "high_1m": 1.56,
     "low_1m": 1.07,
     "support_levels": [
-      1.07,
-      1.24
+      1.39
     ],
     "resistance_levels": [
       1.88,
@@ -361134,6 +361190,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 1.31
+      },
+      {
+        "date": "2026-12-14",
+        "close": 1.4
       }
     ]
   },
@@ -362760,7 +362820,7 @@ var STOCKS_DATABASE = {
     "symbol": "SP500US19",
     "name": "SP500US19_DR SP500US#YUANTA",
     "business_summary": "SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF is an exchange traded fund launched by State Street Global Advisors, Inc. The fund is managed by SSGA Funds Management, Inc. It invests in public equity markets of the United States. It invests in stocks of companies operating across diversified sectors. It invests in growth and value stocks of large-cap companies. It seeks to track the performance of the S&P 500 Index, by using representative sampling technique. SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF was formed on November 8, 2005 and is domiciled in the United States.",
-    "current_price": 14.1,
+    "current_price": 14.0,
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 15.2,
@@ -363281,6 +363341,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-09",
         "close": 14.4
+      },
+      {
+        "date": "2026-12-14",
+        "close": 14.0
       }
     ]
   },
@@ -363288,13 +363352,14 @@ var STOCKS_DATABASE = {
     "symbol": "SP500US80",
     "name": "SP500US80_DR SP500US#KTB",
     "business_summary": "SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF is an exchange traded fund launched by State Street Global Advisors, Inc. The fund is managed by SSGA Funds Management, Inc. It invests in public equity markets of the United States. It invests in stocks of companies operating across diversified sectors. It invests in growth and value stocks of large-cap companies. It seeks to track the performance of the S&P 500 Index, by using representative sampling technique. SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF was formed on November 8, 2005 and is domiciled in the United States.",
-    "current_price": 2.82,
+    "current_price": 2.84,
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 3.04,
     "low_1m": 2.76,
     "support_levels": [
-      2.47
+      2.47,
+      2.83
     ],
     "resistance_levels": [
       2.91,
@@ -363805,6 +363870,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-09",
         "close": 2.9
+      },
+      {
+        "date": "2026-12-14",
+        "close": 2.84
       }
     ]
   },
@@ -367678,7 +367747,7 @@ var STOCKS_DATABASE = {
     "name": "Star Petroleum Refining Public Company Limited",
     "business_summary": "Star Petroleum Refining Public Company Limited engages in refinery and petroleum product distribution in Thailand and internationally. It offers petroleum products, including liquefied petroleum gas, gasoline, jet fuel, diesel, fuel oil, asphalt, and other products. The company also distributes various fuels, including premium and regular diesel, gasohol, unleaded gasoline, commercial and industrial fuels, and aviation fuel under the Caltex brand name. In addition, it operates a truck loading terminal to facilitate the distribution of petroleum products; engages in the operation of fuel service station networks; and provides property management services. The company serves commercial, industrial, automobile, and marine sectors. It exports its products to Laos, Cambodia, and Myanmar. The company was formerly known as Star Petroleum Refining Company Limited and changed its name to Star Petroleum Refining Public Company Limited in January 2012. Star Petroleum Refining Public Company Limited was founded in 1992 and is based in Mueang Rayong, Thailand. Star Petroleum Refining Public Company Limited operates as a subsidiary of Chevron South Asia Holdings Pte Ltd.",
     "current_price": 12.15,
-    "pe_ratio": 2.08,
+    "pe_ratio": 2.07,
     "dividend_yield": 8.23,
     "high_1m": 13.6,
     "low_1m": 11.95,
@@ -382394,6 +382463,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 2.14
+      },
+      {
+        "date": "2026-12-14",
+        "close": 2.14
       }
     ]
   },
@@ -389996,9 +390069,9 @@ var STOCKS_DATABASE = {
       0.57,
       0.54
     ],
-    "upcoming_xd": "2027-01-12",
+    "upcoming_xd": "2027-01-13",
     "upcoming_dividend_amount": 0.04,
-    "upcoming_payment_date": "2027-01-27",
+    "upcoming_payment_date": "2027-01-28",
     "dividend_history": [
       {
         "date": "2024-04-17",
@@ -395905,7 +395978,7 @@ var STOCKS_DATABASE = {
     "name": "Team Precision Public Company Limited",
     "business_summary": "Team Precision Public Company Limited, together with its subsidiaries, produces and assembles printed circuit and electronics circuit boards in Thailand and internationally. The company offers electronics manufacturing services, such as through-hole assembly; surface mount technology assembly; fine pitch ball grid array, flip chip, and chip-on-board assembly in clean-room environment; de-ionized water-cleaning; chemical compound encapsulation; and box build and retail packing services. It also provides design and prototyping services, including design for manufacturing, design for test, PCB layout design, and complete product software and hardware design. In addition, the company offers logistics and warehousing services comprising build to order, configure to order, fulfillment warehouse, hub warehousing with online monitoring, and overseas milk run services. The company serves customers in the industrial, medical, specialty, communication, and consumer industries. Team Precision Public Company Limited was incorporated in 1990 and is based in Mueang Prachinburi, Thailand.",
     "current_price": 4.56,
-    "pe_ratio": 9.31,
+    "pe_ratio": 9.12,
     "dividend_yield": 5.92,
     "high_1m": 5.6,
     "low_1m": 4.28,
@@ -398058,14 +398131,13 @@ var STOCKS_DATABASE = {
     "symbol": "TENCENT06",
     "name": "Tencent Holdings Limited",
     "business_summary": "Tencent Holdings Limited, an investment holding company, provides value-added services, marketing services, fintech, and business services in Mainland China and internationally. The company's consumers business includes communications and social services, such as instant messaging and social networks; digital content, including online games, videos, live streaming, news, music, and literature; fintech services, which include mobile payment, wealth management, consumer loans, and securities trading; and various tools comprising network security management, browsing, navigation, application management, email, etc. Its enterprise business comprises marketing solutions, which offer digital tools, including user insight, creative management, placement strategy, and digital assets management; and cloud services, such as cloud computing, big data analytics, artificial intelligence, Internet of Things, and security and other technologies for financial services, education, healthcare, retail, industry, transport, energy, and radio and television industries. The company also invests in, produces, and distributes films and television programs; offers copyrights licensing and merchandise sales and other services; provides internet advertisement services; and offers software development, and information technology and system integration services, as well as develops and operates mobile games. The company was formerly known as Tencent (BVI) Limited and changed its name to Tencent Holdings Limited in February 2004. Tencent Holdings Limited was founded in 1998 and is headquartered in Shenzhen, the People's Republic of China.",
-    "current_price": 1.5,
+    "current_price": 1.54,
     "pe_ratio": null,
     "dividend_yield": 3.18,
-    "high_1m": 1.75,
+    "high_1m": 1.7,
     "low_1m": 1.45,
     "support_levels": [
-      1.45,
-      1.42
+      1.47
     ],
     "resistance_levels": [
       1.85,
@@ -398565,6 +398637,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-09",
         "close": 1.5
+      },
+      {
+        "date": "2026-12-14",
+        "close": 1.54
       }
     ]
   },
@@ -398992,10 +399068,10 @@ var STOCKS_DATABASE = {
     "symbol": "TENCENT23",
     "name": "Tencent Holdings Limited",
     "business_summary": "Tencent Holdings Limited, an investment holding company, provides value-added services, marketing services, fintech, and business services in Mainland China and internationally. The company's consumers business includes communications and social services, such as instant messaging and social networks; digital content, including online games, videos, live streaming, news, music, and literature; fintech services, which include mobile payment, wealth management, consumer loans, and securities trading; and various tools comprising network security management, browsing, navigation, application management, email, etc. Its enterprise business comprises marketing solutions, which offer digital tools, including user insight, creative management, placement strategy, and digital assets management; and cloud services, such as cloud computing, big data analytics, artificial intelligence, Internet of Things, and security and other technologies for financial services, education, healthcare, retail, industry, transport, energy, and radio and television industries. The company also invests in, produces, and distributes films and television programs; offers copyrights licensing and merchandise sales and other services; provides internet advertisement services; and offers software development, and information technology and system integration services, as well as develops and operates mobile games. The company was formerly known as Tencent (BVI) Limited and changed its name to Tencent Holdings Limited in February 2004. Tencent Holdings Limited was founded in 1998 and is headquartered in Shenzhen, the People's Republic of China.",
-    "current_price": 1.68,
+    "current_price": 1.71,
     "pe_ratio": null,
     "dividend_yield": 2.89,
-    "high_1m": 1.94,
+    "high_1m": 1.89,
     "low_1m": 1.61,
     "support_levels": [
       1.65
@@ -399726,6 +399802,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-11",
         "close": 1.68
+      },
+      {
+        "date": "2026-12-14",
+        "close": 1.71
       }
     ]
   },
@@ -408328,356 +408408,38 @@ var STOCKS_DATABASE = {
     "low_1m": 0.29,
     "support_levels": [
       0.31,
-      0.35,
       0.4
     ],
     "resistance_levels": [
       0.73
     ],
     "upcoming_xd": "2021-04-29",
-    "upcoming_dividend_amount": 0.04,
+    "upcoming_dividend_amount": null,
     "upcoming_payment_date": "2021-05-14",
-    "dividend_history": [
-      {
-        "date": "2021-04-29",
-        "amount": 0.04
-      },
-      {
-        "date": "2018-04-30",
-        "amount": 0.05
-      },
-      {
-        "date": "2017-09-13",
-        "amount": 0.05
-      },
-      {
-        "date": "2017-04-26",
-        "amount": 0.05
-      },
-      {
-        "date": "2016-09-07",
-        "amount": 0.1
-      },
-      {
-        "date": "2011-09-08",
-        "amount": 0.1827
-      },
-      {
-        "date": "2011-03-10",
-        "amount": 0.2101
-      },
-      {
-        "date": "2010-09-09",
-        "amount": 0.1645
-      },
-      {
-        "date": "2010-03-11",
-        "amount": 0.201
-      },
-      {
-        "date": "2009-09-03",
-        "amount": 0.1645
-      }
-    ],
+    "dividend_history": [],
     "history": [
-      {
-        "date": "2025-12-11",
-        "close": 0.37
-      },
-      {
-        "date": "2025-12-15",
-        "close": 0.38
-      },
-      {
-        "date": "2025-12-17",
-        "close": 0.37
-      },
-      {
-        "date": "2025-12-19",
-        "close": 0.37
-      },
-      {
-        "date": "2025-12-23",
-        "close": 0.36
-      },
-      {
-        "date": "2025-12-25",
-        "close": 0.35
-      },
-      {
-        "date": "2025-12-29",
-        "close": 0.33
-      },
-      {
-        "date": "2026-01-05",
-        "close": 0.33
-      },
-      {
-        "date": "2026-01-07",
-        "close": 0.32
-      },
-      {
-        "date": "2026-01-09",
-        "close": 0.38
-      },
-      {
-        "date": "2026-01-13",
-        "close": 0.35
-      },
-      {
-        "date": "2026-01-15",
-        "close": 0.35
-      },
-      {
-        "date": "2026-01-19",
-        "close": 0.36
-      },
-      {
-        "date": "2026-01-21",
-        "close": 0.36
-      },
-      {
-        "date": "2026-01-23",
-        "close": 0.36
-      },
-      {
-        "date": "2026-01-27",
-        "close": 0.36
-      },
-      {
-        "date": "2026-01-29",
-        "close": 0.35
-      },
-      {
-        "date": "2026-02-02",
-        "close": 0.35
-      },
-      {
-        "date": "2026-02-04",
-        "close": 0.37
-      },
-      {
-        "date": "2026-02-06",
-        "close": 0.37
-      },
-      {
-        "date": "2026-02-10",
-        "close": 0.39
-      },
-      {
-        "date": "2026-02-12",
-        "close": 0.4
-      },
-      {
-        "date": "2026-02-16",
-        "close": 0.41
-      },
-      {
-        "date": "2026-02-18",
-        "close": 0.42
-      },
-      {
-        "date": "2026-02-20",
-        "close": 0.4
-      },
-      {
-        "date": "2026-02-24",
-        "close": 0.38
-      },
-      {
-        "date": "2026-02-26",
-        "close": 0.38
-      },
-      {
-        "date": "2026-03-02",
-        "close": 0.38
-      },
-      {
-        "date": "2026-03-05",
-        "close": 0.36
-      },
-      {
-        "date": "2026-03-09",
-        "close": 0.35
-      },
-      {
-        "date": "2026-03-11",
-        "close": 0.39
-      },
-      {
-        "date": "2026-03-13",
-        "close": 0.4
-      },
-      {
-        "date": "2026-03-17",
-        "close": 0.42
-      },
-      {
-        "date": "2026-03-19",
-        "close": 0.4
-      },
-      {
-        "date": "2026-03-23",
-        "close": 0.39
-      },
-      {
-        "date": "2026-03-25",
-        "close": 0.39
-      },
-      {
-        "date": "2026-03-27",
-        "close": 0.4
-      },
-      {
-        "date": "2026-03-31",
-        "close": 0.4
-      },
-      {
-        "date": "2026-04-02",
-        "close": 0.41
-      },
-      {
-        "date": "2026-04-07",
-        "close": 0.4
-      },
-      {
-        "date": "2026-04-09",
-        "close": 0.4
-      },
-      {
-        "date": "2026-04-16",
-        "close": 0.4
-      },
-      {
-        "date": "2026-04-20",
-        "close": 0.39
-      },
-      {
-        "date": "2026-04-22",
-        "close": 0.39
-      },
-      {
-        "date": "2026-04-24",
-        "close": 0.38
-      },
-      {
-        "date": "2026-04-28",
-        "close": 0.4
-      },
-      {
-        "date": "2026-04-30",
-        "close": 0.39
-      },
-      {
-        "date": "2026-05-06",
-        "close": 0.39
-      },
-      {
-        "date": "2026-05-08",
-        "close": 0.4
-      },
-      {
-        "date": "2026-05-12",
-        "close": 0.4
-      },
-      {
-        "date": "2026-05-14",
-        "close": 0.34
-      },
-      {
-        "date": "2026-05-18",
-        "close": 0.34
-      },
-      {
-        "date": "2026-05-20",
-        "close": 0.34
-      },
-      {
-        "date": "2026-05-22",
-        "close": 0.35
-      },
-      {
-        "date": "2026-05-26",
-        "close": 0.35
-      },
-      {
-        "date": "2026-05-28",
-        "close": 0.34
-      },
-      {
-        "date": "2026-06-02",
-        "close": 0.35
-      },
-      {
-        "date": "2026-06-05",
-        "close": 0.35
-      },
-      {
-        "date": "2026-06-09",
-        "close": 0.36
-      },
-      {
-        "date": "2026-06-11",
-        "close": 0.35
-      },
-      {
-        "date": "2026-06-15",
-        "close": 0.35
-      },
-      {
-        "date": "2026-06-17",
-        "close": 0.36
-      },
-      {
-        "date": "2026-06-19",
-        "close": 0.37
-      },
-      {
-        "date": "2026-06-23",
-        "close": 0.37
-      },
-      {
-        "date": "2026-06-25",
-        "close": 0.38
-      },
-      {
-        "date": "2026-06-29",
-        "close": 0.38
-      },
-      {
-        "date": "2026-07-01",
-        "close": 0.38
-      },
-      {
-        "date": "2026-07-03",
-        "close": 0.38
-      },
-      {
-        "date": "2026-07-07",
-        "close": 0.39
-      },
-      {
-        "date": "2026-07-09",
-        "close": 0.39
-      },
-      {
-        "date": "2026-07-13",
-        "close": 0.4
-      },
-      {
-        "date": "2026-07-15",
-        "close": 0.4
-      },
       {
         "date": "2026-07-17",
         "close": 0.4
+      },
+      {
+        "date": "2026-07-20",
+        "close": 0.41
       },
       {
         "date": "2026-07-21",
         "close": 0.42
       },
       {
+        "date": "2026-07-22",
+        "close": 0.4
+      },
+      {
         "date": "2026-07-23",
+        "close": 0.41
+      },
+      {
+        "date": "2026-07-24",
         "close": 0.41
       },
       {
@@ -408685,7 +408447,15 @@ var STOCKS_DATABASE = {
         "close": 0.4
       },
       {
+        "date": "2026-07-30",
+        "close": 0.4
+      },
+      {
         "date": "2026-07-31",
+        "close": 0.4
+      },
+      {
+        "date": "2026-08-03",
         "close": 0.4
       },
       {
@@ -408693,7 +408463,15 @@ var STOCKS_DATABASE = {
         "close": 0.4
       },
       {
+        "date": "2026-08-05",
+        "close": 0.41
+      },
+      {
         "date": "2026-08-06",
+        "close": 0.41
+      },
+      {
+        "date": "2026-08-07",
         "close": 0.41
       },
       {
@@ -408701,39 +408479,79 @@ var STOCKS_DATABASE = {
         "close": 0.4
       },
       {
+        "date": "2026-08-11",
+        "close": 0.42
+      },
+      {
         "date": "2026-08-13",
         "close": 0.42
+      },
+      {
+        "date": "2026-08-14",
+        "close": 0.43
       },
       {
         "date": "2026-08-17",
         "close": 0.44
       },
       {
+        "date": "2026-08-18",
+        "close": 0.45
+      },
+      {
         "date": "2026-08-19",
         "close": 0.45
+      },
+      {
+        "date": "2026-08-20",
+        "close": 0.44
       },
       {
         "date": "2026-08-21",
         "close": 0.44
       },
       {
+        "date": "2026-08-24",
+        "close": 0.43
+      },
+      {
         "date": "2026-08-25",
         "close": 0.45
+      },
+      {
+        "date": "2026-08-26",
+        "close": 0.59
       },
       {
         "date": "2026-08-27",
         "close": 0.57
       },
       {
+        "date": "2026-08-28",
+        "close": 0.58
+      },
+      {
         "date": "2026-08-31",
         "close": 0.56
+      },
+      {
+        "date": "2026-09-01",
+        "close": 0.57
       },
       {
         "date": "2026-09-02",
         "close": 0.71
       },
       {
+        "date": "2026-09-03",
+        "close": 0.68
+      },
+      {
         "date": "2026-09-04",
+        "close": 0.67
+      },
+      {
+        "date": "2026-09-07",
         "close": 0.67
       },
       {
@@ -408741,7 +408559,15 @@ var STOCKS_DATABASE = {
         "close": 0.67
       },
       {
+        "date": "2026-09-09",
+        "close": 0.67
+      },
+      {
         "date": "2026-09-10",
+        "close": 0.65
+      },
+      {
+        "date": "2026-09-11",
         "close": 0.65
       },
       {
@@ -408749,19 +408575,39 @@ var STOCKS_DATABASE = {
         "close": 0.63
       },
       {
+        "date": "2026-09-15",
+        "close": 0.68
+      },
+      {
         "date": "2026-09-16",
         "close": 0.66
+      },
+      {
+        "date": "2026-09-17",
+        "close": 0.73
       },
       {
         "date": "2026-09-18",
         "close": 0.73
       },
       {
+        "date": "2026-09-21",
+        "close": 0.72
+      },
+      {
         "date": "2026-09-22",
         "close": 0.67
       },
       {
+        "date": "2026-09-23",
+        "close": 0.61
+      },
+      {
         "date": "2026-09-24",
+        "close": 0.61
+      },
+      {
+        "date": "2026-09-25",
         "close": 0.61
       },
       {
@@ -408769,23 +408615,47 @@ var STOCKS_DATABASE = {
         "close": 0.58
       },
       {
+        "date": "2026-09-29",
+        "close": 0.57
+      },
+      {
         "date": "2026-09-30",
         "close": 0.55
+      },
+      {
+        "date": "2026-10-01",
+        "close": 0.54
       },
       {
         "date": "2026-10-02",
         "close": 0.54
       },
       {
+        "date": "2026-10-05",
+        "close": 0.53
+      },
+      {
         "date": "2026-10-06",
         "close": 0.54
+      },
+      {
+        "date": "2026-10-07",
+        "close": 0.53
       },
       {
         "date": "2026-10-08",
         "close": 0.49
       },
       {
+        "date": "2026-10-09",
+        "close": 0.47
+      },
+      {
         "date": "2026-10-12",
+        "close": 0.47
+      },
+      {
+        "date": "2026-10-14",
         "close": 0.47
       },
       {
@@ -408793,7 +408663,15 @@ var STOCKS_DATABASE = {
         "close": 0.46
       },
       {
+        "date": "2026-10-19",
+        "close": 0.45
+      },
+      {
         "date": "2026-10-20",
+        "close": 0.43
+      },
+      {
+        "date": "2026-10-21",
         "close": 0.43
       },
       {
@@ -408801,15 +408679,31 @@ var STOCKS_DATABASE = {
         "close": 0.52
       },
       {
+        "date": "2026-10-26",
+        "close": 0.53
+      },
+      {
         "date": "2026-10-27",
         "close": 0.51
+      },
+      {
+        "date": "2026-10-28",
+        "close": 0.47
       },
       {
         "date": "2026-10-29",
         "close": 0.45
       },
       {
+        "date": "2026-10-30",
+        "close": 0.44
+      },
+      {
         "date": "2026-11-02",
+        "close": 0.43
+      },
+      {
+        "date": "2026-11-03",
         "close": 0.43
       },
       {
@@ -408817,7 +408711,15 @@ var STOCKS_DATABASE = {
         "close": 0.43
       },
       {
+        "date": "2026-11-05",
+        "close": 0.42
+      },
+      {
         "date": "2026-11-06",
+        "close": 0.41
+      },
+      {
+        "date": "2026-11-09",
         "close": 0.41
       },
       {
@@ -408825,44 +408727,88 @@ var STOCKS_DATABASE = {
         "close": 0.42
       },
       {
+        "date": "2026-11-11",
+        "close": 0.41
+      },
+      {
         "date": "2026-11-12",
         "close": 0.41
+      },
+      {
+        "date": "2026-11-13",
+        "close": 0.42
       },
       {
         "date": "2026-11-16",
         "close": 0.42
       },
       {
+        "date": "2026-11-17",
+        "close": 0.37
+      },
+      {
         "date": "2026-11-18",
         "close": 0.36
+      },
+      {
+        "date": "2026-11-19",
+        "close": 0.34
       },
       {
         "date": "2026-11-20",
         "close": 0.33
       },
       {
+        "date": "2026-11-23",
+        "close": 0.31
+      },
+      {
         "date": "2026-11-24",
         "close": 0.33
+      },
+      {
+        "date": "2026-11-25",
+        "close": 0.31
       },
       {
         "date": "2026-11-26",
         "close": 0.32
       },
       {
+        "date": "2026-11-27",
+        "close": 0.33
+      },
+      {
         "date": "2026-11-30",
         "close": 0.35
+      },
+      {
+        "date": "2026-12-01",
+        "close": 0.47
       },
       {
         "date": "2026-12-02",
         "close": 0.44
       },
       {
+        "date": "2026-12-03",
+        "close": 0.43
+      },
+      {
         "date": "2026-12-04",
+        "close": 0.43
+      },
+      {
+        "date": "2026-12-08",
         "close": 0.43
       },
       {
         "date": "2026-12-09",
         "close": 0.44
+      },
+      {
+        "date": "2026-12-11",
+        "close": 0.45
       }
     ]
   },
@@ -441790,9 +441736,9 @@ var STOCKS_DATABASE = {
       0.14,
       0.15
     ],
-    "upcoming_xd": "2027-01-12",
+    "upcoming_xd": "2027-01-13",
     "upcoming_dividend_amount": 0.01,
-    "upcoming_payment_date": "2027-01-27",
+    "upcoming_payment_date": "2027-01-28",
     "dividend_history": [
       {
         "date": "2023-05-03",
@@ -446153,7 +446099,7 @@ var STOCKS_DATABASE = {
     "name": "TTW Public Company Limited",
     "business_summary": "TTW Public Company Limited, together with its subsidiaries, engages in the production and sale of treated water in Thailand. The company supplies water to the Provincial Waterworks Authority in the Amphur Nakorn Chaisri, Amphur Sam Pran, and Amphur Budha Monthon areas of Nakhon Pathom; and Amphur Muang and Amphur Kratumban areas of Samut Sakhon. It also provides water treatment and maintenance services to Provincial Waterworks; manages wastewater treatment systems; and operates and maintains water supply projects. The company was formerly known as Thai Tap Water Supply Public Company Limited and changed its name to TTW Public Company Limited in March 2014. TTW Public Company Limited was incorporated in 2000 and is based in Sam Phran, Thailand.",
     "current_price": 9.7,
-    "pe_ratio": 13.11,
+    "pe_ratio": 12.93,
     "dividend_yield": 6.19,
     "high_1m": 10.1,
     "low_1m": 9.52,
