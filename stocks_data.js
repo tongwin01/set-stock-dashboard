@@ -1077,9 +1077,9 @@ var STOCKS_DATABASE = {
       1.4
     ],
     "resistance_levels": [
+      2.34,
       2.78,
-      3.0,
-      4.84
+      3.0
     ],
     "upcoming_xd": "2021-03-22",
     "upcoming_dividend_amount": 0.03,
@@ -2143,7 +2143,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Asian Alliance International Public Company Limited, together with its subsidiaries, produces and sells pet food and ready-to-eat human food products in Thailand, the United States, the United Kingdom, Saudi Arabia, Japan, Italy, Germany, and internationally. The company offers wet pet food products, such as soups, salads, fish and meat dishes, mousse, and pate, as well as dry pet food products for dogs and cats under the monchou, monchou balanced, Hajiko, and PRO brand names; and ready-to-eat human food products made of tuna, salmon, tilapia, sea bass, mackerel, and shrimp in sealed containers. It also engages in marketing and management activities, including investing in other business. Asian Alliance International Public Company Limited was founded in 2005 and is headquartered in Mueang Samut Sakhon, Thailand. Asian Alliance International Public Company Limited is a subsidiary of Asian Sea Corporation Public Company Limited.",
     "current_price": 4.16,
     "pe_ratio": 13.87,
-    "dividend_yield": 6.51,
+    "dividend_yield": 6.57,
     "high_1m": 4.32,
     "low_1m": 4.06,
     "support_levels": [
@@ -4800,7 +4800,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Autocorp Holding Public Company Limited, through its subsidiaries, engages in the distribution of cars and spare parts, and services center dealership in Thailand. The company operates in two segments, Cars and Accessories Dealership, and Repair and Maintenance Services and Spare Parts Dealership. It operates a dealer and service center under the Honda brand; and distributes spare parts. The company also provides repair and maintenance services; maintenance and body-and-paint repair as after-sales services; and car leasing and insurance services. Autocorp Holding Public Company Limited was founded in 2015 and is headquartered in Khon Kaen, Thailand.",
     "current_price": 0.8,
     "pe_ratio": 10.0,
-    "dividend_yield": 4.82,
+    "dividend_yield": 5.0,
     "high_1m": 0.88,
     "low_1m": 0.76,
     "support_levels": [
@@ -5339,7 +5339,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Applied DB Public Company Limited, together with its subsidiaries, manufactures and distributes plastic compounds in Thailand, India, and internationally. The company offers plastic compound products comprising soft polyvinyl chloride (PVC), rigid PVC, and medical/pharmaceutical grade PVC compounds. It also provides industrial, contact, graft, polyurethane, vinyl, and epoxy adhesive, as well as primer, thinner, and hardener; sealant products; and DIY Products. The company serves the home appliances, automobile, construction, electronics and electricity, shoe, and pharmaceutical and medical industries. Applied DB Public Company Limited was founded in 1983 and is headquartered in Mueang Samut Prakan, Thailand.",
     "current_price": 0.9,
     "pe_ratio": 8.18,
-    "dividend_yield": 6.9,
+    "dividend_yield": 6.67,
     "high_1m": 0.96,
     "low_1m": 0.8,
     "support_levels": [
@@ -5889,7 +5889,7 @@ var STOCKS_DATABASE = {
     "business_summary": "AddTech Hub Public Company Limited, together with its subsidiaries, provides digital content, solutions, and marketing in Thailand. It offers mobile and online digital content services, including digital content sourcing and marketing, as well as development and maintenance of digital content management systems; and IT system development services, such as cybersecurity system services and digital payment solutions. The company also provides media and background music marketing services on online platforms comprising digital content marketing; media and advertising, which include development of websites, social media channels, and mobile applications under the Review Your Living brand, as well as content creation services; and music marketing services. In addition, it engages in the research and development of various types of system and software, such as loyalty management system, mobile payment solution, stored-value card system, authenticator with fast identity online, and e-library. The company was founded in 2004 and is based in Bangkok, Thailand.",
     "current_price": 3.34,
     "pe_ratio": 33.4,
-    "dividend_yield": 9.94,
+    "dividend_yield": 9.58,
     "high_1m": 3.72,
     "low_1m": 3.2,
     "support_levels": [
@@ -6438,7 +6438,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Advanced Info Service Public Company Limited operates as a telecommunications company primarily in Thailand. The company operates through three segments: Mobile Phone Services, Mobile Phone and Equipment Sales, and Datanet and Broadband Services. The company offers post and prepaid services; and on top and roaming services; digital marketing services; and cloud and it solutions; cloud & data center, business network solutions, 5g and IoT, communication solutions, and data analytic and marketing solutions; digital eservices; and Mpay, digital payment management system. It is also involved in operating as a service provider of call center, international telephone, cellular telephone network, telecommunication service operator and internet, broadcasting network and television broadcasting service several channel, digital platform, insurance broker, training, internet data center services, internet and distribute internet equipment, online advertising and being the outsourced contact center, mobile content, online advertising business, as well as operation in space, land and building services, and related facilities. In addition, the company engages in developing IT systems service provider of content aggregator and outsourcing service for billing and collection; software development, distribution and general software service; developing application and digital marketing; distributing handsets; and providing software supporting high speed internet service, Voice communication, broadband Internet data, and international telephone service. The company was founded in 1986 and is based in Bangkok, Thailand.",
     "current_price": 330.0,
     "pe_ratio": 18.01,
-    "dividend_yield": 5.25,
+    "dividend_yield": 5.27,
     "high_1m": 343.0,
     "low_1m": 324.0,
     "support_levels": [
@@ -6987,8 +6987,8 @@ var STOCKS_DATABASE = {
     "name": "Advice IT Infinite Public Company Limited",
     "business_summary": "Advice IT Infinite Public Company Limited engages in the retail and wholesale of IT products, mobile phones and accessories in Thailand. It operates through three segments: Retail; Wholesale; and Services. It also offers maintenance services. It provides its services through branches and online channels. The company was incorporated in 2012 and is based in Pak Kret, Thailand.",
     "current_price": 6.12,
-    "pe_ratio": 8.62,
-    "dividend_yield": 7.62,
+    "pe_ratio": 8.74,
+    "dividend_yield": 7.52,
     "high_1m": 6.54,
     "low_1m": 6.04,
     "support_levels": [
@@ -9660,6 +9660,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 3.96
+      },
+      {
+        "date": "2026-12-18",
+        "close": 3.98
       }
     ]
   },
@@ -10769,7 +10773,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Aikchol Hospital Public Company Limited provides hospital services in Thailand. It offers hospital services, including diseases protection, medical treatment, health strengthening, and health rehabilitation services, as well as sells medicine and medical supplies. The company also provides medical services for various areas, such as heart, internal medicine, obstetrics and gynecology, psychiatric, pediatrics, emergency, surgery, orthopedic surgery, health services, dermatology and aesthetics, physical therapy, ophthalmology, ENT, diagnostic radiology, spine, and acupuncture. It serves individuals, group of policyholders of the insurance company, group of contract parties' company, and group of insured on social security. The company was founded in 1978 and is based in Chonburi, Thailand.",
     "current_price": 11.8,
     "pe_ratio": 19.03,
-    "dividend_yield": 4.39,
+    "dividend_yield": 4.41,
     "high_1m": 12.8,
     "low_1m": 11.5,
     "support_levels": [
@@ -11869,7 +11873,7 @@ var STOCKS_DATABASE = {
     "business_summary": "AI Energy Public Company Limited produces and distributes biodiesel and vegetable oil products in Thailand. The company offers refined glycerin for applications in the pharmaceutical industry, cosmetics, and personal use products comprising soap and toothpaste, as well as for lubrication purposes. It also provides edible palm oil products under the Pamola brand, and by-products, including palm fatty acid distillate, palm stearin, and acid oil. The company was incorporated in 2006 and is based in Samut Sakhon, Thailand. AI Energy Public Company Limited is a subsidiary of Asian Insulators Public Company Limited.",
     "current_price": 1.29,
     "pe_ratio": 6.79,
-    "dividend_yield": 19.08,
+    "dividend_yield": 19.38,
     "high_1m": 1.4,
     "low_1m": 1.28,
     "support_levels": [
@@ -12917,6 +12921,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 0.84
+      },
+      {
+        "date": "2026-12-18",
+        "close": 0.85
       }
     ]
   },
@@ -12926,7 +12934,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Advanced Information Technology Public Company Limited, together with its subsidiaries, engages in sale, design, installation, project management, repair and maintenance, training, and turnkey for network infrastructure and information and communication technology systems in Thailand. It operates in two segments: Sales and Service and Revenue From Construction Contracts, and Rental of Equipment. The company offers IT solutions, including carrier grade router/switch, MPLS technology, web/video caching, DDOS protection, software-defined networking (SDN), network function virtualization, and other solutions. It also provides data center and cloud solutions, such as consolidation and virtualization, unified data center, converged and hyper-converged infrastructure, private and public cloud infrastructure, hybrid cloud, software-defined networking (SDN). In addition, the company offers collaboration technologies like IP/VoIP systems, unified communication, video and web conferencing, contact center, and others; IoT solutions platform; and various enterprise network solutions consisting of router, switch, wireless LAN, WAN optimization, security, application delivery control, DNS server, identity system, network management tools. Further, it offers managed services to manage IT systems; cyber security solutions; and maintenance service for operational condition of the system, as well as spare parts and enterprise applications. Advanced Information Technology Public Company Limited was founded in 1992 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.64,
     "pe_ratio": 11.9,
-    "dividend_yield": 7.69,
+    "dividend_yield": 7.76,
     "high_1m": 4.72,
     "low_1m": 4.6,
     "support_levels": [
@@ -17230,7 +17238,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Alucon Public Company Limited engages in producing and distributing aluminum containers primarily in Thailand. It operates in two segments, Can and Tube, and Slug. The company offers aluminum collapsible tubes; monobloc aerosol cans, and bottles; and rigid wall containers. It also provides technical impact extrusions, aluminum slugs, aluminum coils, aluminum pellets, strips, plates, etc. The company exports its products to various countries, including Japan, Australia, the United States, Indonesia, and South Africa. The company was founded in 1961 and is headquartered in Mueang Samut Prakan, Thailand. Alucon Public Company Limited operates as a subsidiary of TAKEUCHI PRESS INDUSTRIES CO., LTD.",
     "current_price": 264.0,
     "pe_ratio": 9.68,
-    "dividend_yield": 6.08,
+    "dividend_yield": 6.06,
     "high_1m": 265.0,
     "low_1m": 256.0,
     "support_levels": [
@@ -17780,7 +17788,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Ama Marine Public Company Limited, together with its subsidiaries, engages in the marine transportation business in Thailand, Southeast Asia regions, China, and India. It operates in two segments, Marine Transportation and Logistics Services. The company owns and operates a fleet of 8 tankers that has a total capacity of 86,466 DWT to transport palm oil, vegetable oil, and other chemicals. It also transports petrol, bio diesel, and vegetable oil through operating 334 trucks and semi-trailers. In addition, the company provides temperature-controlled warehouses and temperature-controlled transportation of goods services, receiving goods and then sorting and collecting into new boxes/containers, fulfillment, value-added services, as well as real time tracking and traceability system. Further, it serves palm oil producers and traders. Ama Marine Public Company Limited was incorporated in 1996 and is based in Bangkok, Thailand.",
     "current_price": 3.48,
     "pe_ratio": 10.88,
-    "dividend_yield": 8.57,
+    "dividend_yield": 8.62,
     "high_1m": 3.68,
     "low_1m": 3.48,
     "support_levels": [
@@ -19979,7 +19987,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Amata Corporation Public Company Limited, together with its subsidiaries, engages in industrial estate development in Thailand and internationally. It is involved in construction of factory for rent; production, distribution, and treatment of water for industrial use; generation and distribution of electricity from solar power; private education; commercial development; development of real estate properties; and development and operation of smart city, commercial, and mixed projects. The company also provides services for common areas. In addition, it operates as a REIT manager. Amata Corporation Public Company Limited was incorporated in March 6th, 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 25.0,
     "pe_ratio": 5.45,
-    "dividend_yield": 5.54,
+    "dividend_yield": 5.4,
     "high_1m": 28.6,
     "low_1m": 22.7,
     "support_levels": [
@@ -22700,7 +22708,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Asia Network International Public Company Limited, together with its subsidiaries, engages in air freight forwarding business in Southeast Asia and China. The company operates as a cargo general sales agent for domestic and international airlines. It is also involved in freight management and ground handling businesses. The company was incorporated in 2009 and is based in Bangkok, Thailand.",
     "current_price": 3.38,
     "pe_ratio": 8.89,
-    "dividend_yield": 5.88,
+    "dividend_yield": 5.92,
     "high_1m": 3.42,
     "low_1m": 3.0,
     "support_levels": [
@@ -23778,8 +23786,8 @@ var STOCKS_DATABASE = {
     "name": "AP (Thailand) Public Company Limited",
     "business_summary": "AP (Thailand) Public Company Limited, together with its subsidiaries, engages in the provision of real estate development business in Thailand. It operates through three segments: LowRise, HighRise, and Other. The LowRise segment is involved in the development of single detached houses and townhouses. The HighRise segment develops condominiums. The Other segment provides after-sales, property brokerage, and construction services. The company was formerly known as Asian Property Development Public Company Limited and changed its name to AP (Thailand) Public Company Limited in May 2013. AP (Thailand) Public Company Limited was founded in 1984 and is based in Bangkok, Thailand.",
     "current_price": 8.44,
-    "pe_ratio": 5.99,
-    "dividend_yield": 6.24,
+    "pe_ratio": 5.94,
+    "dividend_yield": 6.16,
     "high_1m": 8.46,
     "low_1m": 7.94,
     "support_levels": [
@@ -24327,7 +24335,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Asian Phytoceuticals Public Company Limited engages in the research and development, manufacture, and distribution of healthcare and natural extracts-based beauty products in Thailand. The company offers cream and lotion products in bottles and tubes for massage to tighten the skin and reduce the desired area, and facial lotion products; and products for reverse aging, anti-aging, and longevity. It is also involved in the research on mangosteen under the project name Operation BIM. It also exports its products. The company was formerly known as Natural Cosmetics Research Co., Ltd. and changed its name to Asian Phytoceuticals Public Company Limited in July 2005. Asian Phytoceuticals Public Company Limited was founded in 1988 and is headquartered in Lamphun, Thailand.",
     "current_price": 3.0,
     "pe_ratio": 37.5,
-    "dividend_yield": 3.05,
+    "dividend_yield": 3.03,
     "high_1m": 3.08,
     "low_1m": 2.4,
     "support_levels": [
@@ -25402,6 +25410,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 1.3
+      },
+      {
+        "date": "2026-12-18",
+        "close": 1.3
       }
     ]
   },
@@ -25937,7 +25949,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Applicad Public Company Limited engages in the sale of computer programs primarily in Thailand and Indonesia. The company offers 2D/3D CAD, 3D printer, 3D scanner, animation and render, BIM, CAM, CAD viewer, cloud platform, communication design, management, simulation and checker, robot and automation, education and government, AI platform, and other products. It also provides various services, such as 3D animation and VR, and manufacturing and construction services; and BIM, AIC innovation center, and human plus solutions. In addition, the company is involved in sale of machinery, computer parts, spare parts, materials, and other products; and provision of design and manufacture of industrial parts and prototypes, and other services, as well as computer maintenances services. It also sells its products online. Applicad Public Company Limited was incorporated in 1994 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.56,
     "pe_ratio": 8.48,
-    "dividend_yield": 6.39,
+    "dividend_yield": 6.46,
     "high_1m": 3.66,
     "low_1m": 3.48,
     "support_levels": [
@@ -29175,7 +29187,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Asphere Innovations Public Company Limited, together with its subsidiaries, provides online game services in Thailand, Singapore, Vietnam, and internationally. It operates through Publishing Online Game, Distribution, and Other segments. The company offers publishing online game services through the internet based on the agreement of publisher with the game developer. It also provides payment channel services and marketing services. The company was formerly known as Asiasoft Corporation Public Company Limited and changed its name to Asphere Innovations Public Company Limited in May 2023. Asphere Innovations Public Company Limited was incorporated in 2001 and is based in Bangkok, Thailand.",
     "current_price": 1.79,
     "pe_ratio": 9.42,
-    "dividend_yield": 8.99,
+    "dividend_yield": 8.94,
     "high_1m": 1.95,
     "low_1m": 1.74,
     "support_levels": [
@@ -33524,7 +33536,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Asia Plus Group Holdings Public Company Limited, together with its subsidiaries, engages in the securities business in Thailand. It operates through four segments: Securities and Derivatives Brokerage, Investment Banking, Fund Management, and Investment Trading. The company offers securities and derivatives brokering services for local and foreign investors; securities brokerage, securities trading, investment advisory, underwriting, securities borrowing and lending, private fund management, mutual fund management, and venture capital management services. It also invests in unit trusts; and buys, sells, and exchanges securities. The company was formerly known as Asia Plus Group Holdings Securities Public Company Limited and changed its name to Asia Plus Group Holdings Public Company Limited in July 2015. Asia Plus Group Holdings Public Company Limited was incorporated in 1974 and is based in Bangkok, Thailand.",
     "current_price": 2.32,
     "pe_ratio": 10.55,
-    "dividend_yield": 8.77,
+    "dividend_yield": 8.62,
     "high_1m": 2.38,
     "low_1m": 2.24,
     "support_levels": [
@@ -35112,7 +35124,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Atlas Energy Public Company Limited trades cooking gas products in Thailand. It operates three segments: Automotive; Household and Industrial; and Management services and others. The company operates gas service stations; provides oil distribution management services; and trades supplies and equipment for gas service stations. It also trades liquefied petroleum gas (LPG) for household, transportation, and industrial sectors, as well as retail distributors and large-scale users. The company was founded in 2011 and is based in Bangkok, Thailand. Atlas Energy Public Company Limited operates as a subsidiary of PTG Energy Public Company Limited.",
     "current_price": 1.62,
     "pe_ratio": 7.71,
-    "dividend_yield": 3.07,
+    "dividend_yield": 3.09,
     "high_1m": 1.66,
     "low_1m": 1.62,
     "support_levels": [
@@ -35629,7 +35641,7 @@ var STOCKS_DATABASE = {
     "business_summary": "ATP 30 Public Company Limited engages in the provision of transport services in Thailand. It operates through four segments: Transport Services, Management Services, Vehicle Rental, and Maintenance Services segments. The company offers electric vehicle fleet and shuttle public transport management services. It operates a fleet of 277 buses, 51 minibuses, 20 electric vehicles, 388 vans, and 2 pickup trucks. The company was formerly known as Amata Transport 30 Limited Company and changed its name to ATP 30 Public Company Limited in 2012. ATP 30 Public Company Limited was founded in 2005 and is headquartered in Chonburi, Thailand.",
     "current_price": 0.74,
     "pe_ratio": 12.33,
-    "dividend_yield": 5.48,
+    "dividend_yield": 5.41,
     "high_1m": 0.76,
     "low_1m": 0.68,
     "support_levels": [
@@ -36178,7 +36190,7 @@ var STOCKS_DATABASE = {
     "business_summary": "After You Public Company Limited, together with its subsidiaries, operates food and beverage outlets in Thailand. It engages in the operation of dessert and beverage cafes; distribution of bakery products and equipment; manufacturing and distribution of food and beverage; franchise operation; and production of advertising media. The company was founded in 2005 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.92,
     "pe_ratio": 19.6,
-    "dividend_yield": 6.31,
+    "dividend_yield": 6.38,
     "high_1m": 4.02,
     "low_1m": 3.7,
     "support_levels": [
@@ -36722,7 +36734,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Union Auction Public Company Limited engages in the pro auction services for assets in Thailand. It operates through Auction; and Transportation and Other Services segments. The company offers auction services for motorcycles and other types of assets, such as land and houses, shares, furniture, electric appliances, and brand-name products, including bags, watches, etc. It also operates a car repair service center. Union Auction Public Company Limited was incorporated in 1991 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.56,
     "pe_ratio": 18.74,
-    "dividend_yield": 4.06,
+    "dividend_yield": 4.1,
     "high_1m": 3.94,
     "low_1m": 3.56,
     "support_levels": [
@@ -37272,7 +37284,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Aurora Design Public Company Limited, together with its subsidiaries, retails gold jewelry, diamond jewelry, and gemstones through its chain and online stores in Thailand. It operates through Trading of Jewelry as Gold Jewelry; Trading of Diamonds, Gems and K-Gold; and Sale with Right Redemption for Gold Jewelry, Diamonds, Gems and K-Gold segments. The company retails modern gold products comprising necklaces, rings, bracelets, earrings, and gold plates; diamond jewelry products consisting of diamond rings, necklaces, earrings, bracelets, and pendants; and design gold products, such as gold amulets, auspicious gold leaves, zodiac pendants, necklaces, bracelets, earrings, and gold handicraft frames. It also engages in the manufacture of jewelry, gold jewelry, diamonds, and gemstones; and provision of gold financing services. The company offers its products and services under the AURORA, SENG HENG, AURORA DIAMOND, KHONG KWAN, and THONG MA NGERN PAI brands. It serves white collar, traditional, and lower-income segment customers. Aurora Design Public Company Limited was founded in 1973 and is based in Bangkok, Thailand.",
     "current_price": 12.55,
     "pe_ratio": 9.88,
-    "dividend_yield": 4.52,
+    "dividend_yield": 4.46,
     "high_1m": 13.15,
     "low_1m": 12.25,
     "support_levels": [
@@ -39389,7 +39401,7 @@ var STOCKS_DATABASE = {
     "current_price": 0.16,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 0.21,
+    "high_1m": 0.19,
     "low_1m": 0.13,
     "support_levels": [
       0.13,
@@ -39901,6 +39913,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 0.16
+      },
+      {
+        "date": "2026-12-18",
+        "close": 0.16
       }
     ]
   },
@@ -39910,7 +39926,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bangkok Airways Public Company Limited, together with its subsidiaries, provides air transportation and airport services. The company operates through Airline, Airport, and Supporting Airline Business segments. The Airline segment engages in the sale of tickets, as well as the provision of services for passengers. The Airport segment offers location services for passengers and airlines. The Supporting Airline Business segment provides ground handling, cargo, and catering services for airlines and customers. It offers aviation training, REIT management, catering, and other management services; airport management services; operates restaurants; distributes souvenirs; and produces and processes food for distribution. Bangkok Airways Public Company Limited was founded in 1968 and is headquartered in Bangkok, Thailand.",
     "current_price": 18.75,
     "pe_ratio": 9.28,
-    "dividend_yield": 6.58,
+    "dividend_yield": 6.67,
     "high_1m": 19.85,
     "low_1m": 18.15,
     "support_levels": [
@@ -40460,7 +40476,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bangkok Aviation Fuel Services Public Company Limited provides aviation fuel storage and aircraft refueling services at Bangkok International Airport in Thailand. It operates in three segments: Aviation, Utilities and Power, and Business Solution. The company offers into-plane, hydrant network, and fuel pipeline transportation services, as well as assembles and maintains hydrant dispensers. It also generates and distributes electricity from solar power; invests in solar power, renewable energy, and environment projects; provides management and technical services; and designs, develops, manufactures, and sells innovation and digital products. The company was incorporated in 1981 and is headquartered in Bangkok, Thailand.",
     "current_price": 8.94,
     "pe_ratio": 33.11,
-    "dividend_yield": 3.9,
+    "dividend_yield": 3.91,
     "high_1m": 9.24,
     "low_1m": 8.86,
     "support_levels": [
@@ -41011,7 +41027,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bangkok Commercial Asset Management Public Company Limited operates as an asset management company in Thailand. The company operates through Non-Performing Loans (NPLs); and Non-Performing Assets (NPAs) and Investments in Securities segments. It purchases or transfers NPLs and NPAs for management or for further disposal or transfer. Th company also acquires and transfers NPLs from financial institutions to manage through debt negotiation practices. In addition, it is involved in the acquisition and transfer of NPAs from financial institutions; transfers of assets from debt settlement; and purchase of collateral at auction from the legal execution department with an emphasis on adding value. The company was founded in 1998 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.32,
     "pe_ratio": 26.33,
-    "dividend_yield": 7.96,
+    "dividend_yield": 7.91,
     "high_1m": 6.42,
     "low_1m": 6.12,
     "support_levels": [
@@ -41547,17 +41563,17 @@ var STOCKS_DATABASE = {
     "name": "Banpu Public Company Limited",
     "business_summary": "Banpu Public Company Limited engages in the coal mining and power businesses. It operates through Next-Gen Mining, U.S. Closed-Loop Gas, Power+, and Future Tech segments. The company operates coal projects in Indonesia, China, Australia, and Mongolia; natural gas projects in the United States; thermal power plants in Thailand, Lao PDR, and China; and renewable energy power plants in Japan, China, and Vietnam. It provides solar rooftops and installation solutions for industries and large businesses; energy storage solutions; electric vehicle and fleet management services; consultation services on customized energy management system; and smart clean energy solutions. The company is also involved in investment in power and renewable energy projects; research and development business; battery energy storage system; sales and marketing; manage provident fund; power and steam production and trading and coal trading; carbon capture and related business; manufacture and sales of lithium batteries for hybrid and electronic vehicles; and management consultation businesses. The company was formerly known as Ban Pu Coal Company Limited and changed its name to Banpu Public Company Limited in July 1993. Banpu Public Company Limited was founded in 1983 and is headquartered in Bangkok, Thailand.",
     "current_price": 11.95,
-    "pe_ratio": 19.92,
-    "dividend_yield": 7.68,
+    "pe_ratio": 19.27,
+    "dividend_yield": 7.88,
     "high_1m": 15.3,
     "low_1m": 11.6,
     "support_levels": [
-      10.1,
-      10.84,
-      11.28
+      10.0,
+      NaN
     ],
     "resistance_levels": [
-      12.15
+      NaN,
+      15.3
     ],
     "upcoming_xd": "2026-09-11",
     "upcoming_dividend_amount": 0.4,
@@ -42231,7 +42247,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": 11.95
+        "close": NaN
       }
     ]
   },
@@ -42241,7 +42257,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bank of Ayudhya Public Company Limited, together with its subsidiaries, provides commercial banking products and services to individuals, corporates, small and medium-sized businesses, and financial institutions. The company operates through Retail, Commercial, and Others segments. The Retail segment offers a range of banking and related financial services, such as current and savings accounts, fixed deposits, bills of exchange, housing loans, credit cards, personal loans and sale finance loans, hire-purchase and leasing, wealth management, and bancassurance products. The Commercial segment provides financial services and products comprising a range of credit facilities, which include short-term working capital, cash management, trade finance, transactional banking, advisory services, and treasury and money markets products. It also offers refinancing, hire purchase, and leasing services; venture capital services; car rental and personnel services; collection services; mutual funds and private fund management services; factoring and information technology services; and microfinance, real estate lease, asset management, and securities services, as well as operates as a life assurance and general insurance broker. In addition, the company develops, manages, and sells non-performing assets and other assets transferred from financial institutions. Bank of Ayudhya Public Company Limited was founded in 1945 and is headquartered in Bangkok, Thailand. Bank of Ayudhya Public Company Limited operates as a subsidiary of MUFG Bank, Ltd.",
     "current_price": 38.5,
     "pe_ratio": 8.67,
-    "dividend_yield": 3.18,
+    "dividend_yield": 3.12,
     "high_1m": 40.2,
     "low_1m": 36.9,
     "support_levels": [
@@ -42791,7 +42807,7 @@ var STOCKS_DATABASE = {
     "business_summary": "BBGI Public Company Limited, together with its subsidiaries, manufactures and distributes biofuel and related products in Thailand. It operates in three segments: Biodiesel, Ethanol, and Others. The company offers biodiesel products, such as glycerine and methyl ester products; and bioethanol products. It also provides bio-based products. BBGI Public Company Limited was incorporated in 2018 and is headquartered in Bangkok, Thailand.",
     "current_price": 5.22,
     "pe_ratio": 5.74,
-    "dividend_yield": 3.86,
+    "dividend_yield": 3.83,
     "high_1m": 5.58,
     "low_1m": 5.02,
     "support_levels": [
@@ -43328,7 +43344,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bluebik Group Public Company Limited is a service provider for software design and development, management strategic consulting, strategic project management, big data implementation and data analytics in Thailand and Laos. It operates through Management Consulting, Digital Excellence and Delivery, Strategic Project Management Office, and Big Data and Advanced Analytics segments. The company offers management consulting services; strategic project management office services, including business requirement gathering and design, change management strategy development, digital transformation roadmap, strategic vendor selection, and demand management services; and digital excellence and delivery services comprising enterprise architecture consulting and software development, automated QA and testing, software and microservice modernization, agile delivery, DevSecOps, cloud migration, multi-/hybrid-cloud implementation, and cloud optimization and managed services. It also provides big data and artificial intelligence services, such as data and AI strategy, data governance, data platform implementation, data lake/data warehouse implementation, data analytics/machine learning modeling, and data visualization services; and cybersecurity and digital trust services, including business-cybersecurity alignment and strategy, cybersecurity assessment, and security hardening and implementation, as well as cyber response, remediation, and forensic. In addition, it offers Dynamics 365 finance and supply chain, business and robotic process automation, and low-code platform implementation services; experience design services comprising user research and persona creation, user journey mapping, information architecture, wireframe and prototype, UI design, and usability test services; and SAP ERP advisory, implementation services, SAP S/4 HANA on-premises & cloud solutions, data extraction & transformation. The company was incorporated in 2013 and is based in Bangkok, Thailand.",
     "current_price": 19.2,
     "pe_ratio": 10.55,
-    "dividend_yield": 2.45,
+    "dividend_yield": 2.5,
     "high_1m": 20.25,
     "low_1m": 15.95,
     "support_levels": [
@@ -44927,7 +44943,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bangkok Chain Hospital Public Company Limited, together with its subsidiaries, operates private hospitals in Bangkok vicinity, Chiang Rai, Saraburi, Nonthaburi, Pathumthani, Ayudhaya, Chachoengsao, Prachinburi, Sa Kaeo Province, and Lao People's Democratic Republic. It offers diagnosis, treatment, prevention, rehabilitation services for heart disease; open heart surgery to provide heart care and clinical treatment by cardiologists; and medical supports. The company also operates diagnostic imaging centers; eye centers that provide eye examination, treatment, and surgery services; cancer centers that offer services ranging from screening, diagnosis, and chemotherapy; fertility centers for infertility treatment, as well as diabetic wound treatment centers. In addition, the company sells health-related drinks; provides medical analysis and research services; and develops package computer programs. The company was founded in 1984 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 11.4,
     "pe_ratio": 21.11,
-    "dividend_yield": 3.96,
+    "dividend_yield": 3.95,
     "high_1m": 11.95,
     "low_1m": 10.95,
     "support_levels": [
@@ -46025,7 +46041,7 @@ var STOCKS_DATABASE = {
     "business_summary": "BCPG Public Company Limited, a renewable energy company, engages in the solar power, hydropower, wind power, and natural gas businesses in Thailand, Japan, Laos, and Taiwan. It operates through Production and Distribution of Electricity; and Oil Storage and Seaport Service segments. The company offers smart energy solutions, including blockchain-based peer-to-peer energy trading project; energy management system; district cooling system; battery; and decarbonization solutions. It also develops transmission line systems and oil terminal. In addition, the company operates as an EPC contractor that provides operation and maintenance services. Further, it provides project development, construction, and operation management; investment management; and asset management services. The company was incorporated in 2015 and is headquartered in Bangkok, Thailand. BCPG Public Company Limited is a subsidiary of Bangchak Corporation Public Company Limited.",
     "current_price": 6.64,
     "pe_ratio": 7.22,
-    "dividend_yield": 6.06,
+    "dividend_yield": 6.02,
     "high_1m": 6.76,
     "low_1m": 6.28,
     "support_levels": [
@@ -46575,7 +46591,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Birla Carbon (Thailand) Public Company Limited engages in the manufacture and sale of carbon black. Its carbon solutions are used in tires, mechanical rubber goods, plastics, inks, coatings, energy systems, adhesives and sealants, and nonocyl applications. The company operates in Thailand, Vietnam, Japan, the Philippines, Indonesia, Malaysia, Pakistan, Australia, and internationally. The company was formerly known as Thai Carbon Black Public Company Limited and changed its name to Birla Carbon (Thailand) Public Company Limited in July 2018. The company was founded in 1978 and is headquartered in Bangkok, Thailand.",
     "current_price": 50.75,
     "pe_ratio": 7.71,
-    "dividend_yield": 1.96,
+    "dividend_yield": 1.97,
     "high_1m": 57.0,
     "low_1m": 49.0,
     "support_levels": [
@@ -49848,7 +49864,7 @@ var STOCKS_DATABASE = {
     "name": "Bound and Beyond Public Company Limited",
     "business_summary": "Bound and Beyond Public Company Limited, together with its subsidiaries, invests in, develops, and operates hotel and hospitality business in Thailand. It operates in two segments: Hotel and Other Services. The company owns hotels under the Four Seasons Hotel Bangkok and Capella Bangkok names. It also engages in the trading of various base metals and by-products; and provision of food and beverage services. Bound and Beyond Public Company Limited was founded in 1981 and is based in Bangkok, Thailand.",
     "current_price": 6.96,
-    "pe_ratio": 13.92,
+    "pe_ratio": 13.38,
     "dividend_yield": 0.0,
     "high_1m": 7.94,
     "low_1m": 6.7,
@@ -50950,7 +50966,7 @@ var STOCKS_DATABASE = {
     "business_summary": "B.Grimm Power Public Company Limited, together with its subsidiaries, engages in the development, financing, construction, and operation of green-field power plants in Thailand and internationally. The company operates through Electricity Generating and Other Businesses segments. The Electricity Generation segment generates and distributes electricity for the government sectors and industrial users and procure and wholesale liquefied natural gas. The Other Businesses segment provides investment holding, maintenance, and operating services for power plants. It generates electricity through solar, hydro, and wind power; invests in electric, solar, and renewable power business; develops electricity generation systems; and manages smart grid networks. The company is also involved in solar power plant project management; procurement and wholesale natural gas; land development for power plant project; and operation and maintenance service, as well as management consulting. In addition, it It generates and distributes electricity for the government sectors and industrial users. The company operates in Vietnam, Cambodia, the United States, the Republic of Korea, and the Philippines. B.Grimm Power Public Company Limited was founded in 1878 and is headquartered in Bangkok, Thailand.",
     "current_price": 19.6,
     "pe_ratio": 28.41,
-    "dividend_yield": 2.11,
+    "dividend_yield": 2.1,
     "high_1m": 22.3,
     "low_1m": 18.75,
     "support_levels": [
@@ -52051,7 +52067,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bumrungrad Hospital Public Company Limited owns and operates hospitals and healthcare centers in Thailand and internationally. It offers services in the areas of allergy, arrhythmia, behavioural health, breast, home, heart valve, robotic surgery, rehabilitation, spine, pediatrics, colorectal surgery, complex coronary artery intervention, comprehensive sleep, cornea transplant, dental, diagnostic, dialysis, radiology and nuclear medicine, digestive disease, ear, nose, throat, emergency, endocrinology, esperance, diabetes, expatriate liaison, eye, fertility, gastrointestinal motility, health screening, holistic wound care, horizon regional cancer, hyperbaric oxygen therapy, nephrology, neuroscience, orthopaedics, perinatal, plastic surgery, pulmonary, refractive surgery, memory, robotic scoliosis, skin, sports medicine and joint, surgery, travel medicine, urology, scientific wellness, skin and aesthetic, and women's centers. The company also operates breastfeeding, Yangon, COVID-19 recovery, IVF, hearing and balance, medical, new life healthy aging, Parkinson's disease and movement disorders, pride, surgery, and vaccine clinics and centers. In addition, it operates spine institute, heart institute, and intensive care unit; and offers nutrition services, pharmacy services, preventive genomics and integrative medicine services. Bumrungrad Hospital Public Company Limited was founded in 1975 and is based in Bangkok, Thailand.",
     "current_price": 188.0,
     "pe_ratio": 21.39,
-    "dividend_yield": 4.29,
+    "dividend_yield": 4.26,
     "high_1m": 205.0,
     "low_1m": 178.0,
     "support_levels": [
@@ -52601,7 +52617,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Big Camera Corporation Public Company Limited, together with its subsidiaries, distributes cameras and photography-related products in Thailand. The company offers digital cameras, lens, cinema cameras, action and 360 cameras, camcorders video cameras, drones, instant cameras and films, gimbal stabilizers, camera flashes, loupe magnifier, range finder, studio lighting, microphones, and audio equipment, and video production equipment. It also provides monitors and displays, filters, memory cards, batteries and chargers, camera bags and straps, tripods, dry cabinets, binoculars, photo printers, grips, DJI parts, and camera care and other products. In addition, it provides mobile phones, and photography and mobile phone related products; and related services, such as photographic processing and photographic equipment repair services, etc. Further, the company is involved in the printing business. Big Camera Corporation Public Company Limited was founded in 1980 and is based in Bangkok, Thailand.",
     "current_price": 0.29,
     "pe_ratio": 9.67,
-    "dividend_yield": 3.57,
+    "dividend_yield": 3.45,
     "high_1m": 0.3,
     "low_1m": 0.27,
     "support_levels": [
@@ -54606,7 +54622,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bioscience Animal Health Public Company Limited, together with its subsidiaries, manufactures, imports, and distributes pharmaceutical supplies, devices, equipment, and products for livestock and companion animals in Thailand and internationally. The company offers antibiotics, additives, injections, mold inhibitors, water-soluble products, vaccines, hormones, and Bismix B and SD series. It also provides products for livestock and pets, as well as trading services. In addition, the company offers farm production consultant; disease prevention and monitoring; serological diagnostic; farm biosecurity and sanitation; raw material, feed chemical, physical, and mycotoxin analysis; feed formulation; repacking and remixing and OEM Product; and farm human resource and training services. Further, it provides animal health products; nutrition products; diagnostic products, such as test kits and diagnostic medical devices; consulting services about testing method, installation, and laboratory protocol; complete feed products; ingredient products; and animal carcass incinerators. The company serves feed mills, integrated farms, agents, veterinary hospitals and clinics, pet shops, and modern trade and e-commerce customers. It exports its products. Bioscience Animal Health Public Company Limited was incorporated in 2004 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 1.94,
     "pe_ratio": 14.92,
-    "dividend_yield": 6.15,
+    "dividend_yield": 6.19,
     "high_1m": 2.06,
     "low_1m": 1.93,
     "support_levels": [
@@ -55153,7 +55169,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Business Alignment Public Company Limited sells medical equipment in Thailand. It operates through two segments, Sales of medical equipment and Hospital operations. The company is also involved in medical equipment installation and related activities, such as building construction for locating medical equipment; provision of repair and maintenance; and medical equipment efficiency increasing services. In addition, it engages in the operation of specialized cancer treatment hospitals, including medical services, hospital rooms, medicines, and medical supplies. The company serves medical university-affiliated hospitals, cancer hospitals under the department of medical services, other government hospitals, public healthcare agencies, and private hospitals. Business Alignment Public Company Limited was incorporated in 2000 and is based in Bangkok, Thailand.",
     "current_price": 5.8,
     "pe_ratio": 11.15,
-    "dividend_yield": 8.65,
+    "dividend_yield": 8.62,
     "high_1m": 5.9,
     "low_1m": 5.62,
     "support_levels": [
@@ -55702,7 +55718,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Berli Jucker Public Company Limited manufactures, distributes, and services for packaging, consumer, healthcare and technical, and modern retail supply chain businesses in Thailand. It designs, manufactures, markets, and distributes glass, aluminum cans, and plastic packaging products. The company also provides Cellox facial tissues and toilet paper, Zilk toilet papers, Maxmo multi-purpose papers, Tasto potato chips, Dozo rice crackers, Party and Campus extruded snacks, Parrot soaps, and Dermapon baby soaps; and logistics services. It distributes pharmaceutical and healthcare products, medical imaging, and medical equipment and supplies; solutions for graphic, stationery, and specialty products; and industrial chemical ingredients, engineering products and systems, galvanized steel structures, and digital printing technology. The company also operates network of multiple physical and online store; and wholesale business serving B2B customer, bookstore, coffee shop, and drug store businesses. It provides food supplements and cosmetics; offers customs clearing, warehousing, transportation, and distribution services; manufactures snack food and dairy products; operates a non-alcohol beverage shop; sells imaging products, construction supplies, and animal feeds; and provides confectionery, sanitary paper, tofu, soymilk, and kimchi products. The company also offers agent and investment services; rental spaces; seminar and training center; consultant services for product analysis and data collection; land transport and freight services; solar and wind power, real estate, bill payment, information, franchise, and e-commerce services; distributor of security equipment and service maintenance; and real estate consulting and merchandise sourcing services, as well as invests in energy business; trades in equipment for power systems; and retails books and magazines. Berli Jucker Public Company Limited was founded in 1882 and is based in Bangkok, Thailand.",
     "current_price": 21.25,
     "pe_ratio": 12.8,
-    "dividend_yield": 2.54,
+    "dividend_yield": 2.49,
     "high_1m": 22.35,
     "low_1m": 19.55,
     "support_levels": [
@@ -56252,7 +56268,7 @@ var STOCKS_DATABASE = {
     "business_summary": "BJC Heavy Industries Public Company Limited manufactures and sells fabricated steel and equipment and provides modularization services in Thailand and internationally. It operates through Contract Revenues and Service Income segments. The company fabricates steel into various steel structures by cutting, bending, welding, and assembling structural steel, steel pipes, and components for use in piping spools, reformers and heaters, pressure vessels, and storage tanks. It also executes large-scale modularization projects; builds steel structures for mines, power plants, and industrial plants; and manufactures and sells a range of precast concrete products, including core loc breakwater, port construction materials, railway sleepers, pre-stressed concrete panels, and large files for use in the construction of harbors, bridges, and railways. In addition, the company provides built-up beams, as well as grating, galvanizing, and post-weld heat treatment services. Further, it serves oil and gas, mining, petrochemical, refining, power, and other industries. BJC Heavy Industries Public Company Limited was incorporated in 1994 and is headquartered in Rayong, Thailand.",
     "current_price": 2.76,
     "pe_ratio": 23.0,
-    "dividend_yield": 2.51,
+    "dividend_yield": 2.48,
     "high_1m": 3.08,
     "low_1m": 2.68,
     "support_levels": [
@@ -56813,9 +56829,9 @@ var STOCKS_DATABASE = {
       0.83,
       0.86
     ],
-    "upcoming_xd": "2027-01-17",
+    "upcoming_xd": "2027-01-18",
     "upcoming_dividend_amount": 0.06,
-    "upcoming_payment_date": "2027-02-01",
+    "upcoming_payment_date": "2027-02-02",
     "dividend_history": [
       {
         "date": "2025-05-26",
@@ -58384,7 +58400,7 @@ var STOCKS_DATABASE = {
     "business_summary": "BKI Holdings Public Company Limited engages in the provision of non-life insurance in Thailand. It operates through Motor, Non-motor, Total insurance segments, and Others segments. The company offers travel accident, personal accident, motor, health, property, third party liability, business all risks, engineering, marine and cargo, aviation, transportation, and miscellaneous insurance products, as well as insurance for homes, shops, and business establishments. BKI Holdings Public Company Limited was incorporated in 1947 and is headquartered in Bangkok, Thailand.",
     "current_price": 404.0,
     "pe_ratio": 11.3,
-    "dividend_yield": 4.97,
+    "dividend_yield": 4.89,
     "high_1m": 404.0,
     "low_1m": 392.5,
     "support_levels": [
@@ -58930,7 +58946,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bangkok Life Assurance Public Company Limited, together with its subsidiaries, provides life insurance services in Thailand. The company's life insurance products include protection, savings, education, pension, health, critical illness, total permanent disability, and accident plans products. It also provides group insurance; and general insurance products comprises personal and business all risks insurance products, including fire, motor, burglary, personal accident, accident and personal health, travel accident, cancer, golfer's indemnity, home multicover, medical malpractice liability, business interruption, marine, hull, workmen's compensation, money, contractors' plant and equipment, contractors' all risks, erection all risks, boiler and pressure vessel, electronic equipment, industrial all risks, public liability, neon-sign, plate glass, fidelity guarantee, group accident and health, and shop multicover insurance products. In addition, the company offers bancassurance products, including credit protection insurance; and foreign investment, mixed, long-term equity, equity, money market, fixed income, and retirement mutual funds, as well as alternative and super saving funds. Further, it provides individual and legal entity business loans. The company also provides its services through online channels. Bangkok Life Assurance Public Company Limited was founded in 1951 and is headquartered in Bangkok, Thailand.",
     "current_price": 20.3,
     "pe_ratio": 5.72,
-    "dividend_yield": 4.0,
+    "dividend_yield": 4.04,
     "high_1m": 21.5,
     "low_1m": 20.05,
     "support_levels": [
@@ -61093,7 +61109,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Bangkok Sheet Metal Public Company Limited, together with its subsidiaries, manufactures and distributes metal forming products in Thailand and internationally. The company offers metal trunking and white conduit products; communication racks, cabinets, and enclosures; electrical switchboards and lighting fixtures; fabrication and metalworking products; mold and die making products, and machine tools and equipment; and sheet metal, press, machine, and assembly parts. It also provides design, development, machinery, and automation services. The company offers its products under the BM, BSM, BS, and BEST brands. Its products are used for commercial and residential buildings; and factories and infrastructure projects. Bangkok Sheet Metal Public Company Limited was founded in 1995 and is headquartered in Samut Prakan, Thailand.",
     "current_price": 1.26,
     "pe_ratio": 7.41,
-    "dividend_yield": 4.0,
+    "dividend_yield": 3.97,
     "high_1m": 1.3,
     "low_1m": 1.19,
     "support_levels": [
@@ -62190,7 +62206,7 @@ var STOCKS_DATABASE = {
     "business_summary": "BPS Technology Public Company Limited engages in the distribution of electrical connectivity equipment, technology related products, and solar cell products in Thailand. It operates through Sales, Service, and Fiber Optic Network segments. The company offers one smart supply (OSS), which includes construction materials and hardware; electrical appliances, plumbing, air conditioning; electrical and communication equipment; and data center and UPS. It also provides one smart builder (OSB), comprising ERV Air solution, water filter, smart network, security system, solar rooftop, and EV charger; and one smart factory (OSF), including data centers, building operation digital assistance, grounding/lightning protection, SVG power quality solutions, and smart factory solutions. The company was formerly known as Bigphaisan Project Company Limited. BPS Technology Public Company Limited was incorporated in 2001 and is headquartered in Samut Prakan, Thailand.",
     "current_price": 0.63,
     "pe_ratio": 21.0,
-    "dividend_yield": 2.02,
+    "dividend_yield": 1.98,
     "high_1m": 0.71,
     "low_1m": 0.5,
     "support_levels": [
@@ -64341,7 +64357,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Buriram Sugar Public Company Limited, together with its subsidiaries, engages in the manufacture and distribution of sugar and molasses in Thailand and internationally. The company operates through Production and Distribution of Sugar and Molasses; Distribution of Agricultural Products; Production and Distribution of Electricity and Steam; and Other segments. It offers raw, bulk raw or very high polarization, golden cane, white, and refined sugar products. The company is also involved in operation and construction of biomass power plant; produces organic fertilizer and organic chemical fertilizer using filter cakes; and wood pellet business. In addition, it engages in the manufacture and distribution of consumer packaging made from bagasse and other natural materials; manufacture and distribution of electricity and steam, and sugar; and provision of logistics services, including land and sea, as well as domestic and international. The company was incorporated in 1963 and is headquartered in Buriram, Thailand. Buriram Sugar Public Company Limited operates as a subsidiary of Buriram Capital Co., Ltd.",
     "current_price": 3.54,
     "pe_ratio": 17.7,
-    "dividend_yield": 4.61,
+    "dividend_yield": 4.66,
     "high_1m": 3.58,
     "low_1m": 3.42,
     "support_levels": [
@@ -66529,7 +66545,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Betagro Public Company Limited operates through agro-industrial and food business in Thailand, Southeast Asia, the rest of Asia, and internationally. It operates through four segments: Agro Business, Consumer Food Business, Pet Business, and Others. The company produces and distributes livestock and aquaculture feed under the Betagro, BE-LAC, P-LAC, FARM, Balance, MASTER, BIO, and Amina brand names; animal pharmaceuticals, supplements, and hygienic products under the Better Pharma and Nexgen brand names; and packaged fresh, frozen chicken meat, pork meat, eggs, processed food and meat under the BETAGRO, S-Pure, and ITOHAM brands. It provides poultry, pork meat, eggs, processed food and meat, and other food products; fresh pork and poultry products; and pet food products, including snacks for dogs and cats, as well as pet care products, such as medicine, supplementary food, and shampoo. In addition, the company engages in the sale and provision of farm equipment installation services, comprising ventilation systems, feeding, water, layer cage, heating and composter systems, silometric sensors; provides laboratory testing services; leftover animal parts from the slaughterhouse process; rearing and sale of live chicken, pig, fish to farm and industrial processors; swine, poultry, and egg production; operates feed mills, breeding and finishing pig farms, fattening swine and chicken, layer farms, fattening pig contract farms, broiler contract farms with local farmers, poultry farms, Betagro shops, and slaughterhouses; and swine breeder trading. Further, the company operates through consumer food, non-packaged meat products, co-products and by-products, other food, livestock, pet, and other business. Additionally, it sells swine raised free of certain diseases and is involved in the manufacturing and distribution of concentrated soup and extracted oil from animal bones. The company was founded in 1967 and is headquartered in Bangkok, Thailand.",
     "current_price": 22.0,
     "pe_ratio": 10.68,
-    "dividend_yield": 6.87,
+    "dividend_yield": 6.82,
     "high_1m": 22.45,
     "low_1m": 20.3,
     "support_levels": [
@@ -69229,7 +69245,7 @@ var STOCKS_DATABASE = {
     "business_summary": "BlueVenture Group Public Company Limited provides software solutions in the motor claim industry in Thailand. The company offers AI solutions for motor claims management comprising AI Review for use in automating claims settlement process; and AI Estimate for visual assessments to understand damage and accelerate claims. It also provides claim notification suite, such as M-Survey, a system that combines a platform between web applications and mobile apps; e-Survey, a system that helps surveyors to collect relevant information at the accident scene; and CarMate, a mobile application that includes services for various vehicle usage. In addition, the company offers claim settlement suite, including e-Claim, an auto repair claim system; e-Part, an auto parts ordering system spare part management software between insurance companies and parts stores; and e-Auction, a vehicle auction system. Further, it provides garage management solutions comprising e-Catalogue that helps garages to find the right parts and labor prices; e-Garage, a garage management system for cash type customers; m-Service, a mobile application solution for service providers; and Image gallery for taking pictures and submit the quotation for repair, as well as enhancement modules, including VDO call, photo guide, and business intelligence dashboard. The company was formerly known as EMCS Thai Co., Ltd. and changed its name to BlueVenture Group Public Company Limited in July 2022. BlueVenture Group Public Company Limited was founded in 2000 and is based in Bangkok, Thailand. BlueVenture Group Public Company Limited is a subsidiary of Thai Reinsurance Public Company Limited.",
     "current_price": 1.49,
     "pe_ratio": 16.56,
-    "dividend_yield": 5.4,
+    "dividend_yield": 5.44,
     "high_1m": 1.54,
     "low_1m": 1.46,
     "support_levels": [
@@ -71377,7 +71393,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Carabao Group Public Company Limited, through its subsidiaries, manufactures, markets, distributes, and sells beverages in Thailand and internationally. The company's products primarily include carbonated and non-carbonated energy drinks, vitamin C drinks, sport drinks, coffee products, and drinking water under the Carabao, Carabao Sport, and Woody C+ Lock brands. It also manufactures and distributes bottles, glass products, aluminum cans, and packaging products. In addition, the company is involved in the investment, data and distribution management, and trading activities. Carabao Group Public Company Limited was founded in 2001 and is headquartered in Bangkok, Thailand.",
     "current_price": 65.0,
     "pe_ratio": 29.82,
-    "dividend_yield": 2.42,
+    "dividend_yield": 2.46,
     "high_1m": 67.75,
     "low_1m": 53.75,
     "support_levels": [
@@ -73562,7 +73578,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Central Plaza Hotel Public Company Limited, together with its subsidiaries, engages in the hotel business in Thailand, the Republic of Maldives, and Japan. It operates in two segments, Hotel and Related Services Operation; and Food and Ice-Cream. It is also involved in the food and beverage, hotel management, import and export, and labour contracting businesses, as well as operates learning centre. In addition, the company operates through Centara Reserve, The Centara Collection, Centara Grand, Centara, Centara Life, COSI, SPA Cenvaree, and Centara The1 brands. Central Plaza Hotel Public Company Limited was founded in 1980 and is based in Bangkok, Thailand.",
     "current_price": 43.5,
     "pe_ratio": 15.93,
-    "dividend_yield": 1.52,
+    "dividend_yield": 1.54,
     "high_1m": 48.7,
     "low_1m": 42.0,
     "support_levels": [
@@ -74112,7 +74128,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Chamni's Eye Public Company Limited, together with its subsidiaries, engages in the still image production and retouching for advertising media in Thailand. The company is involved in the moving image production and editing for advertising media; and studio rental services. It also offers end-to-end creative and production services, including brand strategy, creative development, advertising production, social media management, media planning and buying, and online publishing platform, as well as sound recording, editing film, and video services. The company was founded in 1991 and is based in Bangkok, Thailand.",
     "current_price": 0.78,
     "pe_ratio": null,
-    "dividend_yield": 9.38,
+    "dividend_yield": 9.62,
     "high_1m": 0.98,
     "low_1m": 0.78,
     "support_levels": [
@@ -76759,7 +76775,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Chin Huay Public Company Limited, together with its subsidiaries, manufactures and distributes canned food, dried fruits, and fried vegetables and fruits. It operates in three segments: Canned Food, Dried Fruit, and Healthy Snacks. The company offers its products under the Sumaco, MeBle, Chinhuay, Eros, Bangkok Tasty, Khmer Tasty brands. It is also involved in investment in overseas market; and trading activities. The company operates in Thailand, the United States, Japan, Canada, Italy, Mauritius, China, Hong Kong, the United Arab Emirates, India, Australia, New Zealand, the Kingdom of Saudi Arabia, Norway, and internationally. Chin Huay Public Company Limited was founded in 1925 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.34,
     "pe_ratio": null,
-    "dividend_yield": 2.26,
+    "dividend_yield": 2.24,
     "high_1m": 1.39,
     "low_1m": 1.32,
     "support_levels": [
@@ -77284,7 +77300,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Chaosua Foods Industry Public Company Limited, together with its subsidiaries, manufactures and distributes snacks and processed meat products in Thailand, China, the United States, Hong Kong, Australia, and internationally. It operates in two segments, Snacks and Meal. The company offers snack products, including rice crackers, pork sticks, crispy pork, cereal crackers, cashew nut bars, white and black sesame bars, and peanut bars and nougats; ready-to-cook food products, such as Chinese-style sausages and stir-fried noodles; and ready-to-eat meals comprising chili paste, roasted pork, and pork floss, strips, and jerky. It also provides mini rice chips; fish sticks, chips, and skins; grain crackers; desserts; drinks; and health products, as well as gift sets. In addition, the company engages in the import and distribution of consumer products. It exports its products. The company was founded in 1958 and is headquartered in Nakhon Ratchasima, Thailand.",
     "current_price": 3.9,
     "pe_ratio": 14.44,
-    "dividend_yield": 4.27,
+    "dividend_yield": 4.36,
     "high_1m": 4.0,
     "low_1m": 3.78,
     "support_levels": [
@@ -77807,7 +77823,7 @@ var STOCKS_DATABASE = {
     "support_levels": [
       15.11,
       16.5,
-      20.1
+      20.08
     ],
     "resistance_levels": [
       21.4
@@ -78337,6 +78353,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 20.8
+      },
+      {
+        "date": "2026-12-18",
+        "close": 20.7
       }
     ]
   },
@@ -84947,7 +84967,7 @@ var STOCKS_DATABASE = {
     "pe_ratio": 38.33,
     "dividend_yield": 0.0,
     "high_1m": 1.15,
-    "low_1m": 0.59,
+    "low_1m": 0.61,
     "support_levels": [
       0.58,
       1.14
@@ -86021,7 +86041,7 @@ var STOCKS_DATABASE = {
     "business_summary": "CH. Karnchang Public Company Limited, together with its subsidiaries, provides construction services in Thailand and the Lao People's Democratic Republic. It operates through two segments, Construction and Related Service and Investment in Infrastructure Business. The company engages in the construction of mass rapid transit systems, airports, roads and expressways, energy projects, water supply and harbour projects, and buildings. It also invests in infrastructure project development business; and sells construction materials. The company serves government agencies and private customers. CH. Karnchang Public Company Limited was founded in 1972 and is based in Bangkok, Thailand.",
     "current_price": 17.55,
     "pe_ratio": 10.32,
-    "dividend_yield": 2.32,
+    "dividend_yield": 2.28,
     "high_1m": 18.5,
     "low_1m": 15.85,
     "support_levels": [
@@ -86571,7 +86591,7 @@ var STOCKS_DATABASE = {
     "business_summary": "CK Power Public Company Limited, through its subsidiaries, generates and sells electricity and steam in Thailand and Lao People's Democratic Republic. It operates through three segments: Generation of Electricity from Hydroelectric Power, Generation of Electricity from Solar Power, Generation of Electricity from Thermal Power. The company operates 3 hydro power plants with a capacity of 3,360 megawatts (MW); 13 solar power plants with a capacity of 42 MW; and 2 cogeneration power plants with installed capacity of 238 MW. It also invests in companies related to the generation of electricity for sales. In addition, the company provides consulting and other services related to electricity generating projects in both domestically and internationally; and project management services. CK Power Public Company Limited was incorporated in 2011 and is based in Bangkok, Thailand.",
     "current_price": 2.2,
     "pe_ratio": 10.0,
-    "dividend_yield": 4.04,
+    "dividend_yield": 4.0,
     "high_1m": 2.24,
     "low_1m": 2.14,
     "support_levels": [
@@ -87701,7 +87721,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Chememan Public Company Limited, together with its subsidiaries, manufactures and distributes mineral lime and chemical products in Thailand and internationally. The company offers quicklime, hydrated lime, as well as chemical grade and construction limestone. Its products are used in mining, iron and steel, building material and construction, pulp and paper, glass and bottles, specialty fiberglass, bioplastic, sugar, environmental, chemical, and agriculture industries, as well as precipitated calcium carbonate industry. It also provides dump and tank trucks transportation services, as well as material handling and technical support services. In addition, it offers market study and lime quality assurance services. The company was incorporated in 2003 and is based in Bangkok, Thailand.",
     "current_price": 2.76,
     "pe_ratio": 6.27,
-    "dividend_yield": 5.47,
+    "dividend_yield": 5.43,
     "high_1m": 2.84,
     "low_1m": 2.62,
     "support_levels": [
@@ -89331,7 +89351,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Chiang Mai Ram Medical Business Public Company Limited provides medical services in Thailand. It operates hospitals under the Lanna Hospital name, as well as engages in the sales of medicine and medical supplies. The company was founded in 1974 and is headquartered in Chiang Mai, Thailand. Chiang Mai Ram Medical Business Public Company Limited is a subsidiary of Vibhavadi Medical Center Public Company Limited.",
     "current_price": 1.3,
     "pe_ratio": 2.06,
-    "dividend_yield": 8.09,
+    "dividend_yield": 8.02,
     "high_1m": 1.32,
     "low_1m": 1.18,
     "support_levels": [
@@ -91345,7 +91365,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Christiani & Nielsen (Thai) Public Company Limited, together with its subsidiaries, provides construction services for government and private sectors. It operates in two segments Construction services, and Sales and Service. The company engages in the civil and infrastructure; general buildings and hospitality; power and petrochemicals; and industrial facilities and hypermarkets business, as well as property development business. It also provides services for energy solutions in solar, wind, and other renewable energy sectors; and develops renewable energy-based power producing facilities. The company was formerly known as Christiani & Nielsen (Siam) Ltd. and changed its name to Christiani & Nielsen (Thai) Public Company Limited in November 1992. The company was founded in 1904 and is headquartered in Bangkok, Thailand. Christiani & Nielsen (Thai) Public Company Limited operates as a subsidiary of Globex Corporation Limited.",
     "current_price": 1.98,
     "pe_ratio": 5.5,
-    "dividend_yield": 5.21,
+    "dividend_yield": 5.05,
     "high_1m": 3.06,
     "low_1m": 1.57,
     "support_levels": [
@@ -91896,7 +91916,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Coconut Public Company Limited produces and distributes coconut products in Asia, the United States, Europe, the Middle East, Oceania, and Africa. The company operates through three segments: Coconut Milk, Coconut Water, and Pet Food. It offers Thai food, desserts, and street food products. The company provides coconut milk and cream, condensed coconut milk, whipping coconut creams, and Thai curry soups; coconut water, coconut milk beverage, customized formula beverages, plant-based milk, basil seed drinks, coconut coffee, coconut milk drink with nata de coco, drinking water, and coconut drinking yogurt, as well as coconut rolls, fruit preparation products, juice in gallon for HORECA, and frozen coconut under the THAI COCO and COCOBURI brands. It also exports its products. Thai Coconut Public Company Limited was founded in 2008 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 4.72,
     "pe_ratio": 20.52,
-    "dividend_yield": 2.55,
+    "dividend_yield": 2.54,
     "high_1m": 4.94,
     "low_1m": 4.68,
     "support_levels": [
@@ -92968,7 +92988,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Com7 Public Company Limited, together with its subsidiaries, engages in the retail business of information technology (IT) products in Thailand. It sells IT products, desktop computers, mobile phones, and accessories. The company also provides repair services for IT gadgets; financial services for mobiles, and other related services, as well as sells pet feeds. In addition, it is involved in software development; operating training centers; provision of car, fire, marine, and other insurance products, as well as ICT infrastructure solutions; sale of pet food, EV cars and providing repair and maintenance services for EV cars; providing rental services and financial services for EV cars and other relevant services; equipment and supplies, and solar cells. The company operates a chain of retail stores, as well as engages in the wholesale business. Com7 Public Company Limited was founded in 2004 and is based in Bangkok, Thailand.",
     "current_price": 30.7,
     "pe_ratio": 14.28,
-    "dividend_yield": 3.61,
+    "dividend_yield": 3.58,
     "high_1m": 32.0,
     "low_1m": 29.8,
     "support_levels": [
@@ -94034,6 +94054,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 0.46
+      },
+      {
+        "date": "2026-12-18",
+        "close": 0.46
       }
     ]
   },
@@ -94043,7 +94067,7 @@ var STOCKS_DATABASE = {
     "business_summary": "CP ALL Public Company Limited, together with its subsidiaries, operates convenience stores under the 7-Eleven name to other retailers primarily in Thailand, Malaysia, and internationally. The company operates through four segments: Convenience stores, Wholesale, Retail and Mall, and Other. It also operates frozen food plants and bakeries; distributes various commercial cards and tickets, and hardware and equipment; manufactures, imports, exports, distributes, and trades in food products. In addition, the company designs and develops IT system; and offers bill payment, training and seminar, digital technology, marketing activity, electronic payment agent, asset counting, logistics and distribution of merchandise, technical and supporting services, warehouse management, consulting, building rental, and freight, delivery, and rental services. Further, the company engages in e-commerce, catalog, insurance broker, and telecommunication businesses; commercial trading; investing in retail business and mall, and commercial space management; and distribution, installation, repair, and maintenance of retail equipment, as well as production of roasted coffee beans. Additionally, it operates food and beverages stores, restaurant, and educational institutions; provides educational development fund; produces ready-to-eat meals, raw materials, and dairy products; and distributes goods and equipment for convenience stores. It is also involved in retail and related business operation under the Lotus's brand name; operation of stores under Makro name; and production of raw and cooked protein products. The company was formerly known as C.P. Seven Eleven Public Company Limited. CP ALL Public Company Limited was founded in 1988 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 50.5,
     "pe_ratio": 15.26,
-    "dividend_yield": 3.25,
+    "dividend_yield": 3.27,
     "high_1m": 51.5,
     "low_1m": 48.8,
     "support_levels": [
@@ -95638,7 +95662,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Charoen Pokphand Foods Public Company Limited, together its subsidiaries, operates in the agro-industrial and integrated food businesses in Thailand and internationally. It operates in two segments, Livestock Business and Aquaculture Business. The company produces and sells swine, chicken, duck, pigs, shrimp, and fish feed; and breeds and farms swine, broiler, layer, duck, and shrimp.It is also involved in the animal feed raw materials distribution, food products wholesale and retail, property investment, property lease-out, shrimp hatchery, and animal feedmill businesses. In addition, the company produces and distributes elite seeds, pet snack, chlortetracycline, aquatic feed, and seafood products; and imports and distributes eggs, fresh and processed meat, milk products, frozen fruit, and ready to eat products. Further, it provides consulting, management and advisory, financial guarantee, biological waste management, information technology, food research and development, and financial services. Additionally, the company engages in the operation of food processing plants, slaughterhouses, and training centers; agricultural and livestock farming; chicken integration business; provision and development of asian food products; swine farm construction activities; and research, development, and trading of animal health products. It also exports its products. Charoen Pokphand Foods Public Company Limited has strategic cooperation with FPT Corporation to advance AI-led and digital transformation in agri-food value chains. The company Limited was incorporated in 1978 and is headquartered in Bangkok, Thailand.",
     "current_price": 19.15,
     "pe_ratio": 10.35,
-    "dividend_yield": 4.64,
+    "dividend_yield": 4.7,
     "high_1m": 20.5,
     "low_1m": 19.0,
     "support_levels": [
@@ -96188,7 +96212,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Castle Peak Holdings Public Company Limited, together with its subsidiaries, engages in the manufacture and sale of garments in Thailand and internationally. The company operates in two segments, Garment Manufacturing and Development of Real Estate for Sale. It offers jackets, coats, vests, shirts, and pants for men, women, and kids under the BERGHAUS, PETER MILLAR, L.L.BEAN, J GALLERY, LANDS' END, G/FORE, and GENTEAL brands. The company was founded in 1981 and is based in Bangkok, Thailand.",
     "current_price": 10.4,
     "pe_ratio": 4.16,
-    "dividend_yield": 7.32,
+    "dividend_yield": 7.21,
     "high_1m": 10.55,
     "low_1m": 9.6,
     "support_levels": [
@@ -96718,7 +96742,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Chumporn Palm Oil Industry Public Company Limited, together with its subsidiaries, manufactures and distributes palm oil products in Thailand. The company operates through three segments: Palm Oil Products; Palm Seeds, Palm Sprouts and Others; and Electricity. It provides palm seeds and sprouts, palm seedlings, dolomite, palm fertilizer, palm kernel meal, and Trichoderma CPI plus, a vaccine for plant immunity; palm kernel oil, crude palm oil, refined palm kernel oil, pure palm oil, palm olein oil, and palm kernel fatty acids; and palm wax, and palm fatty acids. The company also offers oils in bottles, tins, and drums under the LEELA brand; and acts as an original equipment manufacturer. In addition, it produces and distributes electricity from biogas. Further, the company distributes its products through local department stores and online channels. Chumporn Palm Oil Industry Public Company Limited was incorporated in 1979 and is headquartered in Tha Sae, Thailand.",
     "current_price": 3.36,
     "pe_ratio": 12.0,
-    "dividend_yield": 7.89,
+    "dividend_yield": 8.04,
     "high_1m": 3.46,
     "low_1m": 3.26,
     "support_levels": [
@@ -98366,7 +98390,7 @@ var STOCKS_DATABASE = {
     "business_summary": "CPR Gomu Industrial Public Company Limited, together with its subsidiaries, engages in the production and sells of natural and synthetic rubber parts, and moldings for automobiles and motorcycles in Thailand. The company offers rubber bushes, dust cover torsion bars, insul-body and insul-eng MTG, rubber seats, rubberX-pin/gauges, bumper bounds, insul-exh. MTG, bushing, assy bounds, bush upr links, insul-trans hole, mudguards, seats, and oil strainers. It also produces and sells metal and metal pipes. CPR Gomu Industrial Public Company Limited was founded in 1974 and is based in Wang Noi, Thailand.",
     "current_price": 2.4,
     "pe_ratio": 48.0,
-    "dividend_yield": 1.42,
+    "dividend_yield": 1.46,
     "high_1m": 2.52,
     "low_1m": 2.3,
     "support_levels": [
@@ -98915,7 +98939,7 @@ var STOCKS_DATABASE = {
     "business_summary": "CPT Drives and Power Public Company Limited, together with its subsidiaries, engages in the distribution of electrical power and control systems used in industrial plants, including installation and construction of substations in Thailand. The company offers high voltage substations; cable and installation for industrial plants, and buildings and commercial complex; electrical power and control products, such as MV and LV switchgear panel, LV solar panel, drives solutions, motor and starter solution, and automation; and power quality solutions, including LV shunt capacitor banks products MV and HV shunt capacitor banks products, harmonic filtering products, static var generator products. and tools, software and equipment. It also provides design and engineering packages for HV substations, power system design and engineering, power quality solutions, power system design and engineering for renewable energy, and other services; power conversion and energy storage system; and commissioning, preventive maintenance, upgrade, and repair and retrofit services. CPT Drives and Power Public Company Limited was founded in 1994 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.97,
     "pe_ratio": 12.13,
-    "dividend_yield": 2.53,
+    "dividend_yield": 2.58,
     "high_1m": 1.1,
     "low_1m": 0.96,
     "support_levels": [
@@ -99448,7 +99472,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Copperwired Public Company Limited, together with its subsidiary, engages in the distribution and repairment of computers, mobile phones, and accessories in Thailand. It is also involved in the import, purchase, sale, and retail of computer and electronic accessories. Copperwired Public Company Limited was founded in 2000 and is headquartered in Nonthaburi, Thailand. Copperwired Public Company Limited is a subsidiary of Vnet Capital Co., Ltd.",
     "current_price": 2.56,
     "pe_ratio": 8.26,
-    "dividend_yield": 9.06,
+    "dividend_yield": 8.98,
     "high_1m": 2.6,
     "low_1m": 2.36,
     "support_levels": [
@@ -100534,7 +100558,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Central Retail Corporation Public Company Limited operates as a multi-format retailing business in Thailand, Italy, Vietnam, and internationally. It operates through three segments: Fashion, Food Products, and Hardline. The company is involved in investing; retail; service; trademark services; pet food and gadgets retail and services; supermarkets; E-commerce; outerwear manufacturing; importing and selling; office equipment retail; warehouse rental; software development; E-book store; IT services; distribution center; consultation service; manufactures and distributes furniture; stationary retail and franchisor; convenience stores and business member shops; wholesale business; and real estates; and hypermarket, as well as operates department stores. Central Retail Corporation Public Company Limited was founded in 1947 and is headquartered in Bangkok, Thailand.",
     "current_price": 29.9,
     "pe_ratio": 20.34,
-    "dividend_yield": 1.76,
+    "dividend_yield": 1.77,
     "high_1m": 33.6,
     "low_1m": 27.6,
     "support_levels": [
@@ -101595,7 +101619,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Credit Bank Public Company Limited provides financial services in Thailand. The company operates in two segments, e-Wallet Business and Banking Business. It offers saving deposits, current accounts, and fixed or certificate of deposits; business loans, such as SMEs and micro finance, and retail loans secured by residential property; and housing loans and home for cash, as well as personal loans, gold loans, and treasury activities. The company was formerly known as The Thai Credit Retail Bank Public Company Limited and changed its name to Thai Credit Bank Public Company Limited in September 2023. The company was incorporated in 1970 and is headquartered in Bangkok, Thailand. Thai Credit Bank Public Company Limited operates as a subsidiary of Vnb Holding Company Limited.",
     "current_price": 25.5,
     "pe_ratio": 6.91,
-    "dividend_yield": 3.83,
+    "dividend_yield": 3.84,
     "high_1m": 27.9,
     "low_1m": 23.35,
     "support_levels": [
@@ -102112,7 +102136,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Crown Seal Public Company Limited manufactures and sells caps for bottles in Thailand. The company operates through two segments, Manufacture and Sale of Caps; and Metal Sheets Printing Service. The company offers crown, pilfer-proof, ring pull, plastic, and composite caps, as well as spout caps, which are used as container seals for various drinks, such as carbonated drink, milk, beer, liquor, soda, drinking water, and medical supplies. It also provides hand crowner, maxi crimping, and anti-counterfeit screw cap sealing machines; and coating and printing services on steel and aluminum sheets, as well as printing plates. In addition, the company offers quality control services; packaging solutions; pre-sales and after-sales services; and equipment sale and services, as well as supplies spare parts. Further, it engages in the hiring of printing sheets for can; and manufactures and sells beverages, soft plastic, and packaging film. Crown Seal Public Company Limited was incorporated in 1968 and is headquartered in Pathum Thani, Thailand.",
     "current_price": 48.2,
     "pe_ratio": 7.77,
-    "dividend_yield": 4.78,
+    "dividend_yield": 4.67,
     "high_1m": 48.2,
     "low_1m": 46.8,
     "support_levels": [
@@ -103209,7 +103233,7 @@ var STOCKS_DATABASE = {
     "business_summary": "City Sports and Recreation Public Company Limited operates golf courses, restaurants, and sport clubs under the Navatanee Golf Course's name in Thailand. City Sports and Recreation Public Company Limited was founded in 1970 and is headquartered in Bangkok, Thailand.",
     "current_price": 88.0,
     "pe_ratio": 24.44,
-    "dividend_yield": 2.37,
+    "dividend_yield": 2.31,
     "high_1m": 90.0,
     "low_1m": 84.0,
     "support_levels": [
@@ -104308,7 +104332,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Charoong Thai Wire and Cable Public Company Limited, together with its subsidiaries, manufactures and distributes electric wires and cables, and telephone cables under the CTW brand in Thailand, Myanmar, Vietnam, Hong Kong, and internationally. The company operates through four segments: Power Cable, Communication Cable, Fiber Optic Cable, and Enameled and Non-Enameled Wire. It offers aluminum/copper conductor, high-voltage, and low-voltage power cables; aluminum wires and cables, fire resistance and flame-retardant cables, control cables, telecommunication cables, and fiber optic cables; and enameled copper and aluminum wires, and non-enameled copper wires. The company also offers fabrication services. It serves government and private sector clients. The company was founded in 1967 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.18,
     "pe_ratio": 8.58,
-    "dividend_yield": 1.31,
+    "dividend_yield": 1.29,
     "high_1m": 6.38,
     "low_1m": 5.88,
     "support_levels": [
@@ -105918,7 +105942,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Dental Corporation Public Company Limited, together with its subsidiaries, provides dental services in Thailand. The company offers dental diagnosis and general dentistry, dental implants, oral surgery, and root canal treatment, as well as cosmetic, periodontic, prosthodontic, and orthodontic dentistry services. It also provides dental laboratory services; and distributes dental supplies and equipment. The company was founded in 2005 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.88,
     "pe_ratio": 10.67,
-    "dividend_yield": 7.69,
+    "dividend_yield": 7.74,
     "high_1m": 2.96,
     "low_1m": 2.88,
     "support_levels": [
@@ -106468,7 +106492,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Dynasty Ceramic Public Company Limited, together with its subsidiaries, engages in the manufacture and distribution of ceramic floor and wall tiles in Thailand and internationally. The company also offers tile grout, tile adhesives, and corner-trim products. It sells its products under the Jaguar, RCI TILE, RCI PORCELEIN, RCI MOSIAC, Birdy, Butterfly, Chicken, Rhino, Ducky, Swan, and Penguin brands. The company was founded in 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.22,
     "pe_ratio": 13.56,
-    "dividend_yield": 5.69,
+    "dividend_yield": 5.74,
     "high_1m": 1.29,
     "low_1m": 1.21,
     "support_levels": [
@@ -108117,7 +108141,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Delta Electronics (Thailand) Public Company Limited, together with its subsidiaries, researches and develops, manufactures, and distributes electronic products. The company operates through four segments: Power Electronics, Mobility, Infrastructure, and Automation. It offers inductors, RF inductors, transformers, networking products, EMI filters, solenoids, current sensing resistors, and power modules; power and system products, such as USB socket outlets, medical power, industrial power supplies, industrial battery charging, high voltage power, embedded power, and adapters; DC brushless fans and blowers, motors, thermal management products, cabinet thermal solutions, indoor air quality solutions, and automotive fans; EV powertrain systems; and display and visualization, mobile power, industrial power, and medical power products, as well as healthcare devices. The company also provides building automation products comprising building management and control system, LED lighting, smart surveillance, indoor air quality, healthy lighting, and building energy management system products; industrial automation products; data center, telecom power systems, networking systems, and UPS and datacenter infrastructure solutions; EV charging and energy storage systems, renewable energy, industrial battery charging, healthcare devices, industrial equipment, energy IoT, and display and visualization products; and visual display and smart education solutions. In addition, it offers industrial and building automation, data center, telecom energy, smart energy, displays and monitoring, and EV charging solutions. Further, the company rents properties; and manufactures and trades electric vehicle, as well as engages in holding business. It operates in Thailand, the United States, Germany, Singapore, China, India, Taiwan, the Netherlands, Hungary, Malaysia, and internationally. The company was incorporated in 1988 and is based in Samut Prakan, Thailand.",
     "current_price": 173.5,
     "pe_ratio": 73.21,
-    "dividend_yield": 0.34,
+    "dividend_yield": 0.35,
     "high_1m": 192.5,
     "low_1m": 167.0,
     "support_levels": [
@@ -110767,7 +110791,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Ditto (Thailand) Public Company Limited engages in the distribution and rendering service of data and document management solutions in Thailand. The company rents, distributes, and services photocopiers, printers, and technology products, as well as renders technology engineering services for projects. It offers construction, mechanical, and electrical engineering systems; and information technology services. In addition, it is involved in the mangrove reforestation concession for carbon credits; point-of-sale, technical, and business process outsourcing services; data and document management, and green and climate technology solutions; and provision of data security services. Further, the company provides integrated CCTV solutions; i-BOX, an e-tax invoice solution; and E-VRT system, a software system that facilitates merchants in issuing documents and managing VAT refunds for foreign tourists. Ditto (Thailand) Public Company Limited was founded in 2013 and is headquartered in Bangkok, Thailand.",
     "current_price": 11.95,
     "pe_ratio": 12.71,
-    "dividend_yield": 4.2,
+    "dividend_yield": 4.18,
     "high_1m": 12.4,
     "low_1m": 11.4,
     "support_levels": [
@@ -111854,7 +111878,7 @@ var STOCKS_DATABASE = {
     "business_summary": "DOD Biotech Public Company Limited, together with its subsidiaries, manufactures and distributes dietary supplements in Thailand. It offers dietary supplements for beauty and health in various forms comprising capsules, gels, jellies, powder, shot drinks, soft gels, tablets, probiotics, gummies, and direct-to-mouth. The company also provides food supplements and health drinks. In addition, it offers advisory, trading, and supplementary services; and research and development, design, FDA and HALAL registration, and consulting services. DOD Biotech Public Company Limited was incorporated in 2011 and is based in Mueang Samut Sakhon, Thailand.",
     "current_price": 0.49,
     "pe_ratio": null,
-    "dividend_yield": 10.0,
+    "dividend_yield": 10.2,
     "high_1m": 0.7,
     "low_1m": 0.48,
     "support_levels": [
@@ -113428,7 +113452,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Diamond Building Products Public Company Limited manufactures roof tiles, artificial woods, and autoclaved aerated concrete products in Thailand and internationally. The company offers roofing, interior decoration, and exterior finishing materials, as well as steel and aluminum roof structures, and wood substitute and lightweight products. It also provides roof installation and renovation services. The company was formerly known as Diamond Roofing Tiles Public Company Limited and changed its name to Diamond Building Products Public Company Limited in January 2011. Diamond Building Products Public Company Limited was founded in 1985 and is headquartered in Sara Buri, Thailand. The company operates as a subsidiary of Myriad Materials Co., Ltd.",
     "current_price": 5.26,
     "pe_ratio": 10.12,
-    "dividend_yield": 7.63,
+    "dividend_yield": 7.6,
     "high_1m": 5.32,
     "low_1m": 5.18,
     "support_levels": [
@@ -113977,7 +114001,7 @@ var STOCKS_DATABASE = {
     "business_summary": "D.T.C. Enterprise Public Company Limited, together with its subsidiaries, provides global positioning system (GPS) products and services in Thailand. It operates through GPS Tracking Business, Software Business, IoT Business, and Other Business segments. The company offers real-time GPS tracking system solutions that include current location, history route, and speed that can be monitored in real-time, as well as provides various reports, such as driver behavior, current location, vehicle usage, route, the Department of Land Transport, and other reports. It also provides mobile digital video recorders that monitors real time location and speed; and controller, which can monitor image and location through PC, tablet, and mobile to check driver behavior, prevent fraud behavior, and inspect for all types of vehicles. In addition, the company develops various software, which includes smart farm solutions for agriculture; DTC fleet maintenance, a system for vehicle maintenance; DeeMap Solution, an online map system; business activity management system; and transport management solutions. Further, it provides IoT solutions for monitoring, controlling, and tracking systems applied for oil handling along border zone, and to draw up database of liquor sale located close by or around schools; information systems and DVR camera systems for fire engines and rescue departments; E-Sarabun, an information technology system for internal office system development; body temperature measurement systems; smart pole technology to create a society of safety; smart city solutions; smart vending machine IoT solutions; LED full color display systems; fire detection systems; and smart water management. Additionally, the company designs and installs software; sells and installs equipment; and provides IT and maintenance services. D.T.C. Enterprise Public Company Limited was founded in 1996 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.87,
     "pe_ratio": 10.88,
-    "dividend_yield": 7.15,
+    "dividend_yield": 6.99,
     "high_1m": 0.89,
     "low_1m": 0.85,
     "support_levels": [
@@ -115039,6 +115063,10 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-15",
+        "close": 12.8
+      },
+      {
+        "date": "2026-12-18",
         "close": 12.8
       }
     ]
@@ -116148,7 +116176,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Eason & Co Public Company Limited manufactures and sells industrial and automotive paints primarily in Thailand. It operates through three segments: Automotive Paints, Other Industrial Paints, and Other. The company offers packaging coatings for interior and exterior application to crown caps, ROPP, screw caps, lug caps, and other closures. It also provides offset inks, including metal decorating inks for 2-piece cans, and conventional and UV metal decorating inks for 3-piece cans. In addition, the company offers motorcycle coatings, such as poly urethane, acrylic, and air-dry paints. Further, it manufactures, sells, Imports, and exports beverages. The company was formerly known as Eason Paint Public Company Limited and changed its name to Eason & Co Public Company Limited in May 2020. The company was incorporated in 1965 and is headquartered in Chonburi, Thailand.",
     "current_price": 1.24,
     "pe_ratio": 4.28,
-    "dividend_yield": 6.4,
+    "dividend_yield": 6.45,
     "high_1m": 1.3,
     "low_1m": 1.21,
     "support_levels": [
@@ -116697,7 +116725,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Eastern Commercial Leasing Public Company Limited provides credit services to personal and juristic person in the form of hire purchase in Thailand. It also offers regulated personal loans with motor vehicle registration as collateral and regulated personal loans without motor vehicle registration as collateral, as well as insurance brokerage services. Eastern Commercial Leasing Public Company Limited was founded in 1982 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.61,
     "pe_ratio": 6.1,
-    "dividend_yield": 3.33,
+    "dividend_yield": 3.28,
     "high_1m": 0.68,
     "low_1m": 0.59,
     "support_levels": [
@@ -118867,7 +118895,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Electricity Generating Public Company Limited, together with its subsidiaries, generates and sells electricity to government sector and industrial users primarily in Thailand, Laos, the Philippines, Indonesia, Australia, South Korea, Taiwan, and the United States. It operates through Electricity Generation and Other Businesses segments. The company generates electricity from various resources, such as biomass, hydropower, solar and wind power, battery energy, and fuel cell. It also involved in operation, maintenance, engineering and construction services to power plants, petrochemical plants, oil refineries and other industries; coal mining, management, and oil pipeline business. The company was incorporated in 1992 and is based in Bangkok, Thailand.",
     "current_price": 131.0,
     "pe_ratio": 9.62,
-    "dividend_yield": 4.91,
+    "dividend_yield": 4.96,
     "high_1m": 136.0,
     "low_1m": 128.5,
     "support_levels": [
@@ -121543,7 +121571,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Eastern Polymer Group Public Company Limited, through its subsidiaries, engages in the manufacture and distribution of rubber insulation, automotive, and plastic packing products in Thailand and internationally. The company operates through Rubber Insulation, Automotive Plastics, Packaging Plastics, and Others segments. It manufactures bedliners and covers of pickup trucks; automotive accessories; and rubber for cars, machinery, buildings, and other products. The company also engages in injecting and molding plastic parts; import and export of machinery and chemicals; manufacturing and distributing automotive parts assembly and accessories for vehicle; distribution and assembling of molded plastic parts; and trading accessories for 2, 4WD, light commercial, and heavy transportation vehicles. In addition, it provides research and development, and calibration services. The company was incorporated in 1978 and is headquartered in Samut Prakan, Thailand. Eastern Polymer Group Public Company Limited operates as a subsidiary of Vitoorapakorn Holding Co., Ltd.",
     "current_price": 5.28,
     "pe_ratio": 9.26,
-    "dividend_yield": 4.79,
+    "dividend_yield": 4.73,
     "high_1m": 5.48,
     "low_1m": 4.84,
     "support_levels": [
@@ -123185,7 +123213,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Earth Tech Environment Public Company Limited, together with its subsidiaries, engages in the generation and distribution of electricity from industrial waste in Thailand. The company operates in two segments, Generation of Electricity and Construction and Repair. It is involved in the sale of electricity from alternative energy; electricity plant engineering design; procurement of plant machinery and equipment; and integrated plant construction. The company was incorporated in 2004 and is headquartered in Sara Buri, Thailand.",
     "current_price": 0.59,
     "pe_ratio": 2.46,
-    "dividend_yield": 8.0,
+    "dividend_yield": 8.14,
     "high_1m": 0.63,
     "low_1m": 0.57,
     "support_levels": [
@@ -125239,6 +125267,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 8.5
+      },
+      {
+        "date": "2026-12-18",
+        "close": 8.98
       }
     ]
   },
@@ -125776,9 +125808,9 @@ var STOCKS_DATABASE = {
     "resistance_levels": [
       67.75
     ],
-    "upcoming_xd": "2027-01-17",
+    "upcoming_xd": "2027-01-18",
     "upcoming_dividend_amount": 2.55,
-    "upcoming_payment_date": "2027-02-01",
+    "upcoming_payment_date": "2027-02-02",
     "dividend_history": [
       {
         "date": "2025-04-22",
@@ -126048,10 +126080,10 @@ var STOCKS_DATABASE = {
     "symbol": "FABRINET03",
     "name": "Fabrinet",
     "business_summary": "Fabrinet provides optical packaging and precision optical, electro-mechanical, and electronic manufacturing services in North America, the Asia-Pacific, Europe, and internationally. The company offers a range of advanced optical and electro-mechanical capabilities in the manufacturing process, including process design and engineering, supply chain management, manufacturing, printed circuit board assembly, packaging, integration, final assembly, and testing. Its products include switching products, including reconfigurable optical add-drop multiplexers, optical amplifiers, modulators, and other optical components and modules that enable network managers to route voice, video, and data communications traffic through fiber optic cables at various wavelengths, speeds, and over various distances. The company's products also comprise transceivers, tunable lasers, and transponders; and active optical cables, which provide high-speed interconnect capabilities for data centers and computing clusters, as well as Infiniband, Ethernet, fiber channel, and optical backplane connectivity. In addition, it provides solid state, diode-pumped, gas, and fiber lasers used in semiconductor processing, biotechnology and medical device, metrology, and material processing industries; and differential pressure, micro-gyro, fuel, and other sensors used in automobiles, as well as non-contact temperature measurement sensors for the medical industry. Further, the company designs and fabricates application-specific crystals, lenses, prisms, mirrors, laser components, and substrates; and other custom and standard borosilicate, clear fused quartz, and synthetic fused silica glass products. It serves original equipment manufacturers of optical communication components, modules and sub-systems, industrial lasers, automotive components, medical devices, and sensors. The company was incorporated in 1999 and is based in George Town, the Cayman Islands.",
-    "current_price": 1.32,
+    "current_price": 1.36,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 1.37,
+    "high_1m": 1.35,
     "low_1m": 0.91,
     "support_levels": [
       0.96,
@@ -126477,10 +126509,10 @@ var STOCKS_DATABASE = {
     "symbol": "FABRINET23",
     "name": "Fabrinet",
     "business_summary": "Fabrinet provides optical packaging and precision optical, electro-mechanical, and electronic manufacturing services in North America, the Asia-Pacific, Europe, and internationally. The company offers a range of advanced optical and electro-mechanical capabilities in the manufacturing process, including process design and engineering, supply chain management, manufacturing, printed circuit board assembly, packaging, integration, final assembly, and testing. Its products include switching products, including reconfigurable optical add-drop multiplexers, optical amplifiers, modulators, and other optical components and modules that enable network managers to route voice, video, and data communications traffic through fiber optic cables at various wavelengths, speeds, and over various distances. The company's products also comprise transceivers, tunable lasers, and transponders; and active optical cables, which provide high-speed interconnect capabilities for data centers and computing clusters, as well as Infiniband, Ethernet, fiber channel, and optical backplane connectivity. In addition, it provides solid state, diode-pumped, gas, and fiber lasers used in semiconductor processing, biotechnology and medical device, metrology, and material processing industries; and differential pressure, micro-gyro, fuel, and other sensors used in automobiles, as well as non-contact temperature measurement sensors for the medical industry. Further, the company designs and fabricates application-specific crystals, lenses, prisms, mirrors, laser components, and substrates; and other custom and standard borosilicate, clear fused quartz, and synthetic fused silica glass products. It serves original equipment manufacturers of optical communication components, modules and sub-systems, industrial lasers, automotive components, medical devices, and sensors. The company was incorporated in 1999 and is based in George Town, the Cayman Islands.",
-    "current_price": 3.24,
+    "current_price": 3.4,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 3.42,
+    "high_1m": 3.34,
     "low_1m": 2.26,
     "support_levels": [
       2.38,
@@ -126957,10 +126989,10 @@ var STOCKS_DATABASE = {
     "symbol": "FABRINET80",
     "name": "Fabrinet",
     "business_summary": "Fabrinet provides optical packaging and precision optical, electro-mechanical, and electronic manufacturing services in North America, the Asia-Pacific, Europe, and internationally. The company offers a range of advanced optical and electro-mechanical capabilities in the manufacturing process, including process design and engineering, supply chain management, manufacturing, printed circuit board assembly, packaging, integration, final assembly, and testing. Its products include switching products, including reconfigurable optical add-drop multiplexers, optical amplifiers, modulators, and other optical components and modules that enable network managers to route voice, video, and data communications traffic through fiber optic cables at various wavelengths, speeds, and over various distances. The company's products also comprise transceivers, tunable lasers, and transponders; and active optical cables, which provide high-speed interconnect capabilities for data centers and computing clusters, as well as Infiniband, Ethernet, fiber channel, and optical backplane connectivity. In addition, it provides solid state, diode-pumped, gas, and fiber lasers used in semiconductor processing, biotechnology and medical device, metrology, and material processing industries; and differential pressure, micro-gyro, fuel, and other sensors used in automobiles, as well as non-contact temperature measurement sensors for the medical industry. Further, the company designs and fabricates application-specific crystals, lenses, prisms, mirrors, laser components, and substrates; and other custom and standard borosilicate, clear fused quartz, and synthetic fused silica glass products. It serves original equipment manufacturers of optical communication components, modules and sub-systems, industrial lasers, automotive components, medical devices, and sensors. The company was incorporated in 1999 and is based in George Town, the Cayman Islands.",
-    "current_price": 2.14,
+    "current_price": 2.2,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 2.26,
+    "high_1m": 2.22,
     "low_1m": 1.56,
     "support_levels": [
       1.6
@@ -128651,7 +128683,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Floyd Public Company Limited engages in the installation of utility and fire suppression systems in Thailand. The company offers mechanical systems, including air conditioning and ventilation (HVAC), fire protection and extinguishing, and temperature and humidity control system; electrical and communication systems, such as high and low voltage distribution, uninterruptible power, telecommunication and network, and automatic and security control; and sanitation and piping systems, comprising water supply and use sewage and effluent systems, rainwater drainage system, and industrial gas and piping systems. It also provides Mechanical System, such as precise temperature and humidity control air conditioning, specialized air conditioning for computer room and data center, precision cooling water cooling, hot and cold air direction management, clean agent fire suppression, ventilation and airflow control, multi-route backup power, uninterruptible power supply, backup generator, power distribution equipment to server cabinets, energy monitoring and management, combined room for signal lines and main network distribution points, chilled water pipes for refrigeration, condensate drainage system and refrigeration, water system for filling the cooling, water leak detection to prevent damage to equipment, and effluent and wastewater management systems from the operation of the system. Floyd Public Company Limited was incorporated in 1988 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 1.06,
     "pe_ratio": 15.14,
-    "dividend_yield": 9.52,
+    "dividend_yield": 9.43,
     "high_1m": 1.1,
     "low_1m": 1.03,
     "support_levels": [
@@ -131352,7 +131384,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Forth Corporation Public Company Limited, together with its subsidiaries, manufactures and distributes electronic equipment in Thailand, Netherlands, United States of America, and internationally. It operates through three segments: Electronics Manufacturing Service Business; Enterprise Solutions Business; and Smart Service Business. It offers Forth Taglock EM, a tracking device made for prisoners; nurse call systems; GPS devices and GPS tracking systems; lighting system solutions; smart traffic light systems; smart grids; multi-service access network telephone exchange equipment; online learning and academic record management system; EV charging stations; smart meter and smart meter systems; and small gas station and oil vending machines. The company also provides top-up and payment kiosks; Boonterm Counter Service that has a touch screen with a data acquisition system that helps monitor usage and print receipts backwards; Boonterm water dispensers; automated cup beverage vending machines; smart vending machines; and KODIAK, an engineering soaring travel solution, as well as operates aircraft maintenance center. In addition, it engages in the trading of electronic parts, lamps, and lighting equipment; sale and installation of light boards and traffic systems; distribution of electronic meter; manufacture and distribution of telecommunication and electronic equipment, as well as electronic parts assembly; sale of aircraft, aircraft hangar and maintenance business, and flight training; provision of online top-up machines goods and services; and electronic commerce business, as well as design and install telecommunication equipment. Additionally, the company offers collection services through online top-up machines; nano finance and personal loan services; and provides engineering services and services related to airport electrical systems and underground power transmission systems. The company was founded in 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 10.3,
     "pe_ratio": 12.72,
-    "dividend_yield": 3.53,
+    "dividend_yield": 3.5,
     "high_1m": 11.95,
     "low_1m": 9.7,
     "support_levels": [
@@ -132453,7 +132485,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Frasers Property (Thailand) Public Company Limited, together with its subsidiaries, engages in the industrial real estate development business in Thailand. It is also involved in development of investment properties for industrial business; rental and commercial building business; and hotel business. In addition, the company offers residential property development and land allocation services comprising housing solutions, including single-detached houses, semi-detached homes, townhomes, and condominiums; and development of industrial properties, such as factories and warehouses. Further, it invests in properties, as well as property leasehold rights and related equipment. The company was formerly known as TICON Industrial Connection Public Company Limited and changed its name to Frasers Property (Thailand) Public Company Limited in January 2019. Frasers Property (Thailand) Public Company Limited was founded in 1990 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.28,
     "pe_ratio": 7.48,
-    "dividend_yield": 5.56,
+    "dividend_yield": 5.57,
     "high_1m": 6.77,
     "low_1m": 6.26,
     "support_levels": [
@@ -133003,7 +133035,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Forth Smart Service Public Company Limited, together with its subsidiaries, provides prepaid mobile top-up services in Thailand. The company operates through two segments, Top up machine and Lending. It renders money transfer, online payment receival, and advertising services through online top-up machines, as well as provides services relating to online top-up machines and distributes goods. In addition, the company is involved in the provision of nano finance and personal loan; development and maintenance of software businesses; and sourcing and distributing products to support the group's loan products. Forth Smart Service Public Company Limited was founded in 2008 and is headquartered in Bangkok, Thailand. Forth Smart Service Public Company Limited is a subsidiary of Forth Corporation Public Company Limited.",
     "current_price": 5.72,
     "pe_ratio": 8.17,
-    "dividend_yield": 6.69,
+    "dividend_yield": 6.64,
     "high_1m": 6.26,
     "low_1m": 5.64,
     "support_levels": [
@@ -134060,7 +134092,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Firetrade Engineering Public Company Limited designs, sells, installs, repairs, and maintains fire protection equipment and systems in Thailand. The company operates in two segments, Sales of Fire Protection Equipment and Systems, and Project Works and Services. It offers safety products, including absorbents, emergency lights, shower and eyewash, firefighting suits, foot protection, pallet enlightening, and flammable cabinets; fire pump flow meters and pressure relief valves; fire alarm system that includes control panels and devices; fire suppression systems; kitchen fire protection system; water mist system; grooved couplings and fittings; FRC fire-resistant cables; and cold water and sanitary valves. The company also provides fire protection products comprising fire pumping system; fire protection products; fire alarm system; special fire extinguishing system; joints and fittings; water valves and sanitary fixtures; and safety equipment, as well as sprinkler accessories, fire extinguisher, and duluge system. Firetrade Engineering Public Company Limited was incorporated in 1999 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.56,
     "pe_ratio": 9.14,
-    "dividend_yield": 7.75,
+    "dividend_yield": 7.81,
     "high_1m": 2.68,
     "low_1m": 2.46,
     "support_levels": [
@@ -134610,7 +134642,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Function International Public Company Limited, together with its subsidiaries, manufactures and sells water treatment products in Thailand. It offers household water purifiers, water purifier RO systems, and filters; commercial water purifiers, hot-cool machines, water vending machines, and watermakers; industrial water purifier TRT and FRP tank and media; and pumps and valves. The company sells its products under the Aquatek, Star Pure, Hydro Max, Treatton, Unipure, Fast Pure, BIO MAX, Dosag Pump, Ultratek, CNP, HP Watermakers, Pentair, Runxin, Suez, and Vontron brands. It rents factories and duty-free zones. The company was founded in 1997 and is based in Bangkok, Thailand.",
     "current_price": 1.98,
     "pe_ratio": 11.65,
-    "dividend_yield": 5.0,
+    "dividend_yield": 5.05,
     "high_1m": 2.04,
     "low_1m": 1.89,
     "support_levels": [
@@ -135693,7 +135725,7 @@ var STOCKS_DATABASE = {
     "business_summary": "G-Able Public Company Limited provides digital solutions, enterprise business, and IT infrastructure solutions in Thailand. The company offers cybersecurity services, including IT infrastructure protection, cloud security protection, application security, data security, endpoint security and user access management, security event monitoring and managed, and security consulting services; and cloud and data center modernization, such as backup recovery and archiving, infrastructure workload optimization, branch transformation, cloud journey/cloud enablement, application development platform, contact center, digital workplace, cloud migration, and ADA booking solutions. It also provides data and analytics solutions comprising data platform and management, modern business intelligence and visualization, and advanced data analytics; and digital business and application, consisting of digital insurance, digital lending, appraisal, digital business operation, WhiteFact PDPA technologies platform, cloud native application development, SAP, financial technology, application transformation, and quality assurance and assistance. In addition, the company offers managed tech services, such as operation strategy, operation optimization, operation performance and analytics, cloud and infrastructure operation, security operation, application operation, data operation, endpoint operation, business process operation, and IT operation service center. Further, it provides distribution and provision of services related to the installation, development, and integration of computer systems, software, and related equipment; consulting services; and rental for computer equipment and maintenance service of computer systems and technology. It serves various industries, including education, energy and industrial, financial, telecommunication, media, retail, healthcare, real estate, service, SMEs, and startups. G-Able Public Company Limited was founded in 1989 and is based in Bangkok, Thailand.",
     "current_price": 4.54,
     "pe_ratio": 7.69,
-    "dividend_yield": 7.11,
+    "dividend_yield": 7.05,
     "high_1m": 4.92,
     "low_1m": 4.1,
     "support_levels": [
@@ -137522,7 +137554,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Global Connections Public Company Limited engages in the distribution of plastic and related products in Thailand. The company offers additives; imported commodities; petrochemicals and intermediates; industrial products; polyolefin; engineering plastics; and other commodities, as well as bio-green technology products. It serves automotive, industrial, consumer products, and other industries. The company was founded in 1994 and is headquartered in Bang Phli, Thailand.",
     "current_price": 5.28,
     "pe_ratio": 6.21,
-    "dividend_yield": 9.51,
+    "dividend_yield": 9.47,
     "high_1m": 5.44,
     "low_1m": 5.24,
     "support_levels": [
@@ -139680,7 +139712,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Genesis Fertility Center Public Company Limited operates as a medical clinic focusing on treating infertility in Thailand. The company offers intracytoplasmic sperm injection (ICSI), in vitro fertilization (IVF), intrauterine insemination (IUI), frozen embryo transfer, egg freezing, and chromosomal screening services, as well as counseling services to infertile people. It is also involved in the provision of other businesses consulting and management investment services. Genesis Fertility Center Public Company Limited was founded in 2016 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.85,
     "pe_ratio": null,
-    "dividend_yield": 6.84,
+    "dividend_yield": 7.03,
     "high_1m": 1.96,
     "low_1m": 1.8,
     "support_levels": [
@@ -140218,7 +140250,7 @@ var STOCKS_DATABASE = {
     "business_summary": "GFPT Public Company Limited, together with its subsidiaries, produces and distributes frozen and cooked chicken products in Thailand. The company engages in the evisceration chicken, parent chickens farm and chick distribution, and processed food production and distribution activities; boiler, breeder, and grandparent chicken farming activities; and production and distribution of feed mill for various kinds of land animals and aquatic animals. It also exports its products. The company was incorporated in 1981 and is headquartered in Bangkok, Thailand.",
     "current_price": 9.26,
     "pe_ratio": 5.01,
-    "dividend_yield": 2.11,
+    "dividend_yield": 2.16,
     "high_1m": 9.84,
     "low_1m": 9.18,
     "support_levels": [
@@ -140768,7 +140800,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Global Green Chemicals Public Company Limited engages in the production, distribution, and transportation of oleochemicals products in Thailand, the People's Republic of China, India, Korea, and internationally. The company operates in Methyl Ester and Fatty Alcohols segments. It provides methyl ester, which is used as an ingredient in biodiesel as alternative chemicals; ethanol that is used as renewable energy; and fatty alcohols that are used in various goods, including plasticizers, solvents, flavorings, fragrances, detergents, foam stabilizers, lubricant, cosmetics, plastic intermediates, shampoo, paints and coatings, textile and leather auxiliaries and printing inks. The company also offers refined glycerine, which is used for pharmaceutical and medical products, creams and lotions, oral care, resins, plastics, and tobacco; and used as a means of emollient to provide lubrication and moisture for personal care products, as well as an emulsifier for other industrial applications. In addition, it is involved in sourcing and distributing raw materials and food ingredients in the beverage, dairy and non-diary, culinary and savory, confectionary and bakery, and nutraceutical. Further, the company provides high value products and sustainable products under the C12-14 Alkyl Benzoate and Biosovell brand names. The company was formerly known as Thai Oleochemicals Company Limited. The company was incorporated in 2005 and is headquartered in Bangkok, Thailand. Global Green Chemicals Public Company Limited is a subsidiary of PTT Global Chemical Public Company Limited.",
     "current_price": 6.48,
     "pe_ratio": 8.42,
-    "dividend_yield": 3.85,
+    "dividend_yield": 3.86,
     "high_1m": 6.5,
     "low_1m": 5.03,
     "support_levels": [
@@ -141825,7 +141857,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Siam Global House Public Company Limited engages in the merchandising of construction materials, home decorative products, and tools and equipment used in construction, home improvement, and household and gardening decoration in Thailand, Cambodia, and Myanmar. The company sells various products comprising electric appliances; doors and windows; home improvement and repair equipment; water tank and plumbing equipment; home decoration; furniture; tools and hardware; bathroom; TV and stereo; agricultural and gardening equipment; electrical and electrical equipment; floor and wall; kitchen; lamp and lighting; mortar; painting and chemical; steel; sports and recreation; bedroom; storage and cleaning equipment; pet; toys and fashion; consumer products; and installation service products. It also sells products online. Siam Global House Public Company Limited was founded in 1995 and is headquartered in Mueang Roi Et, Thailand.",
     "current_price": 7.02,
     "pe_ratio": 14.33,
-    "dividend_yield": 2.59,
+    "dividend_yield": 2.62,
     "high_1m": 7.34,
     "low_1m": 6.5,
     "support_levels": [
@@ -142894,7 +142926,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Grand Prix International Public Company Limited provides space for motor show exhibition and automotive related products marketing and promotion services in Thailand. The company offers printing services; advertising media services in printing, television, and website, as well as distributes publishing's; and engages in other business activities. The company was founded in 1970 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.74,
     "pe_ratio": 10.24,
-    "dividend_yield": 10.29,
+    "dividend_yield": 10.34,
     "high_1m": 1.79,
     "low_1m": 1.72,
     "support_levels": [
@@ -143443,7 +143475,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Global Power Synergy Public Company Limited, together with its subsidiaries, engages in the production and distribution of electricity, steam, and water for industrial use to the government and industrial customers in Thailand. It operates through three segments: Independent Power Producer, Small Power Producer, and Others. The company generates electricity through solar, wind, hydropower, and thermal power plants. The company also engages in the maintenance, construction, and installation of electricity system services; and technical and consultancy services for power sector. It owns and operates 4,027 megawatts (MW) of power generation; 3,294 tons of steam; 7,689 cubic meters of industrial water; and 10,184 refrigerated tons of chilled water. The company was founded in 2013 and is headquartered in Bangkok, Thailand.",
     "current_price": 49.9,
     "pe_ratio": 14.1,
-    "dividend_yield": 3.04,
+    "dividend_yield": 3.01,
     "high_1m": 52.5,
     "low_1m": 45.7,
     "support_levels": [
@@ -145050,6 +145082,10 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-15",
+        "close": 0.01
+      },
+      {
+        "date": "2026-12-18",
         "close": 0.01
       }
     ]
@@ -147182,7 +147218,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Gulf Development Public Company Limited generates and sells electricity and steam to public and private clients in Thailand and internationally. The company operates through Power Business, Consulting Business, Infrastructure Business and Satellite and Digital Business segments. It generates electricity through gas-fired, solar, biomass hydroelectric, waste-to-energy, and wind power projects under independent power producers and small power producers. The company undertakes infrastructure and logistics projects; distributes, supplies, and sells natural gas; and operates a digital infrastructure. In addition, the company is involved in the management, technical support, technology, investment services; storing and converting natural gas; satellite and related services; sale of direct television and satellite equipment; transponder services; engineering and development services; broadband network and content services; and broadcasting, television, and telecommunication services. Further, it provides system integration consultancy services for broadband network and technology systems, products and services related to artificial intelligence and space technology. Gulf Development Public Company Limited was founded in 2007 and is based in Bangkok, Thailand.",
     "current_price": 59.5,
     "pe_ratio": 11.69,
-    "dividend_yield": 1.79,
+    "dividend_yield": 1.76,
     "high_1m": 61.75,
     "low_1m": 56.25,
     "support_levels": [
@@ -147696,7 +147732,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Gunkul Engineering Public Company Limited, together with its subsidiaries, generates and sells renewable energy in Thailand, Japan, and Vietnam. The company operates in four segments: Manufacturing and Selling of Equipment for Electrical Systems; Generating and Selling Electricity; Construction Service; and Maintenance Service, Rental Service and Others. The company operates solar farms and rooftops, and wind farms; and operates and maintains power plants. It also constructs and invests in the electricity generation and sale business; manufactures, distributes, imports, and exports equipment for electrical systems; manufactures and sells energy-saving products; investsting; and provides training services. In addition, the company offers cables and accessories, fuses and switches, hardware and connectors, insulators and preformed products, lighting protection products, service and maintenance equipment, tools and maintenance equipment products, grounding systems, live part cover and animal protection products, circuit breakers, instrument transformers, street lighting, and meters and accessories; and led and streetlamps, floodlights, solar systems, batteries, bipv glass, flexible solar PV, and solar water pump products. Further, it provides drone thermal scan, peer-to-peer energy trading platform, energy living solutions for residential platforms, virtual power plant sandbox, battery energy storage system and virtual power plant, volt energy marketplace, and godungfaifaa online marketplace services. The company was incorporated in 1982 and is headquartered in Bangkok, Thailand. Gunkul Engineering Public Company Limited is a subsidiary of Gunkul Group Company Limited.",
     "current_price": 4.44,
     "pe_ratio": 16.44,
-    "dividend_yield": 2.82,
+    "dividend_yield": 2.7,
     "high_1m": 4.78,
     "low_1m": 4.04,
     "support_levels": [
@@ -148795,7 +148831,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Hana Microelectronics Public Company Limited, together with its subsidiaries, engages in the manufacture and trading of electronic components. The company provides printed circuit board assemblies, chip-on-board and flex assembly and test, lamination, coil, winding, integrated circuit assemblies and tests, and LED packaging and test services. It also offers electronics manufacturing, and outsourced semiconductor assembly and testing services IC, MEMS, sensors, TO Can, system in packages, optocouplers, and SMT. In addition, the company Liquid Crystal Microdisplays, radio frequency identification RFID devices, SMT and labour-intensive microelectronics assemblies, and IC power management silicon and silicon carbide (SiC) wafer devices. It operates in the United States, Singapore, Malaysia, China, Bulgaria, and internationally. Hana Microelectronics Public Company Limited was founded in 1978 and is headquartered in Bangkok, Thailand.",
     "current_price": 45.1,
     "pe_ratio": 31.54,
-    "dividend_yield": 2.28,
+    "dividend_yield": 2.22,
     "high_1m": 48.4,
     "low_1m": 40.2,
     "support_levels": [
@@ -149875,7 +149911,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Harn Engineering Solutions Public Company Limited, together with its subsidiaries, wholesales, retails, repairs, rents, leases, and installs fire protection system and suppression products in Thailand and internationally. The company operates through six segments: Fire Protection Products and Project; Sanitary and Air-Conditioning System; Refrigeration System; Digital Printing System; Building-IoT Solutions; and Products of Medical 3D Printing Systems. It offers fire protection and safety solutions, including sprinklers, fire hose cabinets, floor control valves, pump rooms, and fire extinguishers; air-conditioning and sanitary solutions, such as chillers, cooling towers, PICVs, air handling and fan coil units, and variable refrigerant flows; and refrigeration solutions comprising compressors, condensers, evaporators, and expansion valve/devices. The company also provides digital printing solutions and products, which include inkjet, thermal transfer over, thermal inkjet, and desktop thermal transfer printers, laser coders, print and apply labelers, high resolution inkjets, basic equipment, and digital printing machine, as well as coding inspection and after-sales services; and 3D printers, software packages, scanners, and printing services for medical sector. In addition, it engages in the trading, repairing, renting, and selling of printing equipment; provision of smart building business solutions; wholesale of pharmaceutical and medical goods; and businesses related to carbon dioxide, carbon compounds and reducing carbon dioxide emissions or other greenhouse gases. The company was formerly known as Fire Victor Public Company Limited and changed its name to Harn Engineering Solutions Public Company Limited in November 2016. Harn Engineering Solutions Public Company Limited was incorporated in 2001 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.99,
     "pe_ratio": 10.47,
-    "dividend_yield": 6.0,
+    "dividend_yield": 6.03,
     "high_1m": 2.02,
     "low_1m": 1.97,
     "support_levels": [
@@ -150955,7 +150991,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Hwa Fong Rubber (Thailand) Public Company Limited, together with its subsidiaries, manufactures and distributes tires and tubes for bicycles, motorcycles, and small logistics vehicles in Thailand, the rest of Asia, Europe, America, and internationally. It operates through two segments, Sales of Goods and Services; and Investment. The company offers tires for motorcycles, including sport, scooter, vintage, big bike, and motocross tires; tires for bicycles, such as mountain, road racing, city and touring, BMX, freestyle, and electric bikes; tires for ATVs; tires for agricultural and industrial vehicles; tires for golf cars; tires for wheelchairs, carts, forklifts, tractors, and tuk-tuks; and tires for beach and mountain climbing. It also provides tubes for motorcycles and bicycles, as well as accessories. The company markets its products under the Dunlop, Duro, Quick, and Eco Tire trademarks. In addition, it engages in the investment in bonds and securities; and wholesale and retail trade of tires, tubes, and equipment. The company was incorporated in 1987 and is headquartered in Samut Prakan, Thailand. Hwa Fong Rubber (Thailand) Public Company Limited is a subsidiary of Hwa Fong Rubber Industries Co., Ltd.",
     "current_price": 3.98,
     "pe_ratio": 11.06,
-    "dividend_yield": 6.75,
+    "dividend_yield": 6.78,
     "high_1m": 4.1,
     "low_1m": 3.8,
     "support_levels": [
@@ -151504,7 +151540,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Hitachi, Ltd. provides digital system and services, green energy and mobility, and connective industry solutions in Japan and internationally. It operates through Digital Systems & Services, Energy, Mobility, Connective Industries, and Others segments. The company offers system integration, consulting, cloud services, storage, servers, software, and ATMs; finance solutions, social infrastructure information systems, public IT solutions, industrial internet of things, digital engineering, control system, and cloud services; and IT products, such as data management and storage. It also provides energy power grids, clean, nuclear, renewable energy, transmission, distribution, digital service, service and consulting, and utility solutions; and railway systems, such as rolling stock, signaling, supervision, telecommunications, and ticketing and payment solutions; automotive automation, including automotive assembly, glass applications, press automation, powertrain, paint and sealer applications, and tyre and wheel systems; and e-mobility solutions, as well as elevators and escalators, home appliances, air conditioners, industry and distribution solution, water and environment solutions, and industrial machinery. In addition, the company offers semiconductor manufacturing equipment; electron microscopes and atomic force microscopes; analytical systems, such as spectrophotometers, thermal analysis and chromatography systems, x-ray fluorescence analyzers, silicon drift detectors, potentiometric titrator, laser induced breakdown spectroscopy, and magnetic induction devices; clinical analyzers, and treatment and diagnostics solutions. Further, it provides automated manufacturing and robotic technologies, industrial & portable air compressors, industrial equipment systems, build-to-order industrial equipment, water environment solution, ATM and cash recycling. Hitachi, Ltd. was founded in 1910 and is headquartered in Tokyo, Japan.",
     "current_price": 1.52,
     "pe_ratio": 0.04,
-    "dividend_yield": 0.96,
+    "dividend_yield": 0.94,
     "high_1m": 1.54,
     "low_1m": 1.27,
     "support_levels": [
@@ -152663,7 +152699,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Home Product Center Public Company Limited, together with its subsidiaries, operates as a home improvement retailer in Thailand, Malaysia, and Vietnam. It engages in the trading of various goods and materials for construction, addition, refurbishment, and renovation, as well as improvement of buildings, houses, and residential places, including appliances, small appliances, storages and household, furniture and home decors, plumbing, bathroom, kitchen, floors and walls, lamps and light bulbs, outdoors furniture and garden, tools and hardware, construction, electrical and security, doors and windows, bedroom, paint and equipment, sport and travel, beauty and personal care, health, mom and baby, mobile IT gadgets, automotive, pet food and supplies, and TV, audio, and game products through shopping home centers under the HomePro brand name. The company also offers cleaning, repair, installation, site survey, house inspection, removal and relocation, home improvement, and other related services. In addition, it is involved in the management of leasing space; provision of facilities and utilities services; and warehousing management and distribution services. The company was founded in 1995 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 6.34,
     "pe_ratio": 14.09,
-    "dividend_yield": 5.96,
+    "dividend_yield": 5.99,
     "high_1m": 6.56,
     "low_1m": 6.14,
     "support_levels": [
@@ -153721,7 +153757,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Home Pottery Public Company Limited manufactures, distributes, and sells fine China tableware and lifestyle products in Thailand. It offers ceramic products, such as earthenware and stoneware products. The company also provides ceramic products and related services; and home decor items, such as vases and sculptures. In addition, it sells its products and accessories to hotels and restaurants. The company also exports its products. Home Pottery Public Company Limited was incorporated in 2001 and is headquartered in Lampang, Thailand.",
     "current_price": 0.2,
     "pe_ratio": 20.0,
-    "dividend_yield": 7.14,
+    "dividend_yield": 7.5,
     "high_1m": 0.24,
     "low_1m": 0.2,
     "support_levels": [
@@ -154271,8 +154307,8 @@ var STOCKS_DATABASE = {
     "name": "Haad Thip Public Company Limited",
     "business_summary": "Haad Thip Public Company Limited, together with its subsidiaries, manufactures and distributes soft drinks in Thailand. The company operates through Carbonated Soft Drink and Real Estate segments. It provides sparkling beverages under the Coca-Cola, Fanta, and Sprite trademarks; and non-carbonated/still beverages under the Minute Maid and Namthip Drinking Water trademarks. The company also manufactures and distributes plastic bottles and semi-finished plastic bottles; and provides plastic bottle blowing services, as well as develops real estate properties. In addition, it provides food and snack products under Green Nut, Taro, Tabi, and Norita brands; personal and home care products; and own restaurants. The company was founded in 1969 and is based in Songkhla, Thailand.",
     "current_price": 15.4,
-    "pe_ratio": 11.49,
-    "dividend_yield": 5.89,
+    "pe_ratio": 11.41,
+    "dividend_yield": 5.91,
     "high_1m": 15.6,
     "low_1m": 15.1,
     "support_levels": [
@@ -154821,7 +154857,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Halcyon Technology Public Company Limited, together with its subsidiaries, manufactures, distributes, imports, and sells cutting tools, jig and fixtures, and custom metallic devices in Thailand and internationally. The company operates in three segments: Manufacturing and Selling of Customized Cutting Tools; Importing and Selling of Cutting Tools; and Manufacturing and Selling of Metal Fabricated Products. The company offers polycrystalline diamond (PCD), special, carbide, and step drills; PCD, carbide, and cermet reamers; PCD and carbide end mills, inserts, and boring bars; PCD face mills and form tools; monocrystalline, single crystal diamond, natural diamond, and polycrystalline carbon boron nitride cutting tools; and tool holders and metal fabricated products. It also exports its products. The company serves manufacturers of electronic, automotive, hard disk drive, and aerospace parts; and other mechanical-related industries. Halcyon Technology Public Company Limited was founded in 2002 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.54,
     "pe_ratio": 15.13,
-    "dividend_yield": 4.39,
+    "dividend_yield": 4.41,
     "high_1m": 4.86,
     "low_1m": 4.18,
     "support_levels": [
@@ -157248,7 +157284,7 @@ var STOCKS_DATABASE = {
     "business_summary": "I.C.C. International Public Company Limited engages in the distribution of consumer products in Thailand. The company operates through four segments: Cosmetics Toiletries & Perfumeries; Women's Apparel; Men's Apparel; and Household Products. It offers fashion and apparels, cosmetics, bags and leatherwear, shoes, sports products, heath and supplement products, household goods, and food and beverage products, as well as products for toddlers. The company also engages in property and hotel property development; car rental services; sales products via electronic media; warehouse management and distribution center; real estate rental and leasing services; and manufacturing and distribution of apparels and textiles. It sells its products through department and various stores. The company was formerly known as International Cosmetics Public company Limited and changed its name to I.C.C. International Public Company Limited in 1996. I.C.C. International Public Company Limited was founded in 1964 and is based in Bangkok, Thailand.",
     "current_price": 23.0,
     "pe_ratio": 69.7,
-    "dividend_yield": 3.11,
+    "dividend_yield": 3.04,
     "high_1m": 23.5,
     "low_1m": 21.4,
     "support_levels": [
@@ -157795,7 +157831,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Ichitan Group Public Company Limited engages in the manufacture and sale of beverages in Thailand and internationally. The company offers ready-to-drink green tea under the ICHITAN green tea brand; herbal tea drink under the Yen Yen brand; and Shizuoka Green Tea No Sugar, Shizuoka Green Tea Jasmine No Sugar, and Shizuoka Green Tea Jasmine Mildly Sweet. It also provides Ichitan PH Plus Alkaline Water; carbonated drink under the TANSANSU brand; and Tan Power products. The company was formerly known as Mai Tan Company Limited. The company was incorporated in 2010 and is headquartered in Bangkok, Thailand.",
     "current_price": 16.35,
     "pe_ratio": 16.68,
-    "dividend_yield": 5.99,
+    "dividend_yield": 6.12,
     "high_1m": 16.85,
     "low_1m": 14.35,
     "support_levels": [
@@ -158896,7 +158932,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Indigy Public Company Limited provides consulting services. The company operates through two segments, Services and Sales of Software. It engages in the sourcing of software and hardware; and development of websites and computer programs, as well as digital platforms. The company also offers digital consulting business services comprising business and IT services/solutions, cloud services, centralized systems that supports basic business operations, hardware and software, network, system maintenance, IT security system, and infrastructure and system support services; and software development, app integration, API integration, integration, and application support, as well as integration of enterprise products comprising Microsoft, Google, and Apple. In addition, it provides digital platform solutions, such as platform for employees, workplace platform, business platform, consumer platform, education platform, community platform, reward platform, and platform for hospitals and clinics; digital transformation training, platform and application training, and business training services; and smart digital solutions, business equipment, IoT for home and office, kiosks, and digital products and others. The company serves banking and finance, insurance, telecom, industrial, health, retails, food and beverages, hotel, government, technology, property, and other sectors. Indigy Public Company Limited was founded in 2000 and is based in Bangkok, Thailand.",
     "current_price": 1.2,
     "pe_ratio": null,
-    "dividend_yield": 6.23,
+    "dividend_yield": 6.13,
     "high_1m": 1.32,
     "low_1m": 1.15,
     "support_levels": [
@@ -160174,7 +160210,7 @@ var STOCKS_DATABASE = {
     "business_summary": "IFS Capital (Thailand) Public Company Limited engages in the provision of factoring, leasing, hire purchase, office rental, and other financial services in Thailand, Singapore, Malaysia, and Indonesia. It operates through Factoring Business; and Hire Purchase and Finance Leasing Business segments. The company offers domestic and export factoring services, as well as supply chain finance, a buyer-lead financing solution. It also provides factoring services for small and medium-sized enterprises. In addition, the company offers other services, such as letter of credit and trust receipt, inventory and contract financing, floor plan, and block discounting services. Further, it provides e-Factoring services. It serves distributors of chemicals, construction materials, consumables, medical tools and equipment, and others; manufacturing industries, such as auto parts, food and beverage, electronics, packaging, and others; man power, cleaning and security, medical and healthcare, advertising, and other services; general transportation, cold storage transportation, warehousing, and others; and renewable energy technology industries. The company was incorporated in 1991 and is based in Bangkok, Thailand.",
     "current_price": 2.14,
     "pe_ratio": 9.3,
-    "dividend_yield": 4.91,
+    "dividend_yield": 4.86,
     "high_1m": 2.14,
     "low_1m": 1.95,
     "support_levels": [
@@ -161792,7 +161828,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Triple i Logistics Public Company Limited, together with its subsidiaries, provides domestic and international freight forwarding, and integrated logistics services in Thailand and internationally. The company operates through Air Freight; Sea and In-Land Freight; Logistics Management; Chemical and Hazardous Goods Logistics; and Other Management Services segments. It offers wholesale air freight forwarder, general sales agent for airlines, and airport cargo terminal; shipping line agencies, worldwide less than container load service, and inland container transport; international logistics and warehouse and distribution services; and hazardous and dangerous goods logistics integrator, and dangerous goods packaging solution provider. The company also is involved in the other management services, as well as packaging services; and sells packages. The company was founded in 2008 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.66,
     "pe_ratio": 7.9,
-    "dividend_yield": 7.3,
+    "dividend_yield": 7.08,
     "high_1m": 4.78,
     "low_1m": 4.25,
     "support_levels": [
@@ -162342,7 +162378,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Interlink Communication Public Company Limited imports and distributes IT network cabling system products in Thailand. It operates through Distribution Business and Engineering Business segments. The company also offers cabling systems for computers and telecommunications, including network rendering, data center space service, project and services related to the information, communication technology and products, and distribution and service relating medical equipment, as well as outsourcing services in the design and installation of network. In addition, it operates as a telecommunication service provider, which invests in the construction of a fiber-optic cable network to provide high-speed leased line service; and a contractor in submarine cable and transmission lines, including fiber optic and high voltage. Further, the company offers cloud computing and disaster recovery services to enterprise customers. Interlink Communication Public Company Limited was founded in 1995 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.82,
     "pe_ratio": null,
-    "dividend_yield": 6.54,
+    "dividend_yield": 6.43,
     "high_1m": 4.84,
     "low_1m": 4.64,
     "support_levels": [
@@ -162892,7 +162928,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Index Living Mall Public Company Limited engages in the retail and wholesale of furniture, electronic, and home decorative products in Thailand. It operates through four segments: Retail of Furniture, Manufacturing of Furniture, Rental Area and Service, and Others. The company is also involved in the manufacture, import, export, and distribution of furniture and home appliances; rental business; and warehouse rental activities, as well as in the franchise business. Index Living Mall Public Company Limited was founded in 1973 and is based in Bangkok, Thailand.",
     "current_price": 15.1,
     "pe_ratio": 8.53,
-    "dividend_yield": 6.58,
+    "dividend_yield": 6.62,
     "high_1m": 15.35,
     "low_1m": 13.4,
     "support_levels": [
@@ -163958,7 +163994,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Index International Group Public Company Limited operates as an engineering consultancy services in Thailand. It provides a range of services, such as project planning; city and district planning; architectural design that includes landscaping and architecture; and engineering design comprising structural, electrical, mechanical, transportation, sanitary, geotechnical, environmental, and water resources engineering. The company's services also comprise master planning in the fields of site reconnaissance and survey, socio-economic survey and analysis, and feasibility analysis; and complete design and engineering services for construction and contract bidding, such as preliminary engineering design, detailed engineering design, scale models when required, specification and drawings, bills of quantities, other technical description required for procurement and construction, and geographic information system. In addition, it offers project management/construction supervision services, including provision of construction inputs to architects-engineers through the design and engineering stages; construction management of turnkey, design, build, and concessionaire projects; handling of contractual procedures necessary for phased construction; procurement services for materials and equipment, including the expediting of procurement, shop inspections, and shipping; schedule and quality control services; and value engineering services. Further, the company provides design and build services, such as plan and design environmental education structure, control cost of project, advice on development of products storage systems, and consultation on design of project details, as well as care of design details comprising system work of project. It also provides consulting services for LEED certification. The company was founded in 1983 and is based in Pathum Thani, Thailand.",
     "current_price": 0.68,
     "pe_ratio": 22.67,
-    "dividend_yield": 10.28,
+    "dividend_yield": 10.74,
     "high_1m": 0.73,
     "low_1m": 0.64,
     "support_levels": [
@@ -164479,7 +164515,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Internet Thailand Public Company Limited, together with its subsidiaries, provides information and communication technology (ICT) infrastructure services primarily in Thailand. It operates in two segments, Access Business and Business Solutions. The company offers INET data center solutions, including co-location and business continuity planning center; and cloud solutions, such as virtual machine as a service, backup as a service, disaster recovery as a service, database as a service, hybrid cloud, SAP HANA as a service, container as a service, INETS3, and web hosting services. It also provides INET Cloud Connect, which enhances network connectivity and control through a unified central infrastructure; INET NODE, a software as a service platform designed to distribute workflow or manage requests across multiple machines; INET Load Balance, a leased line service solution; and INET WebEx, an online meeting platform. In addition, the company offers cyber security products, including INET Virtual Firewall, a network security solution; INET iLog, a traffic data recording service; and INET Hybrid WAN to integrate multiple network connections into centralized infrastructure. Further, it provides e-Services and digital platform, including smart business, client touchpoint, technology, corporate commerce, digital healthcare service, EdTech, digital manufacturing, local business service, and service design support solutions. Internet Thailand Public Company Limited was founded in 1995 and is based in Bangkok, Thailand.",
     "current_price": 3.78,
     "pe_ratio": 6.63,
-    "dividend_yield": 3.39,
+    "dividend_yield": 3.33,
     "high_1m": 3.88,
     "low_1m": 3.54,
     "support_levels": [
@@ -166117,7 +166153,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Infraset Public Company Limited constructs data centers, information technology system, and telecommunications and transportation network infrastructure in Thailand. It offers maintenance and service, trading telecom and hardware IT equipment, and application services. The company is also involved in design, construction, installation, and long-term maintenance services. Infraset Public Company Limited was incorporated in 2006 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.3,
     "pe_ratio": 13.2,
-    "dividend_yield": 2.71,
+    "dividend_yield": 2.73,
     "high_1m": 3.86,
     "low_1m": 3.1,
     "support_levels": [
@@ -167206,7 +167242,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Inter Pharma Public Company Limited manufactures, imports, and distributes drug and dietary supplement products for humans and animals in Thailand. It operates through three segments: Human healthcare, Animal healthcare, and Hospital and clinics. The company offers healthcare, anti-aging, and human beauty products, such as medical supplies, nutrition therapy, cosmetics, supplementary food, probiotic and prebiotic products, health and general food products, pharmaceuticals and cosmeceuticals products, functional food and drinks, and medical equipment and medicines, etc. It also provides pet healthcare and livestock products, such as medical supplies, nutrition therapy, vaccine, supplementary food, probiotic and prebiotic products, animal health food products, animal food, general formula animal food, nutraceuticals and medicine companion products, ear and teeth cleaners, pee pads, shampoos, and medical equipment related to pet and livestock care product, etc. In addition, the company provides care and treatment for patients with general and specialized diseases, such as cardiovascular disease, bone and joint disease, neuropathy, medical diseases, surgical diseases, kidney disease, obstetrics and gynecology, ear, eye, nose, throat diseases, blood diseases, pediatric clinics, etc. It serves retail customers through distributors. The company was incorporated in 2006 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.68,
     "pe_ratio": 19.5,
-    "dividend_yield": 1.57,
+    "dividend_yield": 1.56,
     "high_1m": 4.96,
     "low_1m": 4.6,
     "support_levels": [
@@ -167736,7 +167772,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Inoue Rubber (Thailand) Public Company Limited engages in the research, development, manufacture, and distribution of motorcycle tires and tubes in Thailand and internationally. The company offers industrial elastomer rubber parts for automobile, motorcycle, machinery for agriculture and fishery, infrastructure project, construction, and other industries. It also offers automotive elastomer products; rubber parts for the automotive industry such as air hoses, window and door seals, engine mountings, fuel tank floats, rubber gaskets, trunk seals, fuel hoses, as well as cabin seals for noise and dust prevention, among others. In addition, the company manufactures, repairs, and modifies metal molds and equipment for production of motorcycle tires, tubes, and automotive rubber parts. Further, it offers rubber parts used in infrastructure and local development systems, agricultural machinery, construction equipment, refrigeration systems, electrical appliances, building materials, plumbing systems, rail systems, and others. Inoue Rubber (Thailand) Public Company Limited was founded in 1969 and is headquartered in Pathum Thani, Thailand.",
     "current_price": 13.0,
     "pe_ratio": 10.32,
-    "dividend_yield": 5.09,
+    "dividend_yield": 5.11,
     "high_1m": 13.4,
     "low_1m": 12.9,
     "support_levels": [
@@ -168836,7 +168872,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Interroyal Engineering Public Company Limited provides integrated power, renewable energy, and business solutions. The company's power plant solutions include soot blowers and heating elements for combustion systems and boilers; electrostatic precipitators, industrial fans, steel grinding balls, rubber liners, mist eliminators, slurry pumps, propeller stirrers, and dewatering systems for waste and exhaust management systems; and fill packs for use in cooling systems. It also provides industrial wastewater equipment, liquid handling equipment, and flow control equipment; and single phase and three phase UPS products, lead acid batteries, and electric generators. In addition, the company designs and installs tunnel and metro ventilation systems and solutions. Further, it offers solar pump systems; digital power infrastructure solutions; wired and wireless networks that allows for the management of the plant network through a single device; and maintenance services. Additionally, the company provides market intelligence and forecasting, portfolio optimization, and project finance services. The company serves various industries, including power plants, cement plants, petrochemical facilities, and oil refineries. The company was incorporated in 1992 and is based in Bangkok, Thailand.",
     "current_price": 3.32,
     "pe_ratio": 6.78,
-    "dividend_yield": 16.98,
+    "dividend_yield": 16.88,
     "high_1m": 3.56,
     "low_1m": 3.28,
     "support_levels": [
@@ -169354,7 +169390,7 @@ var STOCKS_DATABASE = {
     "business_summary": "IRPC Public Company Limited, together with its subsidiaries, engages in petroleum and petrochemical business in Thailand, Singapore, and internationally. It offers refinery, lubricant, asphalt, olefins, aromatics, and other petrochemical products; liquefied petroleum gas, naphtha, gasoline, diesel, and Jet A-1 commercial aviation fuel; and high density polyethylene, polypropylene, acrylonitrile-butadiene-styrene, acrylonitrile styrene, polystyrene, and expandable polystyrene. The company also offers port services and storage tank services; water based products; ultra-high molecular weight polyethylene; acetylene black; and power and public utilities services. In addition, it is involved in the provision of asset management activities; operation of vocational schools; sale of oil products and gas; manufacture and sale of non-woven fabric products and medical consumables; production and distribution of fertilizer products; operates water filtration plants; industrial pneumatic system; and power plant and other utilities businesses. The company was formerly known as Thai Petrochemical Industry Public Company Limited and changed its name to IRPC Public Company Limited in October 2006. IRPC Public Company Limited was incorporated in 1978 and is headquartered in Rayong, Thailand.",
     "current_price": 2.04,
     "pe_ratio": 2.83,
-    "dividend_yield": 2.43,
+    "dividend_yield": 2.45,
     "high_1m": 2.34,
     "low_1m": 1.96,
     "support_levels": [
@@ -170455,7 +170491,7 @@ var STOCKS_DATABASE = {
     "business_summary": "i-Tail Corporation Public Company Limited, together with its subsidiaries, manufactures, imports, and distributes pet food products in Thailand, Asia, Oceania, the United States, Europe, and internationally. It operates in two segments: Pet Food and Other Businesses. The company offers wet and dry food products for cats and dogs; dog and cat treats; kidney-friendly cat and dog foods; and wet cat food products made from meat and seafood, such as tuna, shrimp, or salmon. It sells its products under the Bellotta, Marvo, ChangeTer, Calico Bay, and Paramount brands. The company was formerly known as Songkla Canning Public Company Limited and changed its name to i-Tail Corporation Public Company Limited in September 2021. The company was founded in 1981 and is headquartered in Bangkok, Thailand. i-Tail Corporation Public Company Limited is a subsidiary of Thai Union Group Public Company Limited.",
     "current_price": 17.7,
     "pe_ratio": 16.39,
-    "dividend_yield": 6.23,
+    "dividend_yield": 6.21,
     "high_1m": 18.25,
     "low_1m": 16.7,
     "support_levels": [
@@ -172063,7 +172099,7 @@ var STOCKS_DATABASE = {
     "business_summary": "International Network System Public Company Limited engages in the design, installation, leasing, sale, repair, and maintenance of equipment used in information technology, communication, electrical system, and solar cell business in Thailand. The company offers various solution, such as network infrastructure, cyber security, data center, collaboration, and wireless and mobility solutions. It also provides consulting, project management, system integration, and maintenance services. The company was founded in 2002 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.8,
     "pe_ratio": 9.47,
-    "dividend_yield": 5.52,
+    "dividend_yield": 5.56,
     "high_1m": 2.34,
     "low_1m": 1.73,
     "support_levels": [
@@ -172593,7 +172629,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Itthirit Nice Corporation Public Company Limited engages in the trading and installation of household electrical and electronic appliances in Thailand. The company operates in three segments: Property Development; Government; and Retail and Wholesale. It offers lighting fixtures and electrical equipment under the Lighttrio brand name; smart home devices under the Lighttrio Smart brand name; and renewable energy and solar cell equipment under the Lighttrio Solar brand name. The company also provides Internet of Things devices; and alcohol-based disinfectant products. In addition, it engages in the leasing and selling of electric trucks. The company was incorporated in 1999 and is headquartered in Samut Sakhon, Thailand.",
     "current_price": 1.03,
     "pe_ratio": 20.6,
-    "dividend_yield": 10.0,
+    "dividend_yield": 9.71,
     "high_1m": 1.1,
     "low_1m": 0.97,
     "support_levels": [
@@ -173623,7 +173659,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Indorama Ventures Public Company Limited, together with its subsidiaries, manufactures and distributes petrochemical products in Thailand, the United States, Brazil, and internationally. It operates through four segments: Combined PET, Indovida, Indovinya, and Fibers. The Combined PET segment manufactures and distributes polyethylene terephthalate (PET) value chain comprising paraxylene, purified terephthalic acid, PET, and recycling; and specialty PET-related chemicals, such as purified isophthalic acid and naphthalene dicarboxylate. The Indovida segment manufactures and distributes packaging. The Indovinya segment offers specialty chemical solutions including home and personal care, crop solutions, coatings, and energy and resources; supply ethylene oxide to the Combined PET business; and manufactures and distributes integrated downstream surfactants. The Fibers segment offers polyester, rayon, nylon, polypropylene, composites, and worsted wool fibers for the home, apparel, hygiene and medical, automotive, and industrial/technical markets. The company was formerly known as Beacon Global Limited and changed its name to Indorama Ventures Public Company Limited in March 2009. The company was incorporated in 1994 and is headquartered in Bangkok, Thailand. Indorama Ventures Public Company Limited is a subsidiary of Indorama Resources Ltd.",
     "current_price": 23.9,
     "pe_ratio": null,
-    "dividend_yield": 3.48,
+    "dividend_yield": 3.35,
     "high_1m": 24.45,
     "low_1m": 19.6,
     "support_levels": [
@@ -174700,7 +174736,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Jakpaisan Estate Public Company Limited engages in the real estate development business in Thailand. It operates in two segments, Major and Other. The company develops and sells twin and single houses, commercial buildings, townhouses, and condominiums, as well as leases investment properties. It is also involved in the sale of beverages and bakery products under franchise agreements. The company was incorporated in 2003 and is based in Pathum Thani, Thailand.",
     "current_price": 0.96,
     "pe_ratio": 3.43,
-    "dividend_yield": 5.79,
+    "dividend_yield": 5.73,
     "high_1m": 0.99,
     "low_1m": 0.79,
     "support_levels": [
@@ -176874,7 +176910,7 @@ var STOCKS_DATABASE = {
     "business_summary": "JD Food Public Company Limited produces and distributes food seasonings, sauces, fillings, and dehydrated food products in Thailand, China, South Korea, the United Kingdom, and internationally. The company offers seasonings for savory and sweet food products and instant soup powders, as well as Thai, western, and Asian style and other products; and coconut chips and dehydrated vegetables, meat, herbs, and spices. It provides instant soup and flavors under the GOOD EATS brand; Thai food under the Kin dee brand; coconut chips, bites, and clusters under the Crispconut brand; and seasonings, fillings, and mayonnaise under the OK brand. The company serves entrepreneurs, SMEs, and large food industries. The company was incorporated in 1999 and is headquartered in Samut Sakhon, Thailand.",
     "current_price": 2.04,
     "pe_ratio": 11.33,
-    "dividend_yield": 8.91,
+    "dividend_yield": 8.82,
     "high_1m": 2.04,
     "low_1m": 1.93,
     "support_levels": [
@@ -177400,7 +177436,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Jaymart Group Holdings Public Company Limited, together with its subsidiaries, engages in the wholesale and retail of mobile phones, accessories, and gadgets in Thailand. The company operates through four segments: Trading Business, Debt Collection Business, Rental Business, and Others. It is also involved in the sales of land and houses and residential condominium; debts management and collection; property development; ecommerce business; distribution of food and beverage; sale of electrical appliances; distributing consumer goods and commercial products, such as sewing machines, freezers, agricultural tools and equipment, online mobile top-up machines, coin-operated fuel dispensers, and slush machines; software consulting; insurance broker; elderly care school; blockchain business; consulting on business operation related information technology and e-commerce business; operation of electronic network for peer-to-peer lending platform; and provision of finance leasing and consumer lending, non-life insurance, digital point collection, and appraisal services. In addition, the company engages in healthcare and physical therapy business; financial technology department; brand and creator management agency; digital asset consultation; selling and renting rental spaces for mobile phone and IT retail stores; operation of coffee shop and restaurant under the Casa Lapin brand; distributing renewable energy products to retail customers and households; and offers J point, a system that allows customer to accumulate points based on spending. The company Jay Mart Public Company Limited was formerly known as Jay Mart Public Company Limited and changed its name to Jaymart Group Holdings Public Company Limited in April 2023. The company was founded in 1988 and is based in Bangkok, Thailand.",
     "current_price": 9.1,
     "pe_ratio": 182.0,
-    "dividend_yield": 4.65,
+    "dividend_yield": 4.62,
     "high_1m": 9.5,
     "low_1m": 8.3,
     "support_levels": [
@@ -177951,7 +177987,7 @@ var STOCKS_DATABASE = {
     "business_summary": "JMT Network Services Public Company Limited, together with its subsidiaries, provides debt collection and distressed debt management services for financial institutions and entrepreneurs in Thailand. It operates through Debt Collection Business; Non-Performing Accounts Receivable Management Business; and Insurance Business segments. The company offers debt collection follow-up services through phone and on the field; and files lawsuits to enforce payment of debt. It also provides non-performing debt management, insurance brokerage, asset management, and appraisal services; and is involved in the purchase of non-performing accounts receivable. In addition, the company offers non-life insurance products comprising motor and non-motor insurance products; fire insurance products for residential houses, commercial buildings, factories, condominiums, and dormitory buildings; transportation insurance for marine, cargo, inland transit, and carrier liability; and miscellaneous insurance products, such as personal and group accident, travel, all risk, public liability, contract work, theft, professional liability, engineering, money, billboard, product liability, statutory liability insurance, and insurance for directors and executive officers of the company. The company was incorporated in 1994 and is headquartered in Bangkok, Thailand. JMT Network Services Public Company Limited is a subsidiary of Jaymart Group Holdings Public Company Limited.",
     "current_price": 9.08,
     "pe_ratio": 13.97,
-    "dividend_yield": 5.9,
+    "dividend_yield": 5.95,
     "high_1m": 9.66,
     "low_1m": 9.06,
     "support_levels": [
@@ -179128,7 +179164,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Jenkongklai Public Company Limited provides parking services in Thailand. The company operates through four segments: Parking Service, Parking Management, System Installation and Advisory, and Store Rental Business and Other. It rents parking spaces and buildings, as well as provides parking management services; and design and installation services for parking management systems, including parking fee collection systems and parking management facilities. The company was incorporated in 1998 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.38,
     "pe_ratio": 9.15,
-    "dividend_yield": 4.13,
+    "dividend_yield": 4.2,
     "high_1m": 2.64,
     "low_1m": 2.36,
     "support_levels": [
@@ -180811,7 +180847,7 @@ var STOCKS_DATABASE = {
     "business_summary": "JSP Pharmaceutical Manufacturing (Thailand) Public Co., Ltd. engages in the research, development, manufacturing, and sales of pharmaceutical, dietary supplementary, traditional medicine, and herbal products in Thailand. It is also involved in manufacturing and selling hemodialysis products and supplies, purified water systems for industrial purposes, and related medical supplies; and services of laboratory research, scientific test and analysis, training and seminar, and consultancy for research fund application businesses. In addition, the company sells products through vending machines. JSP Pharmaceutical Manufacturing (Thailand) Public Co., Ltd. was founded in 1954 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.5,
     "pe_ratio": 25.0,
-    "dividend_yield": 2.79,
+    "dividend_yield": 2.83,
     "high_1m": 1.6,
     "low_1m": 1.49,
     "support_levels": [
@@ -184614,7 +184650,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Khonburi Sugar Public Company Limited engages in the manufacture and distribution of sugar in Thailand, Asia, and Europe. It operates through three segments: Sugar Cane, Sugar and Molasses Trading, and Utilities. The Sugar Cane segment produces and distributes sugar cane, as well as provides agricultural machines and vehicles, including sugar cane harvesters and tractors to planters. The Sugar and Molasses Trading segment purchases and sells sugar, molasses, and by products. It serves ethanol, food, and beverages industries to produce alcohol and spirits, yeast, monosodium glutamate, animal feed, vinegar, soy sauce, and other seasoning sauces. The Utilities segment is involved in the generation of electricity and steam using bagasse as fuel. It offers pure white and white granulated, raw, natural cane, and double sweet sugar. It also provides knowledge seminars for planters; and engages in agricultural and farming activities. The company was founded in 1965 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.26,
     "pe_ratio": 9.21,
-    "dividend_yield": 8.01,
+    "dividend_yield": 7.99,
     "high_1m": 6.3,
     "low_1m": 6.04,
     "support_levels": [
@@ -185693,7 +185729,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Krungthai Car Rent and Lease Public Company Limited, together with its subsidiary, operates as a car leasing and rental company in Thailand. The company operates through Car Rental and Used Car Distribution segments. It also involved in the buying, selling, repairing, and exchanging of used and unused cars and spare parts. In addition, the company offers car maintenance services, such as fitting and repairing services; and car insurance services, as well as third-party insurance. Further, it provides car replacement for the customer under the conditions specified in leasing agreement in case of accident and loss. Krungthai Car Rent and Lease Public Company Limited was incorporated in 1992 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.58,
     "pe_ratio": 8.98,
-    "dividend_yield": 6.93,
+    "dividend_yield": 6.99,
     "high_1m": 4.66,
     "low_1m": 4.56,
     "support_levels": [
@@ -186780,7 +186816,7 @@ var STOCKS_DATABASE = {
     "business_summary": "KCE Electronics Public Company Limited together with its subsidiaries, manufactures and distributes electric printed circuit boards (PCBs) under the KCE trademark in America, Europe, and Asia. It operates in three segments: Manufacturing and Selling Prepreg and Laminate, Printed Circuit Board, and Chemical products. The company's PCBs are manufactured from copper clad laminates that are used in various applications, including automotive, industrial, computer, and telecom systems. It also manufactures and distributes prefix and laminate, printed circuit boards, and chemicals products, as well as involved in the rental out residences. In addition, the company operates a network of sales offices in Singapore, Mexico, Japan, Korea, China, and Thailand. The company was formerly known as Kuang Charoen Electronics Company Limited. KCE Electronics Public Company Limited was founded in 1982 and is based in Bangkok, Thailand.",
     "current_price": 57.5,
     "pe_ratio": 61.17,
-    "dividend_yield": 2.11,
+    "dividend_yield": 2.09,
     "high_1m": 60.0,
     "low_1m": 48.9,
     "support_levels": [
@@ -187329,7 +187365,7 @@ var STOCKS_DATABASE = {
     "business_summary": "KCG Corporation Public Company Limited manufactures, sells, and imports food and bakery products in Thailand and internationally. It provides dairy products, including butter, cheese, and other dairy products. The company also offers food ingredients, packaged food, frozen food, bakery ingredients, food additives, concentrated fruit juices, and bakery and cooking equipment, as well as biscuits, such as cookies, crackers, and wafers. In addition, it sells preserved and flavored meat and poultry products. The company was incorporated in 1958 and is headquartered in Bangkok, Thailand. KCG Corporation Public Company Limited is a subsidiary of Kim Chua Group Company Limited.",
     "current_price": 11.75,
     "pe_ratio": 10.59,
-    "dividend_yield": 5.71,
+    "dividend_yield": 5.79,
     "high_1m": 12.15,
     "low_1m": 10.9,
     "support_levels": [
@@ -190001,7 +190037,7 @@ var STOCKS_DATABASE = {
     "business_summary": "KGI Securities (Thailand) Public Company Limited, together with its subsidiaries, engages in the securities and derivatives business in Thailand. It provides securities brokerage, securities dealing, investment advisory, securities underwriting, securities borrowing and lending, securities registrar, derivatives brokerage, and financial advisory services, as well as over-the-counter derivatives; and sells mutual fund units. The company also offers equity and derivatives trading, derivative warrants, fixed income, exchange traded funds, structured notes, and depositary receipts. In addition, it provides investment banking services, including fund raising, IPOs, mergers and acquisitions, debenture, financial instruments, and corporate advisory services, as well as non-life and life insurance broker, investment, and wealth management services. The company was formerly known as KGI Securities One Public Company Limited and changed its name to KGI Securities (Thailand) Public Company Limited in May 2001. KGI Securities (Thailand) Public Company Limited was founded in 1975 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.9,
     "pe_ratio": 7.78,
-    "dividend_yield": 6.35,
+    "dividend_yield": 6.33,
     "high_1m": 4.94,
     "low_1m": 4.74,
     "support_levels": [
@@ -192083,7 +192119,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Rojukiss International Public Company Limited engages in the development, contract manufacturing, and distribution of skincare, cosmetics, and food supplements in Thailand, Indonesia, the Philippines, Vietnam, Cambodia, Myanmar, Laos, and internationally. The company produces and packages medicines, medical supplies, and medical equipment; distributes pharmaceutical and medical products; and offers hair color products. It markets its products under the Rojukiss, PhD, Best Korea, Beauti Cute, and Sis2Sis brand names. The company was incorporated in 2007 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.66,
     "pe_ratio": 11.81,
-    "dividend_yield": 7.69,
+    "dividend_yield": 7.65,
     "high_1m": 3.76,
     "low_1m": 3.44,
     "support_levels": [
@@ -194256,7 +194292,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Kiatnakin Phatra Bank Public Company Limited, together with its subsidiaries, provides various banking products and services for individual, business, corporate, and institution clients in Thailand. It operates through Commercial Banking Business, Capital Market Business, and Debt Restructuring segments. The company offers savings and current accounts, and fixed and foreign currency deposits; auto, personal, and home loans; life, health, and other insurance products; wealth invest link products; debit cards; digital banking, foreign exchange, and other services; and investment products. It also provides business banking products, including welfare packages; asset services; and real estate, apartment and hotel, and specialized industrial lending services. In addition, the company offers SME business loans; letters of guarantee; and car auction, PromptPay for legal entities, collection, payment, payroll, e-withholding tax, and other e-banking services. The company was formerly known as Kiatnakin Bank Public Company Limited and changed its name to Kiatnakin Phatra Bank Public Company Limited in August 2020. Kiatnakin Phatra Bank Public Company Limited was founded in 1971 and is headquartered in Bangkok, Thailand.",
     "current_price": 105.0,
     "pe_ratio": 10.7,
-    "dividend_yield": 7.16,
+    "dividend_yield": 7.1,
     "high_1m": 116.5,
     "low_1m": 101.0,
     "support_levels": [
@@ -194806,7 +194842,7 @@ var STOCKS_DATABASE = {
     "business_summary": "The Klinique Medical Clinic Public Company Limited provides skin medical treatment services under the Klinique brand name in Thailand. Its services include face lift, acne, pimples, and acne scars, skin tightening, filler, fat dissolving injection, laser hair removal, skin treatment, skin injection, mesofront, mesotherapy, and rhinoplasty, as well as nose, eye, and facial surgery. The company also offers skin medical services and distribution of cosmetics and medical cosmetics, and surgery services. The Klinique Medical Clinic Public Company Limited was founded in 2009 and is based in Bangkok, Thailand.",
     "current_price": 35.8,
     "pe_ratio": 16.2,
-    "dividend_yield": 4.94,
+    "dividend_yield": 4.92,
     "high_1m": 38.2,
     "low_1m": 34.7,
     "support_levels": [
@@ -195766,6 +195802,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-17",
         "close": 0.26
+      },
+      {
+        "date": "2026-12-18",
+        "close": 0.26
       }
     ]
   },
@@ -195775,7 +195815,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Khon Kaen Sugar Industry Public Company Limited, together with its subsidiaries, manufactures and distributes sugar and molasses in Thailand, the Lao People's Democratic Republic, and the Kingdom of Cambodia. The company operates through Manufacture and Distribution of Sugar and Molasses; Manufacture and Sale of Electricity; Real Estate Rental, and Other segments. It also offers raw sugar, high-quality raw sugar, white sugar, refined sugar, filter cake, bagasses, and ethanol syrup. In addition, the company manufactures bio-fertilizers; supplies agricultural products; produces and distributes electricity and ethanol. Further, it provides terminal and warehousing facilities. Additionally, the company operates an office building for rent and a holiday resort for a recreation and seminar center; and provides transport, trading, and consulting services, as well as exporting sugar. The company was founded in 1945 and is based in Bangkok, Thailand.",
     "current_price": 1.55,
     "pe_ratio": null,
-    "dividend_yield": 2.7,
+    "dividend_yield": 2.58,
     "high_1m": 1.55,
     "low_1m": 1.38,
     "support_levels": [
@@ -196326,7 +196366,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Krung Thai Bank Public Company Limited, together with its subsidiaries, engages in commercial banking business in Thailand and internationally. The company operates through three segments: Retail Banking, Business Banking, and Money Management and Investment. It offers personal banking products and services, including current, fixed deposit, and savings accounts; foreign currency and tax-free time deposits; debit, credit, travel, and cash and top up cards; accident, health, life, motor, and others/non-life insurance products; personal and housing loans; money transfer, payment and top-up, foreign exchange, and overseas education services; e-banking; traffic ticket, direct debit for bill, and tax payment services; and e-certificate. The company also provides SME loans for small and medium businesses, as well as international business loans. In addition, it offers corporate banking services, such as cash management comprising collection, liquidity management, and transfer and payment; deposit and card services; corporate online and telebanking; and global markets, which include foreign exchange and derivatives, investment solution, and investment banking services. The company was founded in 1966 and is headquartered in Bangkok, Thailand.",
     "current_price": 42.5,
     "pe_ratio": 12.39,
-    "dividend_yield": 5.01,
+    "dividend_yield": 4.99,
     "high_1m": 44.3,
     "low_1m": 41.2,
     "support_levels": [
@@ -196875,7 +196915,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Krungthai Card Public Company Limited engages in the credit card, personal loan, and other related businesses in Thailand. It also involved in the merchant acquiring, payment services, provincial retail lending business, occupational retail lending business, e-money business, hire purchase and leasing business, and debt collection business, including related legal\nservices and support services. Krungthai Card Public Company Limited was incorporated in 1996 and is headquartered in Bangkok, Thailand.",
     "current_price": 35.3,
     "pe_ratio": 10.6,
-    "dividend_yield": 5.03,
+    "dividend_yield": 5.01,
     "high_1m": 36.4,
     "low_1m": 34.1,
     "support_levels": [
@@ -197973,7 +198013,7 @@ var STOCKS_DATABASE = {
     "business_summary": "KT Medical Service Public Company Limited engages in the operation of hemodialysis centers in Thailand. It also engages in the design, assembly, installation, and maintenance of pure water treatment system and service; and design and installation of pneumatic tube system equipment for medical service. The company's water treatment system is used in commercial, residential, medical service, industrial, and original equipment manufacturers of water system and medical service sector. KT Medical Service Public Company Limited was incorporated in 2015 and is based in Bangkok, Thailand. KT Medical Service Public Company Limited is a subsidiary of Filter Vision Public Company Limited.",
     "current_price": 1.17,
     "pe_ratio": 11.7,
-    "dividend_yield": 1.1,
+    "dividend_yield": 1.11,
     "high_1m": 1.21,
     "low_1m": 1.13,
     "support_levels": [
@@ -198498,7 +198538,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Kumwell Corporation Public Company Limited engages in the production and distribution of electrical equipment, graphite moulds, metal powders, and ground wires in Thailand and internationally. The company offers grounding systems comprising exothermic welding products, ground rod and accessories, grounding components, MEG, and grounding conductors; and lightning protection systems comprising lighting protection components, air terminal and lighting conductors, cables, and lighting poles. It also provides surge protective devices for low voltage power supply systems, information technology components and equipment, photovoltaic systems, and LED lighting systems, isolating spark gaps, and smart IoT surge protective devices, surge counters, and lightning counters; smart lightning management system; lightning warning system; fiber optic detection system; and safety for healthcare food; as well as engages in antenna renting for providing lighting information. It serves electricity, energy, industrial plant, home, military, transportation, telecommunication, office and residential building, as well as the national security sectors. Kumwell Corporation Public Company Limited was founded in 1999 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 1.9,
     "pe_ratio": 7.6,
-    "dividend_yield": 3.14,
+    "dividend_yield": 3.16,
     "high_1m": 1.94,
     "low_1m": 1.61,
     "support_levels": [
@@ -200639,7 +200679,7 @@ var STOCKS_DATABASE = {
     "business_summary": "K.W. Metal Work Public Company Limited manufactures and sells parts and accessories for farm machineries primarily in Thailand. It offers disc, plough implements, screw flights, dozer blades, and rotary blades. The company also engages in the sales and letting of equipment for extraction of substance from hemp and marijuana, as well as sales of products for cosmetic, pharmaceutical, food supplement, and feed industry. The company was incorporated in 2009 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.69,
     "pe_ratio": 69.0,
-    "dividend_yield": 4.39,
+    "dividend_yield": 4.45,
     "high_1m": 0.74,
     "low_1m": 0.67,
     "support_levels": [
@@ -201181,7 +201221,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Kang Yong Electric Public Company Limited manufactures and distributes household electrical appliances in Thailand, Japan, and internationally. The company offers home refrigerators and freezers; fans, such as desk, living, wall, cycle, and ceiling fans; ventilating fans; and water pumps, including WP automatic, EP constant pressure, IP inverter, and CP non automatic pumps under the Mitsubishi Electric trade name. It also exports its products to approximately 20 countries, including Hong Kong, Taiwan, Australia, New Zealand, Singapore, Malaysia, Central Asia, and the Middle East. The company was formerly known as Kang Yong Electric Manufacturing Co., Ltd. Kang Yong Electric Public Company Limited was founded in 1964 and is based in Bang Phli, Thailand.",
     "current_price": 286.0,
     "pe_ratio": 11.39,
-    "dividend_yield": 5.61,
+    "dividend_yield": 5.59,
     "high_1m": 289.0,
     "low_1m": 275.0,
     "support_levels": [
@@ -205967,7 +206007,7 @@ var STOCKS_DATABASE = {
     "business_summary": "LH Financial Group Public Company Limited, an investment holding company, engages in the banking business in Thailand. It operates through four segments: Investment Holding Business, Banking Business, Fund Management Business, and Securities Businesses. The company was incorporated in 2009 and is based in Bangkok, Thailand.",
     "current_price": 1.13,
     "pe_ratio": 7.53,
-    "dividend_yield": 6.25,
+    "dividend_yield": 6.19,
     "high_1m": 1.22,
     "low_1m": 1.12,
     "support_levels": [
@@ -206517,7 +206557,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Lohakit Metal Public Company Limited, together with its subsidiaries, engages in processing, distribution, and shearing of stainless steel, steel, and metal products in Thailand. It operates in two segments, Production and Distribution, and Procurement and Distribution. The company offers austenitic, ferritic, D-stainless, brass and copper, aluminium, special stainless-steel products, cold and hot rolled stainless steel, ornamental tube, square and rectangular tube, automotive steel pipe, electro-galvanized steel, and galvanized steel products. It also distributes metal and non-ferrous metal products, as well as copper, brass, aluminum, zinc, and galvanized steel products. The company was formerly known as Lohakit Metal Service Center Company Limited. Lohakit Metal Public Company Limited was founded in 1989 and is based in Samut Prakan, Thailand.",
     "current_price": 3.54,
     "pe_ratio": 9.08,
-    "dividend_yield": 7.39,
+    "dividend_yield": 7.34,
     "high_1m": 3.54,
     "low_1m": 3.44,
     "support_levels": [
@@ -208705,7 +208745,7 @@ var STOCKS_DATABASE = {
     "business_summary": "L.P.N. Development Public Company Limited, together with its subsidiaries, engages in the real estate business in Thailand. The company develops offices, residential condominiums, houses, and townhomes. It also provides facility and community management services; residential, office, and commercial building management services; tenant and buyer procurement services; and engineering services for condominiums. In addition, the company offers project, community, and construction management services; cleaning and receptionist services; and consulting and research services. Further, it leases office buildings, provides service for electricity generation systems by solar cell energy, and security services, as well as advisory and management services for project development. L.P.N. Development Public Company Limited was incorporated in June 21st, 1989 and is based in Bangkok, Thailand.",
     "current_price": 1.43,
     "pe_ratio": null,
-    "dividend_yield": 7.04,
+    "dividend_yield": 6.99,
     "high_1m": 1.52,
     "low_1m": 1.41,
     "support_levels": [
@@ -209253,7 +209293,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Lam Soon (Thailand) Public Company Limited manufactures and distributes palm oil in Thailand and internationally. The company offers cooking oil, margarine and shortenings, butter blends, organic, pastry, flour, seasoning and sauces, and chocolates. It is also involved in palm oil plantation, and manufacture of crude palm oil; and manufacturing and distribution of processed fruits and vegetables, and canned drinks. The company was incorporated in 1974 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.44,
     "pe_ratio": 9.06,
-    "dividend_yield": 5.0,
+    "dividend_yield": 4.96,
     "high_1m": 4.52,
     "low_1m": 4.34,
     "support_levels": [
@@ -209801,7 +209841,7 @@ var STOCKS_DATABASE = {
     "business_summary": "LTMH Public Company Limited provides advertising and public relations services in Thailand. The company provides digital publishing focuses on wealth education; creative video production, commercial shoots, and comprehensive storytelling solutions; content, expert media buying, and strategic marketing consultancy; product and software development; and investment solutions. It also operates Blockdit, a platform to share stories and creative content. In addition, the company provides advertising and public relations services; and software and technology services. Further, it is involved in securities business and organizing events. The company was founded in 2017 and is based in Bangkok, Thailand.",
     "current_price": 10.5,
     "pe_ratio": 95.45,
-    "dividend_yield": 1.48,
+    "dividend_yield": 1.43,
     "high_1m": 12.6,
     "low_1m": 8.56,
     "support_levels": [
@@ -212220,7 +212260,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Maguro Group Public Company Limited owns and operates restaurants in Thailand. The company operates restaurants under the Maguro, Ssamthing Together, Hitori Shabu, Tonkatsu AOKI, CouCou, Bincho, and Kiwamiya brands. It also provides food and beverages; catering services for seminars and other occasions under the MAGURO Group Catering brand; and food delivery services under the Maguro Go brand. Maguro Group Public Company Limited was incorporated in 2010 and is headquartered in Bangkok, Thailand.",
     "current_price": 16.15,
     "pe_ratio": 13.46,
-    "dividend_yield": 4.67,
+    "dividend_yield": 4.64,
     "high_1m": 16.6,
     "low_1m": 15.65,
     "support_levels": [
@@ -214394,7 +214434,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Masstec Link Public Company Limited distributes engineering products. The company offers conditioning systems, sanitary systems, fire protection systems, refrigerant piping systems, air duct systems, swimming pool systems, water pumping systems, fire barrier systems and electric vehicle charging. The Company also provides installation services for water pumping, cooling tower, air duct, fire barrier systems, energy-saving products for water treatment, cooling, chilled water systems for commercial air conditioning, swimming pool and equipment, gas fire suppression, and solar power systems, as well as repair maintenance services. In addition, it offers cooling tower, eco-water, EV charger, pre-insulated duct, pump solutions, solar roof solutions, and valve solutions, as well as environmental conservation products. The company was founded in 2000 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.58,
     "pe_ratio": 9.29,
-    "dividend_yield": 8.81,
+    "dividend_yield": 8.86,
     "high_1m": 1.6,
     "low_1m": 1.42,
     "support_levels": [
@@ -214909,7 +214949,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Master Style Public Company Limited operates a cosmetic surgery hospital under the Masterpiece Hospital name in Thailand. The company offers surgical services, including rhinoplasty; eye, eyebrow, and forehead lifts; vaser liposuction and body transformation; tummy tuck; facial restructuring; eye; and other beauty surgeries. It also provides hair transplant and treatment services; skin care and laser treatments; after-surgery and hair transplant services, such as after breast augmentation surgery program, after liposuction surgery program, and after hair transplantation program; and after surgery self-care products comprising support bra for breast augmentation surgery, forehead bandage for eyebrow lift surgery, and other products. In addition, the company engages in the trading of cosmetic products. Master Style Public Company Limited was founded in 2012 and is headquartered in Bangkok, Thailand.",
     "current_price": 7.28,
     "pe_ratio": 10.25,
-    "dividend_yield": 5.51,
+    "dividend_yield": 5.49,
     "high_1m": 7.64,
     "low_1m": 7.2,
     "support_levels": [
@@ -215983,7 +216023,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Matichon Public Company Limited, together with its subsidiaries, publishes newspapers, pocketbooks, and journals in Thailand. It also provides advertising services, and training services and seminars, as well as prepares various advertising media, including engagement of advertising material and organizers for exhibitions and various activities. The company was founded in 1978 and is based in Bangkok, Thailand.",
     "current_price": 4.0,
     "pe_ratio": null,
-    "dividend_yield": 2.94,
+    "dividend_yield": 2.5,
     "high_1m": 4.0,
     "low_1m": 2.5,
     "support_levels": [
@@ -216531,7 +216571,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Multibax Public Company Limited engages in the manufacture and distribution of polymer bags in Thailand, North America, Australia, Europe, rest of Asia, and internationally. The company offers food packaging bags, garbage bags, bioplastic bags, and green plastic bags products. The company was incorporated in 1995 and is based in Chonburi, Thailand.",
     "current_price": 1.84,
     "pe_ratio": 5.11,
-    "dividend_yield": 5.49,
+    "dividend_yield": 5.43,
     "high_1m": 1.98,
     "low_1m": 1.7,
     "support_levels": [
@@ -217082,7 +217122,7 @@ var STOCKS_DATABASE = {
     "business_summary": "MBK Public Company Limited, together with its subsidiaries, engages in the shopping center, hotel and tourism, golf, real estate, food solution, financial, and auction businesses in Thailand, the United States, Canada, Europe, and the Asia Pacific. The company provides rental spaces to retail tenants and office spaces; hotel and tourism services, including lodging, food and drink, and other facilities and services related to accommodation and travel; clubhouse and golf services, and golf equipment; and property management and asset appraisal services, as well as residential real estate properties. It also engages in the production and sale of rice for local and export market, food center and restaurant, and marina businesses; motorcycle hire purchase; car and motorcycle auction business; and provision of general and bridge loans, as well as life assurance business. In addition, it offers security, property development, and other related services. Further, the company provides property leasing; car park, land, warehouse, and space rental; IT, call center, legal, and CRM services; loans for trade and investment; consultation, accounting and financial, procurements operation, and business development and investment services; business consultation; manage and conduct services; solar business; design and decoration architectural services for property development projects; and insurance broker services, as well as operates fitness centers. Additionally, it engages in the inventory trading and management of businesses related to trees and economic crops; and car inspection and car conditioning services. The company was founded in 1974 and is based in Bangkok, Thailand.",
     "current_price": 20.3,
     "pe_ratio": 6.84,
-    "dividend_yield": 5.85,
+    "dividend_yield": 5.91,
     "high_1m": 20.8,
     "low_1m": 19.15,
     "support_levels": [
@@ -218180,7 +218220,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Market Connections Asia Public Company Limited provides event marketing services in Thailand and Singapore. The company operates through three segments: Marketing Services; Distributor; and Printing and Advertising Media. It offers shopper engagement, including PC/BA/PtG, merchandising, and in-store activation; field force activation, such as trade activation, sales troop/caravan, brand visibility channel penetration, and distribution expansion; experiential marketing comprising roadshow, troop/commando, and caravan; and event marketing, which includes product launch, press conference, teambuilding, seminar, and corporate party. The company also provides local/retail media research analytics; logistics, such as transportation, set up and pull-out, airfare, and tours and trips; and digital solutions comprising interactive games, onsite to online integration, and online conference. In addition, it engages in packing; product consultancy; distribution of consumers products; and printing and advertising media services. The company was founded in 2011 and is based in Bangkok, Thailand. Market Connections Asia Public Company Limited operates as a subsidiary of Bhakdee 2019 Holding Co., Ltd.",
     "current_price": 1.14,
     "pe_ratio": 38.0,
-    "dividend_yield": 3.83,
+    "dividend_yield": 3.86,
     "high_1m": 1.24,
     "low_1m": 1.11,
     "support_levels": [
@@ -219252,7 +219292,7 @@ var STOCKS_DATABASE = {
     "business_summary": "M.C.S. Steel Public Company Limited, together with its subsidiaries, engages in the design, production, and distribution of structural steel products for building construction in Thailand, China, and Japan. The company fabricates high-rise steel structure buildings, power plants, bridges, and general steel works. It is also involved in welder training and real estate activities; engineering and design services for stockyards, built-up H and built-up columns; provision of parts; CNC auto drill line, fabrication, and welding services; and quality assurance, pre-assembly, shot blasing/painting, and transportation/stock services. The company exports its products to Japan and internationally. The company was formerly known as M.C.S. HOKOKU CO., LTD. and changed its name to M.C.S. Steel Public Company Limited in 2001. M.C.S. Steel Public Company Limited was incorporated in 1992 and is headquartered in Phra Nakhon Si Ayutthaya, Thailand.",
     "current_price": 7.98,
     "pe_ratio": 4.61,
-    "dividend_yield": 8.79,
+    "dividend_yield": 8.77,
     "high_1m": 8.04,
     "low_1m": 7.64,
     "support_levels": [
@@ -220310,7 +220350,7 @@ var STOCKS_DATABASE = {
     "business_summary": "MEB Corporation Public Company Limited engages in distribution and service of e-books in Thailand. The company offers meb, an online literature platform that offers E-Books, including novels, translated novels, comics, non-fiction, magazines, and newspapers, as well as audio books and a meb Buffet service for members who enjoy a variety of literature from publishers and independent authors; and readAwrite, an online platform and application for reading and writing online novels. It also provides Hibrary, an E-library system for organizations and their employee; E-reader, an electronic book reader that is a portable device for reading E-Books, as well as engages in the computer system inspection and consulting, and provision of advisory services on problems and knowledge on information technology security. The company was incorporated in 2022 and is headquartered in Nonthaburi, Thailand. MEB Corporation Public Company Limited is a subsidiary of B2S Company Limited.",
     "current_price": 9.98,
     "pe_ratio": 7.92,
-    "dividend_yield": 11.04,
+    "dividend_yield": 11.02,
     "high_1m": 10.2,
     "low_1m": 9.54,
     "support_levels": [
@@ -220835,7 +220875,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Medeze Group Public Company Limited engages in collection and storage of stem cells for use in medication in Thailand, Vietnam, Cambodia, Philippines, and internationally. The company operates through four segments: Stem Cells; Natural Killer Cells; Others; and Sales of Products. It also provides sorting, cultivation, and development of stem cells; testing services to test the performance and count the number of natural killer cells. In addition, the company is involved in research, develops, and collects data on all types of human cellular activities and medical laboratory tests. Further, the company sells dietary supplements, cosmetics, and dermo cosmetics. Medeze Group Public Company Limited was founded in 2010 and is based in Nakhon Pathom, Thailand.",
     "current_price": 6.02,
     "pe_ratio": 50.17,
-    "dividend_yield": 2.7,
+    "dividend_yield": 2.66,
     "high_1m": 6.23,
     "low_1m": 5.48,
     "support_levels": [
@@ -221364,8 +221404,8 @@ var STOCKS_DATABASE = {
     "name": "Mega Lifesciences Public Company Limited",
     "business_summary": "Mega Lifesciences Public Company Limited, together with its subsidiaries, manufactures and sells health food supplements, prescription pharmaceutical products, over-the-counter products, herbal products, vitamins, and fast-moving consumer goods. The company operates through three segments: Brands, Distribution, and Original Equipment Manufacture. It offers wellness and nutrition products, including medical and sports nutrition, general well-being, vitamins, probiotics, herbal medicines, and cough and cold medicines, as well as hair, kid's, men's, and women's care products; and various health concerns products, such as allergy, bone and joint, gut, liver, diabetic, eye, heart, brain, sleep and anxiety, pain, and skin care, as well as blood circulation and memory. The company also provides prescription medicines for anti-allergic, anti-infective, cardiovascular system, central nervous system, dermatology, diabetes, gastrointestinal, gynecology, nephrology, oncology, ophthalmology, orthopedic, pain, respiratory, rheumatology, and urology areas under the MEGA We care brand name. In addition, it offers logistical and marketing services for trading and sale of goods manufactured by third parties comprising warehouse management, collections, and value-added services; natural and plant-based health foods; digital support solutions; and operation of wellness center. Further, the company is involved in social enterprise; and software design, development, and other services. It sells its products in in Southeast Asia, Sub-Saharan Africa, Australia, Europe, and South America. Mega Lifesciences Public Company Limited was incorporated in 1982 and is headquartered in Bangkok, Thailand.",
     "current_price": 35.1,
-    "pe_ratio": 12.95,
-    "dividend_yield": 4.79,
+    "pe_ratio": 13.3,
+    "dividend_yield": 4.84,
     "high_1m": 36.7,
     "low_1m": 33.8,
     "support_levels": [
@@ -224788,7 +224828,7 @@ var STOCKS_DATABASE = {
     "business_summary": "MFEC Public Company Limited, together with its subsidiaries, provides information technology solutions and services in Thailand. The company operates in four segments: Systems Integration, Maintenance Service, IT Professional Service, and Cloud Computing Service. It offers DataWise services, including modernized databases, intelligent data platform, advanced analytics, artificial intelligence, and database health-check package; and enterprise services, such as digital process automation, customer service solution, and enterprise content management, as well as financial solutions comprising capital market and lending, monitoring solution, customer engagement solution, IT services management solution, and IT automation and robotic solution. The company also provides cybersecurity services, which include network, data, end point, and cloud security, as well as security assessment and DevSecOps; and cloud technologies and hybrid infrastructure services, such as cloud platform, professional, and technical operations services, as well as enterprise networking, wireless and mobility, and network security. In addition, it offers digital transformation and AI adoption services comprising IoT and smart solutions, AI-Lab, and digital sustainability. Further, the company is involved in the provision of electronic payment gateway services; sale and development of computer systems and programs; operation as consultant for network system designing; personnel recruitment and IT system maintenance; research and experimental development on other engineering and technology; investment; and consulting services. It serves the banking/finance, government, telecommunication, and energy/utility industries. The company was incorporated in 1997 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.78,
     "pe_ratio": 10.59,
-    "dividend_yield": 7.58,
+    "dividend_yield": 7.37,
     "high_1m": 6.92,
     "low_1m": 6.28,
     "support_levels": [
@@ -225338,7 +225378,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Millennium Group Corporation (Asia) Public Company Limited, together with its subsidiaries, sells automobiles, yachts, and spare parts in Thailand. The company buys, sells, rents, and provides services for automotives under various brand names. It also offers after-sales services, including sale of automotive parts, accessories, body kits, and other products; paint and body repair services; and organizes events and roadshows, as well as long and short-term car rental and chauffeur services under the Sixt Rent a Car brand name. In addition, the company provides IT services, such as infrastructure and application installation and development; consultancy services related to IT; data services; customer contact services; data center services; training and development activities; and digital marketing services comprising marketing strategy planning, campaign development, and communication with external media buyers. Further, it is involved in management consulting services; sale and maintenance of cars, motorcycles, yachts, and boats; aircraft sourcing; after sales services for electric vehicles; computer system installation; telephone system; computer program; human resource development; insurance brokerage, which includes leasing vehicles; and customer acquisition for private jet charter services rental. The company was founded in 1999 and is headquartered in Bangkok, Thailand. Millennium Group Corporation (Asia) Public Company Limited operates as a subsidiary of Tham Holdings Co., Ltd.",
     "current_price": 6.38,
     "pe_ratio": 3.71,
-    "dividend_yield": 5.4,
+    "dividend_yield": 5.49,
     "high_1m": 6.52,
     "low_1m": 5.04,
     "support_levels": [
@@ -226388,7 +226428,7 @@ var STOCKS_DATABASE = {
     "name": "Megachem (Thailand) Public Company Limited",
     "business_summary": "Megachem (Thailand) Public Company Limited, together with its subsidiaries, engages in the distribution of specialty chemicals in Thailand. The company offers chemicals for various industries, including coatings and polymers, polymer composites, surface technology, biotechnology, oil and natural gas, as well as other lifestyle products. It is also involved in the imports and distribution of ethanol chemicals, chemical raw materials to produce cosmetics, food supplements and perfumes, construction materials, and hospital and agricultural equipment. Megachem (Thailand) Public Company Limited was founded in 1992 and is based in Bangkok, Thailand.",
     "current_price": 2.08,
-    "pe_ratio": 7.17,
+    "pe_ratio": 6.93,
     "dividend_yield": 4.57,
     "high_1m": 2.4,
     "low_1m": 1.98,
@@ -226939,7 +226979,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Micro Leasing Public Company Limited, together with its subsidiaries, provides hire-purchase financial services for trucks and motorcycles in Thailand. The company offers loans for second-hand trucks, such as six-wheel trucks, ten-wheel trucks, twelve-wheel trucks, tow trucks, trailers, and tractor trucks. It also provides liquidity enhancing loans or secured loans; refinancing loans; motorcycle leasing loan; truck registration loan; insurance broker; personal loan; and truck auction services. Micro Leasing Public Company Limited was founded in 1994 and is headquartered in Nakhon Pathom, Thailand.",
     "current_price": 1.07,
     "pe_ratio": 10.7,
-    "dividend_yield": 2.45,
+    "dividend_yield": 2.52,
     "high_1m": 1.28,
     "low_1m": 1.07,
     "support_levels": [
@@ -228539,7 +228579,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Minor International Public Company Limited, together with its subsidiaries, operates as a hospitality, restaurant, and lifestyle company in Thailand, Australia, New Zealand, Europe, Latin America, Maldives, the Middle East, the People's Republic of China, and internationally. The company operates through three segments: Hotel, Mixed use and others, and Restaurant. The company operates hotels and restaurants, entertainment venues, food and beverage outlets, property rental business, spa services, and management operations, as well as real estates for sales, distribution, and manufacturing. In addition, the company is involved in the food and beverage sale, hotel management, supply chain management, distribution, management, vacation club point sale, entertainment, franchise, airport lounge, and healthcare businesses; property investment, development, and sales activities; operation of shopping mall and school; and manufacture and sale of cheese and ice-cream. The company was formerly known as Royal Garden Resorts Plc. and changed its name to Minor International Public Company Limited in 2005. Minor International Public Company Limited was founded in 1978 and is headquartered in Bangkok, Thailand.",
     "current_price": 23.7,
     "pe_ratio": 16.81,
-    "dividend_yield": 3.03,
+    "dividend_yield": 2.95,
     "high_1m": 23.9,
     "low_1m": 20.95,
     "support_levels": [
@@ -230702,7 +230742,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Mida Leasing Public Company Limited, together with its subsidiaries, provides financial services in Thailand. The company operates through four segments: hire-purchase financing for used cars, other financial services, non-performing receivable management, and pawnshop services business segments. It is involved in the asset management from transferred non-performing assets of financial institutions; provision of pawn shop and hotel operation services; and real estate development activities. The company also engages in sales and hire purchase of electric appliances; and billboard business. In addition, it offers car, nano finance, and personal loans. The company was founded in 2000 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.44,
     "pe_ratio": null,
-    "dividend_yield": 26.46,
+    "dividend_yield": 25.25,
     "high_1m": 0.52,
     "low_1m": 0.41,
     "support_levels": [
@@ -232863,7 +232903,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Moong Pattana International Public Company Limited distributes baby, infant, and other products in Thailand and internationally. It operates through two segments, Distribution of Baby and Infant Products and Distribution of Other Products. The company offers nipple and bottle products, breastfeeding support products, baby wipes, oral hygiene products, healthcare and hygiene products, cleansing and skincare products, nutritional supplements and accessories, pacifiers, and products for washing and cleaning baby bottles, and gift set products, as well as tape- and pants-type adult diapers and absorbent pads under MUMU brand. It also provides hair care products comprising gray hair dye shampoo, and rebirth shampoo and serum, as well as skin care products under the Carebeau brand; cotton personal care products, wet wipes for adults, toothbrushes, toothpastes, and whipped foam bath products under the V care brand; water sprayer bottles under the Foggy and Smile V brands; and toothbrushes under the Prodental B and Zennlab & Pharmasen brands. In addition, the company offers salt lemon and mint candies under the Himalaya Salt brand; herbal drink ready to drink products under the BAO brand; milk tablets under the Milk me brand; and household and senior products. Further, it sells its products online through MOONG-shop.com. The company was formerly known as Moong Pattana Marketing Company Limited and changed its name to Moong Pattana International Public Company Limited in August 2008. Moong Pattana International Public Company Limited was founded in 1981 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.26,
     "pe_ratio": 12.56,
-    "dividend_yield": 7.02,
+    "dividend_yield": 7.08,
     "high_1m": 2.28,
     "low_1m": 2.2,
     "support_levels": [
@@ -233931,7 +233971,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Moshi Moshi Retail Corporation Public Company Limited engages in the retail and wholesale of lifestyle products in Thailand. The company distributes home furnishings, stationery products, bags, plush toys, apparel, fashion products, beauty products, cosmetics, IT gadgets, toys, food, snacks, and pet accessories. It sells its products through its branches and online channel. The company was formerly known as Moshi Moshi Japan Company Limited and changed its name to Moshi Moshi Retail Corporation Public Company Limited in July 2022. Moshi Moshi Retail Corporation Public Company Limited was founded in 1973 and is headquartered in Bangkok, Thailand.",
     "current_price": 33.6,
     "pe_ratio": 14.87,
-    "dividend_yield": 5.47,
+    "dividend_yield": 5.54,
     "high_1m": 36.0,
     "low_1m": 33.5,
     "support_levels": [
@@ -235491,7 +235531,7 @@ var STOCKS_DATABASE = {
     "business_summary": "MR. D.I.Y. Holding (Thailand) Public Company Limited, together with its subsidiaries, operates as a home improvement and lifestyle retailer in Thailand. The company offers hardware products, including plumbing, power and hand tools, paints and adhesives, lock and safety, and gardening tools; household items, such as housekeeping and kitchenware products, bathroom accessories, and storage and organizers; and electronics products comprising lighting, cables, plugs, adapters, electrical accessories, and home appliances. It also provides furnishings and apparels; office supplies, stationery products, and sports accessories; car interior accessories and car care and decoration products; gifts and seasonal products; and toys, learning and education materials, and arts and crafts. In addition, the company offers computer and phone accessories; jewelry and cosmetics; and other consumer products. It sells its products through stores and online under the MR. D.I.Y. brand name. The company imports and exports its products. The company was founded in 2016 and is headquartered in Bang Phli, Thailand.",
     "current_price": 8.88,
     "pe_ratio": 18.12,
-    "dividend_yield": 2.67,
+    "dividend_yield": 2.7,
     "high_1m": 9.24,
     "low_1m": 8.5,
     "support_levels": [
@@ -236020,7 +236060,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Metro Systems Corporation Public Company Limited, together with its subsidiaries, engages in trading computer and equipment, software, supplies, and office equipment, as well as the provision of related services in Thailand. It operates through four segments: Sales Computer and Equipment; Sales and Installation Software; Sales Supplies and Office Equipment; and Rental and Other Services. The company provides system infrastructure, networking, data center services, AWS cloud infrastructure and solutions, and modern work solutions; security consulting and infrastructure protection service, endpoint security and user access management, data security, and security monitoring and managed services; and outsourcing and managed services, including data center, helpdesk, cloud, and security services. It also offers business intelligent and AI adoption, data management and analytics, application modernization services, and process modernization services; design and engineering solutions, such as authorized distributor of 2D and 3D design software, internet of things platform for smarter manufacturing, and 3D printing and scanning solutions; and printing and supply and hardware services. Metro Systems Corporation Public Company Limited was founded in 1986 and is headquartered in Bangkok, Thailand.",
     "current_price": 5.26,
     "pe_ratio": 11.69,
-    "dividend_yield": 6.68,
+    "dividend_yield": 6.65,
     "high_1m": 5.74,
     "low_1m": 5.18,
     "support_levels": [
@@ -237670,7 +237710,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Muang Thai Insurance Public Company Limited provides non-life insurance products and services in Thailand. It operates through two segments: Insurance, and Investment and Others. The company offers motor insurance that includes car; and non-motor products, such as property; marine and transportation consist of marine hull, marine cargo, and marine liability insurance that covers sea, air, and domestic transportation; fire; engineering; personal accident; health; special; liability; and miscellaneous insurance products, as well as travel and commercial insurance products. It also engages in financial and investment management in various securities. The company provides its services online. Muang Thai Insurance Public Company Limited was founded in 1932 and is based in Bangkok, Thailand.",
     "current_price": 21.0,
     "pe_ratio": 12.21,
-    "dividend_yield": 4.04,
+    "dividend_yield": 3.86,
     "high_1m": 21.1,
     "low_1m": 18.6,
     "support_levels": [
@@ -239761,7 +239801,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Namwiwat Medical Corporation Public Company Limited manufactures and distributes medical equipment in Thailand. The company offers steam and low temperature sterilizers, instrument washer disinfectors, ultrasonic cleaning systems, and drying cabinets, as well as waste sterilizers. It also provides NAMTrack, a central sterile supply department software management product, as well as Air Track. In addition, the company offers air and surface disinfection equipment and air purifiers. Further, it provides medical supplies, disinfection services, medical equipment maintenance services, infectious waste services, and other medical services. The company was founded in 1970 and is based in Samut Prakan, Thailand.",
     "current_price": 2.9,
     "pe_ratio": 18.13,
-    "dividend_yield": 2.03,
+    "dividend_yield": 2.07,
     "high_1m": 3.09,
     "low_1m": 2.9,
     "support_levels": [
@@ -241902,7 +241942,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Next Capital Public Company Limited provides motorcycle hire-purchase and loans secured against vehicle registrations in Thailand. The company offers hire purchase for new motorcycles and second hand motorcycles. It also provides vehicle registration services; and vehicle insurance services. The company serves individual and corporate customers. The company was formerly known as Buff (Thailand) Company Limited. Next Capital Public Company Limited was incorporated in 2004 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.72,
     "pe_ratio": 5.23,
-    "dividend_yield": 1.5,
+    "dividend_yield": 1.51,
     "high_1m": 3.1,
     "low_1m": 2.7,
     "support_levels": [
@@ -242422,7 +242462,7 @@ var STOCKS_DATABASE = {
     "current_price": 0.39,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 0.41,
+    "high_1m": 0.4,
     "low_1m": 0.38,
     "support_levels": [
       0.37,
@@ -242958,6 +242998,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 0.39
+      },
+      {
+        "date": "2026-12-18",
+        "close": 0.39
       }
     ]
   },
@@ -243485,7 +243529,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Nice Call Public Company Limited provides telemarketing services in Thailand. It offers inbound, outbound, upselling, telesale outsourcing, and fulfillment services. The company was founded in 2013 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.82,
     "pe_ratio": 9.11,
-    "dividend_yield": 6.9,
+    "dividend_yield": 6.99,
     "high_1m": 0.87,
     "low_1m": 0.76,
     "support_levels": [
@@ -244011,7 +244055,7 @@ var STOCKS_DATABASE = {
     "business_summary": "N.D. Rubber Public Company Limited, together with its subsidiaries, manufactures and distributes motorcycle tires and tubes in Thailand and internationally. It operates through Tires, Tubes, Battery, Rubber Part, Shoe, and Other Products segments. The company manufactures and distributes rubber and synthetic products for automobiles and motorcycles; distributes batteries for automobiles and motorcycles, as well as provides related services; and distributes bicycle tires and tubes, as well as distributes footwear. It also produces and distributes electricity from solar energy, including testing, inspection, repairing, and certification services for electrical components and electronic devices. The company was founded in 1990 and is based in Chonburi, Thailand.",
     "current_price": 1.58,
     "pe_ratio": 12.15,
-    "dividend_yield": 2.23,
+    "dividend_yield": 2.22,
     "high_1m": 1.87,
     "low_1m": 1.39,
     "support_levels": [
@@ -244561,9 +244605,9 @@ var STOCKS_DATABASE = {
     "business_summary": "Neo Corporate Public Company Limited, together with its subsidiary, engages in the manufacturing and distribution of consumer products in Thailand, Cambodia, Laos, Myanmar, and Vietnam. The company offers deodorants, fragrances, and talcum powder; and deodorants, liquid soap, anti-hair loss shampoo and tonic, fragrances, hair care, talcum powder, and intimate wash. It also provides liquid detergent, fabric softener, dishwashing liquid, and fabric care; liquid and bar soap, body serum, and feminine wash; and floor cleaning, bathroom cleaning, and cleaning spray. In addition, the company offers baby liquid detergent, baby fabric softener, baby liquid soap, baby lotion, baby oil and talcum powder, bottle and nipple liquid cleanser and others, baby cottons, and baby wipes; and mild pet shampoo, silky pet shampoo, pet hair spray, pet wipes, toy and dish washer for pet, stain and odor remover spray, and floor cleaner for pet. Further, it engages in the purchase, import, export, sale, distribution, retail, and wholesale of products. The company sells its products under Eversence, Tros, Fineline, D-nee, Vivite, BeNice, Smart, Tomi, and Lovli Tails brands. The company was formerly known as Neo Corporate Co., Ltd. and changed its name to Neo Corporate Public Company Limited in August 2023. Neo Corporate Public Company Limited was founded in 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 19.9,
     "pe_ratio": 8.47,
-    "dividend_yield": 6.72,
+    "dividend_yield": 6.78,
     "high_1m": 23.1,
-    "low_1m": 19.9,
+    "low_1m": 19.85,
     "support_levels": [
       16.0,
       17.0,
@@ -246138,7 +246182,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Netbay Public Company Limited engages in the provision of Software as a Service (SaaS) for online electronic transactions between business-to-government, business-to-business, and business-to-consumer groups in Thailand. It operates in two segments, The e-Business and The e-Service. The company invents, creates, and develops various digital business technology platforms and e-business service applications for digital business service transactions. It also provides electronic transaction system in the form of SaaS model that covers data center system, backup processing system, and operating software system that supports transaction system; and networking and data security protection services. The company's software applications include ShippingNet, an e-customs declaration application offered to prepare and deliver urgently signed import/outgoing invoices with e-signatures; e-Express Consignment, an application for the preparation and delivery of express import/export declaration with electronic signature; e-Manifest, an application that generates and delivers inbound and outbound vehicle report data; e-Customs Permit, an application for printing documents; e-Payment Gateway, an electronic payment tool for companies to work smart, and reducing financial risks and the workflow of paying customs; e-Transit/Transshipment, an application to prepare and deliver information on cargo declaration for transshipment; and License Per Invoice, an e-Single Entry Form NSW application for preparing license information according to the import and export project of regulated goods. It also offers Intelligent Box, an online document exchange platform. The company was incorporated in 2004 and is based in Bangkok, Thailand.",
     "current_price": 9.5,
     "pe_ratio": 11.18,
-    "dividend_yield": 8.02,
+    "dividend_yield": 8.42,
     "high_1m": 10.15,
     "low_1m": 9.26,
     "support_levels": [
@@ -246694,7 +246738,7 @@ var STOCKS_DATABASE = {
       80.5
     ],
     "resistance_levels": [
-      93.39,
+      93.38,
       105.0,
       120.0
     ],
@@ -249353,6 +249397,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 17.9
+      },
+      {
+        "date": "2026-12-18",
+        "close": 17.9
       }
     ]
   },
@@ -249362,7 +249410,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Nakornthon Hospital Public Company Limited, together with its subsidiaries, operates a hospital that provides various medical services in Thailand. It offers centers for cancer, spine, orthopedics, rainbow services, pain management care, geriatric care, gastrointestinal and liver, neurology, children health, internal medicine, fertility, heart, wellness, aesthetics and skin, surgery, rehabilitation, eyes, women health, ears, nose, throat, breast, dental, allergy and immunology care, breastfeeding care, hemodialysis, emergency medicine, and medical imaging. The company is also involved in elderly and dependent care center. Nakornthon Hospital Public Company Limited was incorporated in 1993 and is based in Bangkok, Thailand.",
     "current_price": 3.66,
     "pe_ratio": 21.53,
-    "dividend_yield": 4.89,
+    "dividend_yield": 4.92,
     "high_1m": 3.72,
     "low_1m": 3.62,
     "support_levels": [
@@ -251497,7 +251545,7 @@ var STOCKS_DATABASE = {
     "current_price": 4.9,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 5.5,
+    "high_1m": 5.3,
     "low_1m": 4.8,
     "support_levels": [
       4.8
@@ -253117,7 +253165,7 @@ var STOCKS_DATABASE = {
     "business_summary": "NSL Foods Public Company Limited engages in the manufacture and distribution of bakery and snack products in Thailand. The company offers snacks, bakeries, desserts, and other food products. It is also involved in the wholesale of frozen and processed fish, aquatic products, meat, seaweed, vegetables, and hold investment in other companies; and processing of meat products such as descaling, slicing, and portioning into various sizes with packaging options for convenient meal preparation to restaurants, hotels, catering services, and international schools. The company offers its products under Eazy Taste, Eazy Sweet, Eazy Bake, Seven Fresh, Kao Tang by NSL, Pang Thai, Natural Bite, NSL Bakery, and NSL Selection through various points of sale, such as convenient stores, supermarkets, wholesalers, hypermarkets, and cash and carry, as well as markets, grocery stores, souvenir stores, and gift shops. In addition, it is involved in exporting and importing products; manufacture, processing and distribution of products from coconut, baby corn and other agricultural products; bakery and manufacture, wholesale, retail, export food and drinks. NSL Foods Public Company Limited was founded in 2003 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 23.35,
     "pe_ratio": 11.45,
-    "dividend_yield": 4.29,
+    "dividend_yield": 4.28,
     "high_1m": 24.0,
     "low_1m": 22.15,
     "support_levels": [
@@ -254184,7 +254232,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Nutrition SC Public Company Limited engages in the trading business of chemical and additives for food, feed, medicines, and cosmetics in Thailand. It operates in Food Additives and Feed Additives segments. The company provides food additives, including natural and synthetic colors, sweeteners, flavor enhancers, emulsifiers, stabilizers, thickeners, flavors, gelling agents, dietary fiber, and carrier; tea, dried vegetable and fruit, cocoa, and coffee powders; prebiotics, omega-3 fatty acids, coenzyme Q10, hydrolyzed collagen, millet seeds extract, artichoke leaf extract, phytosterol esters, beta-glucan, amino acids, and vitamins; and starch, such as modified, wheat, potato, and specialized pea starch, as well as wheat gluten. Its products are used in bakery products, beverages, confectioneries, supplements and drugs, meat products, sauce and seasoning, flour and starch, and dairy products, as well as carrier raw materials. The company also provides logo, brand, label, warehousing and logistics, and packaging design, as well as consultancy services. Nutrition SC Public Company Limited was founded in 1981 and is based in Nakhon Pathom, Thailand.",
     "current_price": 7.38,
     "pe_ratio": 7.69,
-    "dividend_yield": 4.03,
+    "dividend_yield": 4.06,
     "high_1m": 8.0,
     "low_1m": 6.84,
     "support_levels": [
@@ -254705,7 +254753,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Nonthavej Hospital Public Company Limited engages in the business of medical treatment in Thailand. The company provides medical services for inpatients and outpatients, as well as emergency cases with 24-hour ambulance service. It operates specialized medical centers and clinics that offer services in the areas of laparoscope surgery, breast cancer, children and teens, neurology, dental, diabetes, diagnostic digital imaging, emergency, gastrointestinal system and liver, general medicine, gynecologic cancer treatment, gynecologic laparoscopic surgery and gynecologic cancer, gynecological, hemodialysis, ICU and CCU, minimally invasive surgery, nephrology, operations, orthopedics, pain clinic, physical medicine and rehabilitation, pregnancy, respiration, skin and cosmetic surgery, sleep lab, vascular, and wellness, as well as eye, ear, nose, and throat. In addition, the company provides health checkup, ambulatory, and ward facility services. Nonthavej Hospital Public Company Limited was founded in 1981 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 18.7,
     "pe_ratio": 12.06,
-    "dividend_yield": 5.53,
+    "dividend_yield": 5.56,
     "high_1m": 18.95,
     "low_1m": 18.5,
     "support_levels": [
@@ -257351,7 +257399,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Namyong Terminal Public Company Limited, together with its subsidiary, provides port, carriage, handling of goods, and warehouse services in Thailand. It operates through three segments: Seaport and Related Services, Warehouse Services and Rental, and Transport Vehicle Services. The company offers roll-on/roll-off terminal services for liners and automobile manufacturers to transport vehicles and general cargo. It also provides parking space for preparing vehicles prior to export or after import; and office space and equipment rental, vehicle cleaning, and shifting services, as well as stevedore on board and ferry transportation services. The company was founded in 1982 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.04,
     "pe_ratio": 7.48,
-    "dividend_yield": 12.44,
+    "dividend_yield": 12.38,
     "high_1m": 4.1,
     "low_1m": 3.8,
     "support_levels": [
@@ -257899,7 +257947,7 @@ var STOCKS_DATABASE = {
     "business_summary": "O.C.C. Public Company Limited engages in the distribution of beauty and lifestyle products primarily in Thailand. It operates through three segments: Cosmetics Distributing and Beauty Services, Clothes, and Others. The company distributes cosmetics, hair care products, and makeup accessories, as well as women's wear products, such as lingerie, night wears, sport wear, swim wear, and casual wear under the Covermark, Paul & Joe, KMA, Sungrace, Wella Professionals, b-ex, DEMI, BSC Hair Care, Vetreska, G&G,Gunze, Black Amber, and Guy Laroche brand names; and men's underwear under Smileyhound brand name. It also provides beauty services. The company distributes its products through online platforms. O.C.C. Public Company Limited was incorporated in 1973 and is headquartered in Bangkok, Thailand.",
     "current_price": 8.6,
     "pe_ratio": null,
-    "dividend_yield": 0.56,
+    "dividend_yield": 0.58,
     "high_1m": 9.9,
     "low_1m": 8.2,
     "support_levels": [
@@ -259530,6 +259578,10 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-15",
+        "close": 276.0
+      },
+      {
+        "date": "2026-12-18",
         "close": 276.0
       }
     ]
@@ -262223,7 +262275,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Ornsirin Holding Public Company Limited, together with its subsidiaries, engages in the development and sale of real estate properties in Thailand. The company's property portfolio includes condominiums, houses, townhomes, community mall, international schools, and shophouses. It is also involved in provision of investment and management services; and leasing of real estate properties. Ornsirin Holding Public Company Limited was incorporated in 2015 and is based in Chiang Mai, Thailand.",
     "current_price": 0.62,
     "pe_ratio": 3.88,
-    "dividend_yield": 3.28,
+    "dividend_yield": 3.23,
     "high_1m": 0.66,
     "low_1m": 0.61,
     "support_levels": [
@@ -262745,7 +262797,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Osotspa Public Company Limited, along with its subsidiaries, manufactures and distributes energy drinks and personal care products in Thailand and internationally. It operates through three segments: Beverage, Personal Care, and Others. The company offers energy and sport drinks under the M-150, Lipo, Som in Sum, M-Sport, Shark, and White Shark brands; and functional drinks under the C-Vitt, Peptein, Calpis Lacto, One Day Vitamins, and HANGster brands. It also provides baby care products, including baby wash, powder, soap, lotion, oil, shampoo, laundry detergent, and fabric softener, as well as gift sets, dish soap, feminine cleansing, hand foam, hand sanitizer, surface and product cleanser, head to toe wash, and fluoride toothpaste for kids under the Babi Mild brand. In addition, the company offers deodorant, powder, shower, perfume, and lotion products under the Twelve Plus and Exit brands; and healthcare and confectionery products under the Kilane, OLE, and Banner brands. Further, it engages in the manufacture and distribution of glass; distribution of beverage and cullet products; import, retail, and wholesale of beverages; investing in other companies; electronic commerce and education businesses; and sale of herbal products, as well as provides procurement services for raw materials and packaging materials; and marketing, property rental, and research and development services. Osotspa Public Company Limited was founded in 1891 and is based in Bangkok, Thailand.",
     "current_price": 20.75,
     "pe_ratio": 15.72,
-    "dividend_yield": 4.31,
+    "dividend_yield": 4.34,
     "high_1m": 21.7,
     "low_1m": 18.65,
     "support_levels": [
@@ -263840,7 +263892,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Pan Asia Footwear Public Company Limited, together with its subsidiaries, manufactures and distributes footwear and bags in Thailand and internationally. The company offers hemp and leather shoes, sandals, and sneakers; and backpacks, handcrafted small leather goods, and accessories under the DAYBREAK brand name. It also provides polypropylene cutting boards for industrial, food and food service, household, and OEM industries under the PANA TECH brand name; and production support services, including plastic parts and rubber injection, molds manufacturing and repair, and fabric manufacturing and dyeing, as well as tooling. In addition, the company engages in the production of soles and parts for footwear; manufacturing of eyelet; organic farming business; and distribution activities. It exports its products. The company was founded in 1979 and is headquartered in Chonburi, Thailand.",
     "current_price": 0.71,
     "pe_ratio": 23.67,
-    "dividend_yield": 1.45,
+    "dividend_yield": 1.41,
     "high_1m": 0.74,
     "low_1m": 0.66,
     "support_levels": [
@@ -264391,7 +264443,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Panelesmatic Solutions Public Company Limited designs, manufactures, sells, and installs door and wall products in Thailand and internationally. The company offers panelés operable walls, manusa automatic and hermetic doors, panelés acoustic glazing partition systems, panelés silence booths, acoustic panelés and felts, carpet tiles, motion 4 automatic doors, door hardware, lead sheets, and lead glasses. It also provides construction services; after-sales services for its products; and operating room doors, soundproof walls, movable walls, and other door and wall products. Panelesmatic Solutions Public Company Limited was incorporated in 1990 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 1.28,
     "pe_ratio": 32.0,
-    "dividend_yield": 2.64,
+    "dividend_yield": 2.58,
     "high_1m": 1.38,
     "low_1m": 1.14,
     "support_levels": [
@@ -265460,7 +265512,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Pato Chemical Industry Public Company Limited engages in formulating and distributing of pesticides in Thailand. It offers herbicides, insecticides, fungicides, and acaricides, as well as plant growth regulators, and molluscicides. Pato Chemical Industry Public Company Limited was founded in 1972 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.1,
     "pe_ratio": 30.5,
-    "dividend_yield": 7.4,
+    "dividend_yield": 7.38,
     "high_1m": 6.1,
     "low_1m": 6.02,
     "support_levels": [
@@ -266557,7 +266609,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Precise Corporation Public Company Limited engages in the production and distribution of electricity business in Thailand and internationally. The company is involved in the production and distribution of electricity transmission equipment; project management; services and maintenance in low and high voltage of power industries; and power utility management services. It also engages in power station construction, transmission lines, high voltage substations, manufacturing, installation, and control and intelligent electricity activities; energy investment, production and distribution of electricity from renewable energy, and other related business; and design software management system, platform and information system for enterprise, and import and export of electrical equipment, as well as bio-circular-green economy activities. In addition, the company is involved in the distribution of information and automatic systems. Precise Corporation Public Company Limited was founded in 1983 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.1,
     "pe_ratio": 10.33,
-    "dividend_yield": 7.47,
+    "dividend_yield": 7.42,
     "high_1m": 3.2,
     "low_1m": 2.96,
     "support_levels": [
@@ -267098,7 +267150,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Petchsrivichai Enterprise Public Company Limited produces and distributes crude palm kernel oil in Thailand and internationally. It operates through three segments: Manufacture and Distribution of Palm Products; Distribution of Electricity; and Logistics and Services. The company offers semi-refined and refined palm oil products, crude palm oil, refined bleached deodorized palm oil, refined bleached deodorized olein, palm fatty acid distillate, and vegetable oil. It also manufactures biodiesel and electricity from biogas. In addition, the company offers land and marine cargo transportation services, general warehouse, oil depot, bulk cargo area, and wharf loading services. Petchsrivichai Enterprise Public Company Limited was founded in 1984 and is headquartered in Surat Thani, Thailand.",
     "current_price": 2.16,
     "pe_ratio": 19.64,
-    "dividend_yield": 7.01,
+    "dividend_yield": 6.94,
     "high_1m": 2.21,
     "low_1m": 2.07,
     "support_levels": [
@@ -269266,7 +269318,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Peace & Living Public Company Limited engages in the property development business in Thailand. It sells its projects under the CHER, CHERENE, CHEREA, and INNER PEACE brands. The company was incorporated in 1989 and is based in Bangkok, Thailand.",
     "current_price": 1.65,
     "pe_ratio": 11.0,
-    "dividend_yield": 3.73,
+    "dividend_yield": 3.64,
     "high_1m": 2.18,
     "low_1m": 1.51,
     "support_levels": [
@@ -270889,7 +270941,7 @@ var STOCKS_DATABASE = {
     "business_summary": "PetroChina Company Limited, together with its subsidiaries, engages in a range of petroleum related products, services, and activities in Mainland China and internationally. It operates through the Oil and Gas and New Energy; Refining, Chemicals and New Materials; Sales; and Natural Gas Sales Segments. The Oil, Gas and New Energy Resource segment engages in the exploration, development, transportation, production, and marketing of crude oil and natural gas, as well as is involved in the new energy resource business. The Refining, Chemicals and New Materials segment refines crude oil and petroleum products; and produces and markets primary petrochemical products, derivative chemical products, and other chemical products; as well as engages in new materials business. The Sales segment is involved in the marketing of refined and non-oil products, and trading business. The Natural Gas Sales segment engages in the transmission and sale of natural gas. It is also involved in the exploration, development, and production of oil sands and coalbed methane; trading of crude oil and petrochemical products; investment in refining; storage, chemical engineering, storage facilities, service station, and transportation facilities and related businesses; chemical technology development; and provision of technology transfer and technical services. The company was incorporated in 1999 and is headquartered in Beijing, the People's Republic of China. PetroChina Company Limited operates as a subsidiary of China National Petroleum Corporation.",
     "current_price": 4.04,
     "pe_ratio": 0.84,
-    "dividend_yield": 5.21,
+    "dividend_yield": 5.47,
     "high_1m": 4.54,
     "low_1m": 3.86,
     "support_levels": [
@@ -271412,8 +271464,7 @@ var STOCKS_DATABASE = {
     "high_1m": 0.03,
     "low_1m": 0.01,
     "support_levels": [
-      0.01,
-      0.02
+      0.01
     ],
     "resistance_levels": [
       0.04,
@@ -271945,6 +271996,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 0.02
+      },
+      {
+        "date": "2026-12-18",
+        "close": 0.02
       }
     ]
   },
@@ -271954,7 +272009,7 @@ var STOCKS_DATABASE = {
     "business_summary": "People's Garment Public Company Limited manufactures and distributes ready-made cloths in Thailand. It also provides menswear, womenswear, children's wear, enterprise uniform, textile, uniform, sportswear, men's innerwear, and swimwear; and OEM and ODM, tailor made, and HoReCa uniform, as well as garment products for healthcare and others under the Arrow, Bobby Jones, Beverly Hills Polo Club, BSC, Calvin Klien, Elle, Lacoste, Le Cog Sportif, Mizuno, and Peter Millar brands. The company also exports its products. People's Garment Public Company Limited was founded in 1980 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.5,
     "pe_ratio": 34.21,
-    "dividend_yield": 7.81,
+    "dividend_yield": 7.69,
     "high_1m": 6.58,
     "low_1m": 6.32,
     "support_levels": [
@@ -272504,7 +272559,7 @@ var STOCKS_DATABASE = {
     "business_summary": "PHATRA GROUP Public Company Limited operates a palm oil extraction plant and engages in the producing, distributing, and exporting of palm oil and its by-products. It offers crude palm oil, seeds, palm kernel shell, palm oil fibers, palm fibers, and empty palm bunches products. The company was formerly known as Phatra Palm Oil Company Limited. PHATRA GROUP Public Company Limited was founded in 2017 and is based in Khao Phanom, Thailand. PHATRA GROUP Public Company Limited operates as a subsidiary of Phatra Holding Co., Ltd.",
     "current_price": 1.31,
     "pe_ratio": null,
-    "dividend_yield": 6.2,
+    "dividend_yield": 6.11,
     "high_1m": 1.42,
     "low_1m": 1.23,
     "support_levels": [
@@ -273377,7 +273432,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Phol Dhanya Public Company Limited, together with its subsidiaries, distributes occupational safety, health, and environmental products in Thailand and internationally. The company operates in three segments: Trading in Health and Safety Products, Water Treatment System, and Other Operation. It offers personal protective equipment, such as hand protection, fire fighting suit, protective cloths, hearing protection, face protection, head protection, respirators protection, and safety shoes and glasses. The company also provides workplace safety equipment, including system containment systems, emergency showers, portable ventilators, positive respirators, fall protection gear, measurement devices, leak and spill control, and lockout tagout; fire suppression systems, such as clean agents; and cleanroom products comprising sticky rollers, cleanroom shoes and gloves, hair covers, and cleanroom accessory. In addition, it engages in the design, production, construction, and installation of water treatment systems; and distribution of equipment and services, as well as provision of control systems and maintenance of machinery and equipment related to water treatment systems. Further, the company provides design and engineering, structural work, installation and monitoring, analysis laboratory, maintenance, and after-sales services. Additionally, it operates PPE vending machines. Phol Dhanya Public Company Limited was incorporated in 1961 and is headquartered in Pathum Thani, Thailand.",
     "current_price": 3.52,
     "pe_ratio": 9.51,
-    "dividend_yield": 7.63,
+    "dividend_yield": 7.67,
     "high_1m": 3.58,
     "low_1m": 3.28,
     "support_levels": [
@@ -274475,7 +274530,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Pioneer Motor Public Company Limited engages in the manufacturing and distribution of electric motors in Thailand. The company offers air-conditioning motors, industrial motors, dewatering and centrifugal pumps, motors for pools and spas, submersible pumps, and motor home pumps, as well as swimming pool pump motors. Pioneer Motor Public Company Limited was founded in 2001 and is based in Nakhon Pathom, Thailand.",
     "current_price": 1.08,
     "pe_ratio": 8.31,
-    "dividend_yield": 2.39,
+    "dividend_yield": 2.41,
     "high_1m": 1.12,
     "low_1m": 0.99,
     "support_levels": [
@@ -275553,7 +275608,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Pro Inside Public Company Limited provides information system for software and hardware, security system, and CCTV system in Thailand. The company operates through two segments: System Integration Business, and Sales and Services Business. It also provides consulting, developing, installing, distributing, and maintenance services for private and government sectors. In addition, the company offers information technology (IT) services; ICT application solutions; IT integration services; physical security services; and hardware and software services, as well as system maintenance, project consultancy services for project management, equipment and software sales, and others. The company was formerly known as RAYTEL CO.,LTD and changed its name to Pro Inside Public Company Limited in January 2021. Pro Inside Public Company Limited was founded in 2012 and is based in Bangkok, Thailand. Pro Inside Public Company Limited is a subsidiary of Sky ICT Public Company Limited.",
     "current_price": 5.04,
     "pe_ratio": 9.0,
-    "dividend_yield": 3.95,
+    "dividend_yield": 3.97,
     "high_1m": 5.42,
     "low_1m": 5.0,
     "support_levels": [
@@ -277157,7 +277212,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Phatra Leasing Public Company Limited provides leasing services to corporate enterprises in Thailand. The company operates in two segments, Land Vehicles and Other segments. It provides operating leases and financial leases services for various types of vehicles, such as executive cars, central office cars, and sub-leasing service cars, as well as commercial vehicles, including airplanes and boats. The company also offers car rental, including preparation of lease, maintenance, and insurance contracts including car buybacks and consultations; commercial leasing, such as medical equipment. machinery and equipment, solar panels, as well as assets for transportation; and car rental services. Phatra Leasing Public Company Limited was incorporated in 1987 and is based in Bangkok, Thailand.",
     "current_price": 1.12,
     "pe_ratio": 14.0,
-    "dividend_yield": 5.49,
+    "dividend_yield": 5.54,
     "high_1m": 1.26,
     "low_1m": 1.08,
     "support_levels": [
@@ -277705,8 +277760,8 @@ var STOCKS_DATABASE = {
     "name": "Plan B Media Public Company Limited",
     "business_summary": "Plan B Media Public Company Limited, together with its subsidiaries, provides advertising media production services in Thailand. The company operates in two segments, Out-of-Home Media and Engagement Marketing. The Out-of-Home Media segment offers advertising media production, advertising space, and airtime rental services. The Engagement Marketing segment provides sports marketing and artist management services. The company also offers out of home advertising services; develops and manages artists; organizes concerts and entertainment events; operates hotels, restaurants, bars, and nightclubs; produces shows and contents for broadcasting; and distributes matcha products. In addition, it holds investment in boxing business; provides online service influencer platform; and offers billboard rental services. The company was incorporated in 2005 and is based in Bangkok, Thailand.",
     "current_price": 7.4,
-    "pe_ratio": 29.6,
-    "dividend_yield": 1.15,
+    "pe_ratio": 28.46,
+    "dividend_yield": 1.18,
     "high_1m": 8.3,
     "low_1m": 7.02,
     "support_levels": [
@@ -278773,7 +278828,7 @@ var STOCKS_DATABASE = {
     "business_summary": "The Platinum Group Public Company Limited, together with its subsidiaries, engages in the property development business in Thailand. It develops and rents retail space in shopping centers and office spaces, and residential properties; and operates hotels, as well as food and beverage centers. The Platinum Group Public Company Limited was incorporated in 2013 and is based in Bangkok, Thailand.",
     "current_price": 1.62,
     "pe_ratio": 7.71,
-    "dividend_yield": 1.25,
+    "dividend_yield": 1.23,
     "high_1m": 1.81,
     "low_1m": 1.44,
     "support_levels": [
@@ -279860,7 +279915,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Pilatus Marine Public Company Limited, together with its subsidiaries, provides marine and land transportation services for liquefied petroleum gas and petrochemical products in Thailand and internationally. It operates through two segments, Marine Petrochemical Cargo Transportation Services and LPG Logistic Services. The company also engages in wholesale of liquid petroleum; and motor and water transportation services for liquid products, as well as operates fuel liquid petroleum gas services stations and liquid petroleum gas filling plants. Pilatus Marine Public Company Limited was incorporated in 2010 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.51,
     "pe_ratio": 8.5,
-    "dividend_yield": 4.0,
+    "dividend_yield": 3.92,
     "high_1m": 0.54,
     "low_1m": 0.48,
     "support_levels": [
@@ -281458,7 +281513,7 @@ var STOCKS_DATABASE = {
     "business_summary": "PMC Label Materials Public Company Limited, together with its subsidiaries, manufactures and distributes self-adhesive labels in Thailand and internationally. The company provides paper and filmic facestocks; adhesives, such as water based, hotmelt, and UV hotmelt adhesives; glassine and kraft paper liners; and PET films, as well as label services. It serves automotive, food and beverage, home and personal care, logistics, promotional arts, and industrial applications industries. The company was founded in 2004 and is headquartered in Samut Sakhon, Thailand. PMC Label Materials Public Company Limited is a subsidiary of Selic Corp Public Company Limited.",
     "current_price": 0.87,
     "pe_ratio": 5.8,
-    "dividend_yield": 2.13,
+    "dividend_yield": 2.11,
     "high_1m": 0.94,
     "low_1m": 0.84,
     "support_levels": [
@@ -281977,7 +282032,7 @@ var STOCKS_DATABASE = {
     "business_summary": "PM Thoresen Asia Holdings Public Company Limited, together with its subsidiaries, manufactures fertilizer and crop care products and provides factory area management services in Vietnam, the Philippines, Madagascar, and internationally. The company manufactures and supplies NPK compound, compounds and single fertilizers, and foliar, as well as pesticides and insecticides under the STORK brand name. It also operates and leases warehouses; and offers value-added services, including offices for supervisory personnel, commercial vehicle parking, guards, and utilities. In addition, the company engages in import; general trading; and provision of procurement services for macronutrient products, such as nitrogen, phosphate, and potash. It exports its products. The company was incorporated in 2013 and is based in Bangkok, Thailand. PM Thoresen Asia Holdings Public Company Limited is a subsidiary of Thoresen Thai Agencies Public Company Limited.",
     "current_price": 8.24,
     "pe_ratio": 14.46,
-    "dividend_yield": 8.56,
+    "dividend_yield": 8.5,
     "high_1m": 8.7,
     "low_1m": 7.98,
     "support_levels": [
@@ -282527,7 +282582,7 @@ var STOCKS_DATABASE = {
     "business_summary": "Polynet Public Company Limited manufactures and sells rubber, plastic, silicone, and molds products in Thailand. It offers car ventilation grill, wiring harness cover, door seal, snubber, mudguard, air hose, rubber seal, rubber hose clamp, brake protective rubber, axle rubber cover, dust seal, steering rubber, stabilizer rubber, rope, silicone valve, and airbag cover products for automotive industries. The company also provides steam releaser, silicone seal, drain valve, light bulb seal, food container lid, rubber seal, tea strainer, plastic lid, breast pump device, silicone straw, baby training cup, silicone chopstick assistor, and anti-slippery rubber products, as well as food container for pets; rubber tire caps; and basketball, volleyball, handball, and rubber surfaces for consumer goods industries. In addition, it offers sperm guide, sparkle cannula, nasal pillow, menstrual cup, oxygen mask, nasal irrigation silicone tip, silicon sleeve, universal closed system, and silicone tubing products for medical devices and equipment industries. Polynet Public Company Limited was founded in 1999 and is headquartered in Bang Sao Thong, Thailand.",
     "current_price": 6.72,
     "pe_ratio": 10.18,
-    "dividend_yield": 8.96,
+    "dividend_yield": 8.93,
     "high_1m": 7.16,
     "low_1m": 6.6,
     "support_levels": [
@@ -284251,488 +284306,488 @@ var STOCKS_DATABASE = {
     ],
     "history": [
       {
-        "date": "2025-12-17",
+        "date": "2025-12-18",
+        "close": 0.56
+      },
+      {
+        "date": "2025-12-22",
         "close": 0.57
       },
       {
-        "date": "2025-12-19",
+        "date": "2025-12-24",
+        "close": 0.55
+      },
+      {
+        "date": "2025-12-26",
+        "close": 0.56
+      },
+      {
+        "date": "2025-12-30",
         "close": 0.57
       },
       {
-        "date": "2025-12-23",
-        "close": 0.56
-      },
-      {
-        "date": "2025-12-25",
-        "close": 0.56
-      },
-      {
-        "date": "2025-12-29",
-        "close": 0.56
-      },
-      {
-        "date": "2026-01-05",
-        "close": 0.59
-      },
-      {
-        "date": "2026-01-07",
-        "close": 0.59
-      },
-      {
-        "date": "2026-01-09",
-        "close": 0.57
-      },
-      {
-        "date": "2026-01-13",
-        "close": 0.55
-      },
-      {
-        "date": "2026-01-15",
-        "close": 0.55
-      },
-      {
-        "date": "2026-01-19",
-        "close": 0.54
-      },
-      {
-        "date": "2026-01-21",
-        "close": 0.55
-      },
-      {
-        "date": "2026-01-23",
-        "close": 0.55
-      },
-      {
-        "date": "2026-01-27",
-        "close": 0.56
-      },
-      {
-        "date": "2026-01-29",
-        "close": 0.56
-      },
-      {
-        "date": "2026-02-02",
-        "close": 0.54
-      },
-      {
-        "date": "2026-02-04",
-        "close": 0.54
-      },
-      {
-        "date": "2026-02-06",
-        "close": 0.54
-      },
-      {
-        "date": "2026-02-10",
-        "close": 0.54
-      },
-      {
-        "date": "2026-02-12",
-        "close": 0.54
-      },
-      {
-        "date": "2026-02-16",
-        "close": 0.54
-      },
-      {
-        "date": "2026-02-18",
-        "close": 0.56
-      },
-      {
-        "date": "2026-02-20",
-        "close": 0.56
-      },
-      {
-        "date": "2026-02-24",
-        "close": 0.55
-      },
-      {
-        "date": "2026-02-26",
-        "close": 0.53
-      },
-      {
-        "date": "2026-03-02",
-        "close": 0.52
-      },
-      {
-        "date": "2026-03-05",
-        "close": 0.51
-      },
-      {
-        "date": "2026-03-09",
-        "close": 0.5
-      },
-      {
-        "date": "2026-03-11",
-        "close": 0.52
-      },
-      {
-        "date": "2026-03-13",
-        "close": 0.51
-      },
-      {
-        "date": "2026-03-17",
-        "close": 0.51
-      },
-      {
-        "date": "2026-03-19",
-        "close": 0.52
-      },
-      {
-        "date": "2026-03-23",
-        "close": 0.51
-      },
-      {
-        "date": "2026-03-25",
-        "close": 0.5
-      },
-      {
-        "date": "2026-03-27",
-        "close": 0.51
-      },
-      {
-        "date": "2026-03-31",
-        "close": 0.5
-      },
-      {
-        "date": "2026-04-02",
-        "close": 0.54
-      },
-      {
-        "date": "2026-04-07",
-        "close": 0.52
-      },
-      {
-        "date": "2026-04-09",
-        "close": 0.51
-      },
-      {
-        "date": "2026-04-16",
-        "close": 0.5
-      },
-      {
-        "date": "2026-04-20",
-        "close": 0.52
-      },
-      {
-        "date": "2026-04-22",
-        "close": 0.5
-      },
-      {
-        "date": "2026-04-24",
-        "close": 0.5
-      },
-      {
-        "date": "2026-04-28",
-        "close": 0.47
-      },
-      {
-        "date": "2026-04-30",
-        "close": 0.5
-      },
-      {
-        "date": "2026-05-06",
-        "close": 0.54
-      },
-      {
-        "date": "2026-05-08",
-        "close": 0.55
-      },
-      {
-        "date": "2026-05-12",
-        "close": 0.52
-      },
-      {
-        "date": "2026-05-14",
-        "close": 0.52
-      },
-      {
-        "date": "2026-05-18",
-        "close": 0.51
-      },
-      {
-        "date": "2026-05-20",
-        "close": 0.53
-      },
-      {
-        "date": "2026-05-22",
+        "date": "2026-01-06",
         "close": 0.61
       },
       {
-        "date": "2026-05-26",
+        "date": "2026-01-08",
         "close": 0.59
       },
       {
-        "date": "2026-05-28",
-        "close": 0.6
+        "date": "2026-01-12",
+        "close": 0.56
       },
       {
-        "date": "2026-06-02",
-        "close": 0.59
+        "date": "2026-01-14",
+        "close": 0.55
       },
       {
-        "date": "2026-06-05",
-        "close": 0.6
+        "date": "2026-01-16",
+        "close": 0.56
       },
       {
-        "date": "2026-06-09",
-        "close": 0.63
+        "date": "2026-01-20",
+        "close": 0.55
       },
       {
-        "date": "2026-06-11",
-        "close": 0.63
+        "date": "2026-01-22",
+        "close": 0.55
       },
       {
-        "date": "2026-06-15",
-        "close": 0.64
+        "date": "2026-01-26",
+        "close": 0.55
       },
       {
-        "date": "2026-06-17",
-        "close": 0.67
+        "date": "2026-01-28",
+        "close": 0.56
       },
       {
-        "date": "2026-06-19",
-        "close": 0.68
+        "date": "2026-01-30",
+        "close": 0.55
       },
       {
-        "date": "2026-06-23",
-        "close": 0.65
+        "date": "2026-02-03",
+        "close": 0.54
       },
       {
-        "date": "2026-06-25",
-        "close": 0.64
+        "date": "2026-02-05",
+        "close": 0.54
       },
       {
-        "date": "2026-06-29",
+        "date": "2026-02-09",
+        "close": 0.53
+      },
+      {
+        "date": "2026-02-11",
+        "close": 0.53
+      },
+      {
+        "date": "2026-02-13",
+        "close": 0.54
+      },
+      {
+        "date": "2026-02-17",
+        "close": 0.56
+      },
+      {
+        "date": "2026-02-19",
+        "close": 0.58
+      },
+      {
+        "date": "2026-02-23",
+        "close": 0.55
+      },
+      {
+        "date": "2026-02-25",
+        "close": 0.54
+      },
+      {
+        "date": "2026-02-27",
+        "close": 0.54
+      },
+      {
+        "date": "2026-03-04",
+        "close": 0.5
+      },
+      {
+        "date": "2026-03-06",
+        "close": 0.51
+      },
+      {
+        "date": "2026-03-10",
+        "close": 0.51
+      },
+      {
+        "date": "2026-03-12",
+        "close": 0.52
+      },
+      {
+        "date": "2026-03-16",
+        "close": 0.52
+      },
+      {
+        "date": "2026-03-18",
+        "close": 0.5
+      },
+      {
+        "date": "2026-03-20",
+        "close": 0.52
+      },
+      {
+        "date": "2026-03-24",
+        "close": 0.5
+      },
+      {
+        "date": "2026-03-26",
+        "close": 0.5
+      },
+      {
+        "date": "2026-03-30",
+        "close": 0.52
+      },
+      {
+        "date": "2026-04-01",
+        "close": 0.5
+      },
+      {
+        "date": "2026-04-03",
+        "close": 0.53
+      },
+      {
+        "date": "2026-04-08",
+        "close": 0.51
+      },
+      {
+        "date": "2026-04-10",
+        "close": 0.52
+      },
+      {
+        "date": "2026-04-17",
+        "close": 0.52
+      },
+      {
+        "date": "2026-04-21",
+        "close": 0.5
+      },
+      {
+        "date": "2026-04-23",
+        "close": 0.51
+      },
+      {
+        "date": "2026-04-27",
+        "close": 0.49
+      },
+      {
+        "date": "2026-04-29",
+        "close": 0.51
+      },
+      {
+        "date": "2026-05-05",
+        "close": 0.56
+      },
+      {
+        "date": "2026-05-07",
+        "close": 0.54
+      },
+      {
+        "date": "2026-05-11",
+        "close": 0.54
+      },
+      {
+        "date": "2026-05-13",
+        "close": 0.53
+      },
+      {
+        "date": "2026-05-15",
+        "close": 0.51
+      },
+      {
+        "date": "2026-05-19",
+        "close": 0.51
+      },
+      {
+        "date": "2026-05-21",
+        "close": 0.51
+      },
+      {
+        "date": "2026-05-25",
         "close": 0.62
       },
       {
-        "date": "2026-07-01",
-        "close": 0.61
+        "date": "2026-05-27",
+        "close": 0.57
       },
       {
-        "date": "2026-07-03",
-        "close": 0.63
+        "date": "2026-05-29",
+        "close": 0.59
       },
       {
-        "date": "2026-07-07",
-        "close": 0.63
+        "date": "2026-06-04",
+        "close": 0.58
       },
       {
-        "date": "2026-07-09",
+        "date": "2026-06-08",
+        "close": 0.69
+      },
+      {
+        "date": "2026-06-10",
+        "close": 0.6
+      },
+      {
+        "date": "2026-06-12",
+        "close": 0.65
+      },
+      {
+        "date": "2026-06-16",
         "close": 0.64
       },
       {
-        "date": "2026-07-13",
+        "date": "2026-06-18",
+        "close": 0.67
+      },
+      {
+        "date": "2026-06-22",
+        "close": 0.67
+      },
+      {
+        "date": "2026-06-24",
+        "close": 0.65
+      },
+      {
+        "date": "2026-06-26",
         "close": 0.63
       },
       {
-        "date": "2026-07-15",
-        "close": 0.63
+        "date": "2026-06-30",
+        "close": 0.6
       },
       {
-        "date": "2026-07-17",
+        "date": "2026-07-02",
+        "close": 0.62
+      },
+      {
+        "date": "2026-07-06",
+        "close": 0.64
+      },
+      {
+        "date": "2026-07-08",
         "close": 0.61
       },
       {
-        "date": "2026-07-21",
-        "close": 0.81
+        "date": "2026-07-10",
+        "close": 0.63
       },
       {
-        "date": "2026-07-23",
-        "close": 0.75
+        "date": "2026-07-14",
+        "close": 0.62
       },
       {
-        "date": "2026-07-27",
+        "date": "2026-07-16",
+        "close": 0.62
+      },
+      {
+        "date": "2026-07-20",
+        "close": 0.62
+      },
+      {
+        "date": "2026-07-22",
         "close": 0.76
       },
       {
-        "date": "2026-07-31",
+        "date": "2026-07-24",
+        "close": 0.78
+      },
+      {
+        "date": "2026-07-30",
         "close": 0.77
       },
       {
-        "date": "2026-08-04",
-        "close": 0.75
+        "date": "2026-08-03",
+        "close": 0.78
       },
       {
-        "date": "2026-08-06",
-        "close": 0.88
+        "date": "2026-08-05",
+        "close": 0.86
       },
       {
-        "date": "2026-08-10",
-        "close": 0.89
+        "date": "2026-08-07",
+        "close": 0.87
       },
       {
-        "date": "2026-08-13",
-        "close": 0.88
-      },
-      {
-        "date": "2026-08-17",
-        "close": 0.83
-      },
-      {
-        "date": "2026-08-19",
-        "close": 0.83
-      },
-      {
-        "date": "2026-08-21",
+        "date": "2026-08-11",
         "close": 0.85
       },
       {
-        "date": "2026-08-25",
+        "date": "2026-08-14",
         "close": 0.8
       },
       {
-        "date": "2026-08-27",
+        "date": "2026-08-18",
+        "close": 0.83
+      },
+      {
+        "date": "2026-08-20",
+        "close": 0.83
+      },
+      {
+        "date": "2026-08-24",
+        "close": 0.83
+      },
+      {
+        "date": "2026-08-26",
         "close": 0.8
       },
       {
-        "date": "2026-08-31",
-        "close": 0.77
+        "date": "2026-08-28",
+        "close": 0.8
       },
       {
-        "date": "2026-09-02",
-        "close": 0.75
-      },
-      {
-        "date": "2026-09-04",
+        "date": "2026-09-01",
         "close": 0.76
       },
       {
-        "date": "2026-09-08",
+        "date": "2026-09-03",
+        "close": 0.75
+      },
+      {
+        "date": "2026-09-07",
+        "close": 0.78
+      },
+      {
+        "date": "2026-09-09",
         "close": 0.77
       },
       {
-        "date": "2026-09-10",
-        "close": 0.77
+        "date": "2026-09-11",
+        "close": 0.76
       },
       {
-        "date": "2026-09-14",
+        "date": "2026-09-15",
         "close": 0.74
       },
       {
-        "date": "2026-09-16",
-        "close": 0.72
+        "date": "2026-09-17",
+        "close": 0.76
       },
       {
-        "date": "2026-09-18",
-        "close": 0.77
+        "date": "2026-09-21",
+        "close": 0.93
       },
       {
-        "date": "2026-09-22",
-        "close": 0.89
-      },
-      {
-        "date": "2026-09-24",
-        "close": 0.86
-      },
-      {
-        "date": "2026-09-28",
-        "close": 0.84
-      },
-      {
-        "date": "2026-09-30",
-        "close": 0.79
-      },
-      {
-        "date": "2026-10-02",
-        "close": 0.86
-      },
-      {
-        "date": "2026-10-06",
-        "close": 0.83
-      },
-      {
-        "date": "2026-10-08",
-        "close": 0.81
-      },
-      {
-        "date": "2026-10-12",
-        "close": 0.85
-      },
-      {
-        "date": "2026-10-15",
-        "close": 0.83
-      },
-      {
-        "date": "2026-10-20",
-        "close": 0.82
-      },
-      {
-        "date": "2026-10-22",
-        "close": 0.87
-      },
-      {
-        "date": "2026-10-27",
-        "close": 0.9
-      },
-      {
-        "date": "2026-10-29",
-        "close": 0.86
-      },
-      {
-        "date": "2026-11-02",
-        "close": 0.83
-      },
-      {
-        "date": "2026-11-04",
-        "close": 0.87
-      },
-      {
-        "date": "2026-11-06",
-        "close": 0.86
-      },
-      {
-        "date": "2026-11-10",
-        "close": 0.9
-      },
-      {
-        "date": "2026-11-12",
+        "date": "2026-09-23",
         "close": 0.88
       },
       {
-        "date": "2026-11-16",
-        "close": 0.83
+        "date": "2026-09-25",
+        "close": 0.86
       },
       {
-        "date": "2026-11-18",
+        "date": "2026-09-29",
         "close": 0.84
       },
       {
-        "date": "2026-11-20",
+        "date": "2026-10-01",
+        "close": 0.79
+      },
+      {
+        "date": "2026-10-05",
+        "close": 0.84
+      },
+      {
+        "date": "2026-10-07",
+        "close": 0.83
+      },
+      {
+        "date": "2026-10-09",
+        "close": 0.81
+      },
+      {
+        "date": "2026-10-14",
+        "close": 0.84
+      },
+      {
+        "date": "2026-10-19",
+        "close": 0.84
+      },
+      {
+        "date": "2026-10-21",
+        "close": 0.89
+      },
+      {
+        "date": "2026-10-26",
+        "close": 0.86
+      },
+      {
+        "date": "2026-10-28",
+        "close": 0.9
+      },
+      {
+        "date": "2026-10-30",
+        "close": 0.87
+      },
+      {
+        "date": "2026-11-03",
+        "close": 0.84
+      },
+      {
+        "date": "2026-11-05",
+        "close": 0.87
+      },
+      {
+        "date": "2026-11-09",
         "close": 0.85
       },
       {
-        "date": "2026-11-24",
+        "date": "2026-11-11",
+        "close": 0.89
+      },
+      {
+        "date": "2026-11-13",
         "close": 0.86
       },
       {
-        "date": "2026-11-26",
+        "date": "2026-11-17",
+        "close": 0.82
+      },
+      {
+        "date": "2026-11-19",
         "close": 0.86
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-11-23",
+        "close": 0.9
+      },
+      {
+        "date": "2026-11-25",
+        "close": 0.88
+      },
+      {
+        "date": "2026-11-27",
         "close": 0.87
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-01",
+        "close": 0.87
+      },
+      {
+        "date": "2026-12-03",
+        "close": 0.87
+      },
+      {
+        "date": "2026-12-08",
+        "close": 0.88
+      },
+      {
+        "date": "2026-12-11",
         "close": 0.86
       },
       {
-        "date": "2026-12-04",
-        "close": 0.87
+        "date": "2026-12-15",
+        "close": 0.86
       },
       {
-        "date": "2026-12-09",
-        "close": 0.87
-      },
-      {
-        "date": "2026-12-14",
-        "close": 0.85
-      },
-      {
-        "date": "2026-12-17",
-        "close": 0.87
+        "date": "2026-12-18",
+        "close": 0.86
       }
     ]
   },
@@ -284746,12 +284801,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.38,
     "low_1m": 0.33,
     "support_levels": [
-      0.23,
-      NaN
+      0.27,
+      0.3,
+      0.34
     ],
     "resistance_levels": [
-      NaN,
-      0.44
+      0.36,
+      0.39,
+      0.43
     ],
     "upcoming_xd": "2020-03-13",
     "upcoming_dividend_amount": 0.05,
@@ -285261,7 +285318,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.35
       }
     ]
   },
@@ -285271,16 +285328,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Porn Prom Metal Public Company Limited, together with its subsidiaries, distributes metal products in Thailand. The company operates through three segments: Raw Material for Industry, Construction for Material, and Solar Roofs. It offers brass and copper products; aluminum alloy and roof sheets, foils, and strips; steel and stainless wires; copper tubes, pancake, and fittings; k-flex insulation products; spiral ducts; and welding consumables and machines. The company also manufactures and distributes flexible packaging products; provides services for the design, supply, and installation of electricity using alternative energy; assembles and exports solar cells; and sells construction materials and solar roofs. In addition, it engages in hotel, restaurant, and entertainment center businesses. Porn Prom Metal Public Company Limited was founded in 1992 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.71,
     "pe_ratio": 5.18,
-    "dividend_yield": 2.94,
+    "dividend_yield": 2.92,
     "high_1m": 1.84,
     "low_1m": 1.65,
     "support_levels": [
-      1.06,
-      NaN
+      1.08,
+      1.16
     ],
     "resistance_levels": [
-      NaN,
-      2.32
+      1.83,
+      1.97,
+      2.17
     ],
     "upcoming_xd": "2026-05-11",
     "upcoming_dividend_amount": 0.05,
@@ -285810,7 +285868,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.71
       }
     ]
   },
@@ -285825,11 +285883,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.5,
     "support_levels": [
       0.5,
-      NaN
+      0.5
     ],
     "resistance_levels": [
-      NaN,
-      1.01
+      0.62,
+      0.76,
+      0.9
     ],
     "upcoming_xd": "2020-02-28",
     "upcoming_dividend_amount": 0.2,
@@ -286359,7 +286418,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.53
       }
     ]
   },
@@ -286373,12 +286432,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.33,
     "low_1m": 0.27,
     "support_levels": [
-      0.18,
-      NaN
+      0.2,
+      0.21,
+      0.23
     ],
     "resistance_levels": [
-      NaN,
-      0.44
+      0.34,
+      0.4,
+      0.41
     ],
     "upcoming_xd": "2014-03-06",
     "upcoming_dividend_amount": 0.25,
@@ -286908,7 +286969,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.28
       }
     ]
   },
@@ -286922,12 +286983,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.17,
     "low_1m": 0.15,
     "support_levels": [
-      0.14,
-      NaN
+      0.15,
+      0.16
     ],
     "resistance_levels": [
-      NaN,
-      0.21
+      0.18,
+      0.19,
+      0.2
     ],
     "upcoming_xd": "2023-05-03",
     "upcoming_dividend_amount": 0.01,
@@ -287453,7 +287515,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.17
       }
     ]
   },
@@ -287467,12 +287529,12 @@ var STOCKS_DATABASE = {
     "high_1m": 1.12,
     "low_1m": 1.08,
     "support_levels": [
-      1.07,
-      NaN
+      1.09
     ],
     "resistance_levels": [
-      NaN,
-      1.99
+      1.62,
+      1.78,
+      1.9
     ],
     "upcoming_xd": "2025-08-27",
     "upcoming_dividend_amount": 0.03,
@@ -287982,7 +288044,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.11
       }
     ]
   },
@@ -287992,16 +288054,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Praram 9 Hospital Public Company Limited engages in hospital operations primarily in Thailand. The company operates medicine, surgery, diabetes and metabolic, spine, orthopedic, physical therapy and rehabilitation, chest and respiratory, neurology, thyroid and thyroid surgery, obstetrics gynecology, IVF, breast, oncocare, emergency, imaging, Lasik, skin and plastic surgery, mind, gastrointestinal and liver disease, dental, check-up, eye, pediatric, sleep, ear, nose, and throat centers, as well as vaccination and travel medicine, and traditional Chinese medicine clinics. It also engages in the operation of kidney disease and transplantation, cardiovascular, and pain management and wellness institutes. Praram 9 Hospital Public Company Limited was founded in 1992 and is based in Bangkok, Thailand.",
     "current_price": 19.2,
     "pe_ratio": 18.29,
-    "dividend_yield": 2.61,
+    "dividend_yield": 2.6,
     "high_1m": 19.85,
     "low_1m": 18.15,
     "support_levels": [
-      15.25,
-      NaN
+      16.32,
+      17.71,
+      18.33
     ],
     "resistance_levels": [
-      NaN,
-      20.69
+      19.55,
+      20.4
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.2,
@@ -288531,7 +288594,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 19.2
       }
     ]
   },
@@ -288541,16 +288604,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Prakit Holdings Public Company Limited, together with its subsidiaries, engages in the production of media and advertisement in Thailand and internationally. It operates through three segments: Advertising Production, Media Agency, and Investing Business. The company is involved in the provision of media planning and buying, management, finance and accounting, and human resources and other services; managing and brokering various types of advertising media; and producing advertising materials for clients, such as printed materials, TV commercials, radio spots, online films, launch, and sales events for mainstream and online media. The company was formerly known as Prakit & FCB Public Company Limited and changed its name to Prakit Holdings Public Company Limited in December 1999. Prakit Holdings Public Company Limited was incorporated in 1978 and is based in Bangkok, Thailand.",
     "current_price": 10.7,
     "pe_ratio": null,
-    "dividend_yield": 8.53,
+    "dividend_yield": 8.41,
     "high_1m": 11.0,
     "low_1m": 9.96,
     "support_levels": [
-      9.89,
-      NaN
+      9.98,
+      10.52
     ],
     "resistance_levels": [
-      NaN,
-      11.37
+      11.11
     ],
     "upcoming_xd": "2026-05-06",
     "upcoming_dividend_amount": 0.9,
@@ -289080,7 +289142,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.7
       }
     ]
   },
@@ -289094,12 +289156,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.84,
     "low_1m": 0.76,
     "support_levels": [
-      0.64,
-      NaN
+      0.67,
+      0.78
     ],
     "resistance_levels": [
-      NaN,
-      0.96
+      0.83,
+      0.9
     ],
     "upcoming_xd": "2026-05-05",
     "upcoming_dividend_amount": 0.04,
@@ -289613,7 +289675,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.79
       }
     ]
   },
@@ -289623,16 +289685,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Pre-Built Public Company Limited, together with its subsidiaries, engages in the construction contractual business in Thailand. The company offers building construction, including office and commercial buildings, residential project, shopping complex, hospital, school, and others; warehouse and factory construction; and system works, such as wastewater treatment, electrical, water supply and sanitary, and air conditioning systems. It also provides public utility works for communication, transportation, and infrastructure projects; design and construction services; and interior design services comprising consultation, contract, design, and building of furniture, wood jobs, steel, stones, and signage. In addition, the company manufactures and sells precast floor products; and develops and sells real estate properties. It serves government organizations, state enterprises, and private companies. The company was founded in 1995 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 3.34,
     "pe_ratio": 4.91,
-    "dividend_yield": 6.02,
+    "dividend_yield": 5.99,
     "high_1m": 3.44,
     "low_1m": 3.28,
     "support_levels": [
-      3.13,
-      NaN
+      3.16
     ],
     "resistance_levels": [
-      NaN,
-      3.88
+      3.47,
+      3.6,
+      3.85
     ],
     "upcoming_xd": "2026-04-30",
     "upcoming_dividend_amount": 0.2,
@@ -290162,7 +290224,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.34
       }
     ]
   },
@@ -290177,11 +290239,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.18,
     "support_levels": [
       0.18,
-      NaN
+      0.19
     ],
     "resistance_levels": [
-      NaN,
-      0.52
+      0.3,
+      0.46,
+      0.48
     ],
     "upcoming_xd": "2014-04-30",
     "upcoming_dividend_amount": 0.03,
@@ -290691,7 +290754,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.2
       }
     ]
   },
@@ -290705,11 +290768,12 @@ var STOCKS_DATABASE = {
     "high_1m": 10.9,
     "low_1m": 10.4,
     "support_levels": [
-      7.89,
-      NaN
+      8.35,
+      8.85,
+      10.51
     ],
     "resistance_levels": [
-      NaN,
+      10.82,
       11.51
     ],
     "upcoming_xd": "2026-09-17",
@@ -291240,7 +291304,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.65
       }
     ]
   },
@@ -291250,16 +291314,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Primo Service Solutions Public Company Limited provides property management services primarily in Thailand. The company operates through four segments: Engineering Consultation and Design, Real Estate Management, Real Estate After Sales Service, and Others. It provides construction and project management, inspection, property sales, luxury management, hotel and residence management, cleaning, and interior design services. The company also engages in the real estate agency and service, life and non-life insurance brokerage, interior decoration, advertisement, and software development activities; and operation of an UPM academy. The company was incorporated in 2011 and is based in Samut Prakan, Thailand. Primo Service Solutions Public Company limited is a subsidiary of Origin Property Public Company Limited.",
     "current_price": 2.82,
     "pe_ratio": 8.55,
-    "dividend_yield": 20.62,
+    "dividend_yield": 21.06,
     "high_1m": 2.92,
     "low_1m": 2.02,
     "support_levels": [
-      2.02,
-      NaN
+      2.18
     ],
     "resistance_levels": [
-      NaN,
-      3.85
+      3.11,
+      3.23,
+      3.44
     ],
     "upcoming_xd": "2026-12-14",
     "upcoming_dividend_amount": 0.41,
@@ -291773,7 +291837,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.82
       }
     ]
   },
@@ -291788,10 +291852,11 @@ var STOCKS_DATABASE = {
     "low_1m": 0.04,
     "support_levels": [
       0.04,
-      NaN
+      0.04
     ],
     "resistance_levels": [
-      NaN,
+      0.05,
+      0.06,
       0.07
     ],
     "upcoming_xd": "2005-05-18",
@@ -292286,7 +292351,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.04
       }
     ]
   },
@@ -292301,11 +292366,12 @@ var STOCKS_DATABASE = {
     "low_1m": 1.02,
     "support_levels": [
       1.02,
-      NaN
+      1.26
     ],
     "resistance_levels": [
-      NaN,
-      1.76
+      1.39,
+      1.45,
+      1.51
     ],
     "upcoming_xd": "2023-03-16",
     "upcoming_dividend_amount": 0.1,
@@ -292849,12 +292915,12 @@ var STOCKS_DATABASE = {
     "high_1m": 1.63,
     "low_1m": 1.49,
     "support_levels": [
-      1.49,
-      NaN
+      1.52
     ],
     "resistance_levels": [
-      NaN,
-      2.05
+      1.66,
+      1.73,
+      1.84
     ],
     "upcoming_xd": "2026-03-12",
     "upcoming_dividend_amount": 0.01,
@@ -293360,7 +293426,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.54
       }
     ]
   },
@@ -293370,16 +293436,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Prima Marine Public Company Limited provides transportation, storage, and offshore exploration and production support vessel services in the petroleum industry in Thailand and internationally. The company operates through five segments: Petroleum and Chemical Tankers Business, Crude Oil Carrier Business, Floating Storage Unit Business, Offshore Support Vessel Business, and Ship Agent and Shipping Business. The company transports crude oil, petroleum, and chemical products. The company was founded in 1987 and is headquartered in Bangkok, Thailand. Prima Marine Public Company Limited operates as a subsidiary of Nathalin Group Co.,Ltd.",
     "current_price": 8.52,
     "pe_ratio": 8.69,
-    "dividend_yield": 5.84,
+    "dividend_yield": 5.87,
     "high_1m": 8.8,
     "low_1m": 8.16,
     "support_levels": [
-      5.78,
-      NaN
+      6.8,
+      7.66,
+      8.13
     ],
     "resistance_levels": [
-      NaN,
-      10.1
+      8.54,
+      9.8
     ],
     "upcoming_xd": "2026-11-25",
     "upcoming_dividend_amount": 0.25,
@@ -293909,7 +293976,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.52
       }
     ]
   },
@@ -293923,12 +293990,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.84,
     "low_1m": 0.49,
     "support_levels": [
-      0.49,
-      NaN
+      0.5
     ],
     "resistance_levels": [
-      NaN,
-      1.34
+      0.86,
+      0.95,
+      0.97
     ],
     "upcoming_xd": "2023-05-09",
     "upcoming_dividend_amount": 0.1,
@@ -294430,7 +294497,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.71
       }
     ]
   },
@@ -294445,11 +294512,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.1,
     "support_levels": [
       0.1,
-      NaN
+      0.1
     ],
     "resistance_levels": [
-      NaN,
-      0.52
+      0.15,
+      0.17,
+      0.18
     ],
     "upcoming_xd": "2022-03-10",
     "upcoming_dividend_amount": 0.03,
@@ -294947,7 +295015,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.1
       }
     ]
   },
@@ -294961,12 +295029,13 @@ var STOCKS_DATABASE = {
     "high_1m": 1.13,
     "low_1m": 1.0,
     "support_levels": [
-      0.61,
-      NaN
+      0.62,
+      0.92
     ],
     "resistance_levels": [
-      NaN,
-      1.27
+      1.13,
+      1.18,
+      1.24
     ],
     "upcoming_xd": "2026-04-29",
     "upcoming_dividend_amount": 0.09,
@@ -295460,7 +295529,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.06
       }
     ]
   },
@@ -295470,15 +295539,16 @@ var STOCKS_DATABASE = {
     "business_summary": "PRTR Group Public Company Limited provides human resource and business process outsourcing services in Thailand and internationally. It offers eastern seaboard, permanent, and project-based mass recruitment; recruitment services in the areas of e-commerce, IT, machinery and industrial parts, customer services, FMCG, logistics, automotive, aviation, pharmaceutical and health, banking and insurance, wholesale and retail, construction, and real estate; and HR and payroll management services; and outsourcing services, including onboarding process, benefit administration, people management, workforce recruitment, and training and development services. It also provides Pinno Solutions, an HR application for employee profile, time, benefit, and performance management, as well as payroll automation; PRTR Connect, a cloud-based time and attendance management system; PRTR Link, a recruitment application; Nexmove, a job platform and personalized recruitment solution; and business process outsourcing services. PRTR Group Public Company Limited was incorporated in 1993 and is based in Bangkok, Thailand.",
     "current_price": 3.38,
     "pe_ratio": 10.24,
-    "dividend_yield": 11.9,
+    "dividend_yield": 11.83,
     "high_1m": 3.4,
     "low_1m": 3.24,
     "support_levels": [
       2.77,
-      NaN
+      3.03,
+      3.25
     ],
     "resistance_levels": [
-      NaN,
+      3.55,
       3.46
     ],
     "upcoming_xd": "2026-08-21",
@@ -295985,7 +296055,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.38
       }
     ]
   },
@@ -296000,11 +296070,12 @@ var STOCKS_DATABASE = {
     "low_1m": 4.0,
     "support_levels": [
       4.0,
-      NaN
+      4.07
     ],
     "resistance_levels": [
-      NaN,
-      8.36
+      4.8,
+      5.35,
+      5.95
     ],
     "upcoming_xd": "2007-05-02",
     "upcoming_dividend_amount": 0.67,
@@ -296498,7 +296569,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.28
       }
     ]
   },
@@ -296513,11 +296584,12 @@ var STOCKS_DATABASE = {
     "low_1m": 3.5,
     "support_levels": [
       3.26,
-      NaN
+      3.4,
+      3.54
     ],
     "resistance_levels": [
-      NaN,
-      4.09
+      3.6,
+      3.94
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.05,
@@ -297047,7 +297119,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.58
       }
     ]
   },
@@ -297057,16 +297129,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Precious Shipping Public Company Limited, a holding company, owns and operates dry bulk ships on a tramp shipping basis in Thailand and internationally. The company is involved in chartering and owning ships, as well as investing in marine transportation and technical management of ships. It also owns and operates 40 vessels, including 6 Supramax, 13 Ultramax, 17 Handysize, and 4 Cement carriers with a total capacity of 1,862,905 deadweight tons. Precious Shipping Public Company Limited was founded in 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 8.56,
     "pe_ratio": 7.58,
-    "dividend_yield": 4.66,
+    "dividend_yield": 4.67,
     "high_1m": 9.14,
     "low_1m": 8.0,
     "support_levels": [
-      5.42,
-      NaN
+      6.42,
+      6.7,
+      8.08
     ],
     "resistance_levels": [
-      NaN,
-      11.26
+      9.98,
+      11.07
     ],
     "upcoming_xd": "2026-11-19",
     "upcoming_dividend_amount": 0.1,
@@ -297596,7 +297669,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.56
       }
     ]
   },
@@ -297606,16 +297679,17 @@ var STOCKS_DATABASE = {
     "business_summary": "P.S.P. Specialties Public Company Limited, together with its subsidiaries, manufactures and sells lubricant and grease oils in Thailand. It operates through Sales and Services segments. The company offers automotive and industrial lubricants, such as passenger car motor, motorcycle, heavy-duty diesel engine, marine engine, hydraulic, industrial engine and gear, turbine, heat transfer, compressor and refrigeration, white, and natural gas engine oil; transmission fluids; coolants; and metal working fluids. It also provides rubber process oil products comprising paraffinic, naphthenic, aromatic, and bio rubber process oil, as well as transformer oil products. In addition, the company offers lithium and lithium complex, calcium, and aluminium grease products; and gasoline and diesel fuel additives, and flushing and engine flush oils. Further, it provides terminalling services; logistics solutions comprising sea and air freight forwarding, and cross-border express services; storage and warehouse; and transportation services. Additionally, the company operates distribution centers; provides and sells chemical recycling services, safety equipment and providing safety training services; trades in fuel, lubricant, and chemicals; and invests in companies. P.S.P. Specialties Public Company Limited was founded in 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.38,
     "pe_ratio": 7.51,
-    "dividend_yield": 7.81,
+    "dividend_yield": 7.84,
     "high_1m": 6.94,
     "low_1m": 6.26,
     "support_levels": [
-      4.03,
-      NaN
+      4.11,
+      6.3
     ],
     "resistance_levels": [
-      NaN,
-      8.37
+      6.39,
+      7.8,
+      8.08
     ],
     "upcoming_xd": "2026-09-18",
     "upcoming_dividend_amount": 0.3,
@@ -298129,7 +298203,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 6.38
       }
     ]
   },
@@ -298143,12 +298217,11 @@ var STOCKS_DATABASE = {
     "high_1m": 11.05,
     "low_1m": 10.1,
     "support_levels": [
-      10.1,
-      NaN
+      10.29
     ],
     "resistance_levels": [
-      NaN,
-      12.0
+      10.68,
+      11.54
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.45,
@@ -298678,7 +298751,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.45
       }
     ]
   },
@@ -298688,15 +298761,14 @@ var STOCKS_DATABASE = {
     "business_summary": "Premier Tank Corporation Public Company Limited engages in oil and fuel tank farm services for receiving, storage, blending, and distributing petroleum products and other hazardous substances in Thailand. The company operates Khonkaen and Sisaket oil terminals in the Northeastern region. It also produces, procures, and sells tap water filtration systems for household consumption. The company was founded in 2013 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.63,
     "pe_ratio": null,
-    "dividend_yield": 2.0,
-    "high_1m": 0.5,
+    "dividend_yield": 1.59,
+    "high_1m": 0.65,
     "low_1m": 0.38,
     "support_levels": [
-      0.38,
-      NaN
+      0.56
     ],
     "resistance_levels": [
-      NaN,
+      0.66,
       0.7
     ],
     "upcoming_xd": "2026-03-12",
@@ -299207,7 +299279,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.63
       }
     ]
   },
@@ -299217,16 +299289,16 @@ var STOCKS_DATABASE = {
     "business_summary": "PTG Energy Public Company Limited, together with its subsidiaries, trades in petroleum products, gas products, and supplies and equipment for oil service station, consumable products, transportation, e-money services, and renewable energy and investment business in Thailand. It operates through Sales of Petroleum products; Gas Products, and Supplies and Equipment for Oil Service Stations; Sales of Consumable Products; and Transportation business segment. The company also operates convenience stores under the Max Mart brand; coffee and dessert shops under the Punthai Coffee and Coffee World names; Autobacs, a one-stop automotive service center; and Subway, as well as engages in logistics, and oil and oil lubricant business. In addition, it is involved in trading of petroleum, LPG, cosmetics, beauty products, cooking gas, food and beverage, medicines, and medicine supplies, as well as engages in the production and trading of renewable energy; venture capital investment; treatment and disposal of non-hazardous wastes by biological reduction; development of communication tools equipment in service stations; and manufacture and sale of food, bakery, pastries, and beverages. Further, the company provides service stations, car service centers, auto repair and maintenance services, membership management services, information technology management, restaurant management, transportation, construction services, and electronic money and card services, as well as fleet card and enterprise connect services. The company was formerly known as Paktai Chueplerng Company Limited. PTG Energy Public Company Limited was founded in 1988 and is headquartered in Bangkok, Thailand.",
     "current_price": 7.0,
     "pe_ratio": 53.85,
-    "dividend_yield": 5.07,
+    "dividend_yield": 5.0,
     "high_1m": 7.1,
     "low_1m": 6.8,
     "support_levels": [
-      6.57,
-      NaN
+      6.86
     ],
     "resistance_levels": [
-      NaN,
-      9.78
+      7.56,
+      7.85,
+      8.7
     ],
     "upcoming_xd": "2026-03-10",
     "upcoming_dividend_amount": 0.35,
@@ -299756,7 +299828,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 7.0
       }
     ]
   },
@@ -299770,12 +299842,12 @@ var STOCKS_DATABASE = {
     "high_1m": 14.05,
     "low_1m": 13.66,
     "support_levels": [
-      7.31,
-      NaN
+      9.46,
+      13.07,
+      13.82
     ],
     "resistance_levels": [
-      NaN,
-      14.84
+      14.37
     ],
     "upcoming_xd": "2026-11-25",
     "upcoming_dividend_amount": 0.24,
@@ -300305,7 +300377,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 13.9
       }
     ]
   },
@@ -300315,16 +300387,17 @@ var STOCKS_DATABASE = {
     "business_summary": "PTT Public Company Limited engages in petroleum business in Thailand, Asia, Europe, America, and internationally. It is involved in the exploration and production of petroleum; natural gas procurement, pipeline transmission, distribution, and separation activities; and management and maintenance services of port, LNG storage, and LNG station; and cooling management and other related businesses. The company also markets petroleum products and lube oil through procurement, storage, and distribution of products, as well as conducts retail business at service stations. In addition, it is involved in the import and export of petroleum and petrochemical products, and other related products; production and distribution of electricity, steam, and water for industrial purpose; and provision of human resource management and support, petroleum related technology, consultant management, petrol station and convenience store management, maintenance, engineering, plant inspection, and safety and environmental services; and operates as a technical consultants for electricity businesses. Further, the company produces and distributes chilled water/constructs and installs electricity generating systems; distributes polymers and other polymers-related products; develops and rents real estate properties; operates vocational schools; manufactures and distributes biochemical products, paraxylene, and industrial coatings and additives, as well as offers polyethylene and oleochemical products, nonwoven fabrics, and medical consumables; and distributes plastic resin and chemical products. Additionally, it provides financial services; coffee and beverages; and manufactures and distributes circular products. The company was founded in 1978 and is headquartered in Bangkok, Thailand.",
     "current_price": 37.6,
     "pe_ratio": 7.4,
-    "dividend_yield": 7.51,
+    "dividend_yield": 7.45,
     "high_1m": 38.5,
     "low_1m": 37.0,
     "support_levels": [
-      28.76,
-      NaN
+      32.13,
+      33.22,
+      36.91
     ],
     "resistance_levels": [
-      NaN,
-      42.5
+      38.41,
+      42.02
     ],
     "upcoming_xd": "2026-10-07",
     "upcoming_dividend_amount": 1.4,
@@ -300854,7 +300927,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 37.6
       }
     ]
   },
@@ -300868,12 +300941,12 @@ var STOCKS_DATABASE = {
     "high_1m": 147.5,
     "low_1m": 139.0,
     "support_levels": [
-      100.75,
-      NaN
+      125.63,
+      138.88
     ],
     "resistance_levels": [
-      NaN,
-      167.0
+      154.74,
+      166.5
     ],
     "upcoming_xd": "2026-08-14",
     "upcoming_dividend_amount": 4.5,
@@ -301403,7 +301476,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 139.0
       }
     ]
   },
@@ -301417,12 +301490,14 @@ var STOCKS_DATABASE = {
     "high_1m": 40.3,
     "low_1m": 36.6,
     "support_levels": [
-      18.89,
-      NaN
+      31.08,
+      34.29,
+      36.9
     ],
     "resistance_levels": [
-      NaN,
-      54.75
+      39.8,
+      50.75,
+      54.25
     ],
     "upcoming_xd": "2026-09-07",
     "upcoming_dividend_amount": 0.6,
@@ -301952,7 +302027,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 37.9
       }
     ]
   },
@@ -301962,16 +302037,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Pylon Public Company Limited, together with its subsidiary, Excelon Co., Ltd., provides construction services in Thailand. The company offers foundation services, including circular bored piles, ground improvement, and diaphragm walls/barrette pile. Pylon Public Company Limited company was incorporated in 2002 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.76,
     "pe_ratio": 8.36,
-    "dividend_yield": 10.32,
+    "dividend_yield": 10.37,
     "high_1m": 3.8,
     "low_1m": 3.4,
     "support_levels": [
-      2.27,
-      NaN
+      3.38,
+      3.6,
+      3.74
     ],
     "resistance_levels": [
-      NaN,
-      4.08
+      3.88,
+      4.06
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.15,
@@ -302501,7 +302577,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.76
       }
     ]
   },
@@ -302515,12 +302591,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.06,
     "low_1m": 0.04,
     "support_levels": [
-      0.04,
-      NaN
+      0.05
     ],
     "resistance_levels": [
-      NaN,
-      0.82
+      0.07,
+      0.08,
+      0.09
     ],
     "upcoming_xd": "2014-04-30",
     "upcoming_dividend_amount": 0.49,
@@ -303022,7 +303098,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.06
       }
     ]
   },
@@ -303032,16 +303108,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Quality Houses Public Company Limited, together with its subsidiaries, engages in the property development business in Thailand. The company operates through four segments: Real Estate Business, Hotel Business, Rental Business, and Others. It develops and sells land and houses and residential condominium units; rents office buildings; and provides services for residential buildings, as well as manages public utilities and real estate business of landowners. In addition, the company is involved in hotel operations; lease of land; and management of buildings. Quality Houses Public Company Limited was incorporated in 1983 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.32,
     "pe_ratio": 7.76,
-    "dividend_yield": 6.72,
+    "dividend_yield": 6.82,
     "high_1m": 1.38,
     "low_1m": 1.31,
     "support_levels": [
-      1.17,
-      NaN
+      1.19,
+      1.25,
+      1.29
     ],
     "resistance_levels": [
-      NaN,
-      1.46
+      1.43
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.02,
@@ -303571,7 +303647,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.32
       }
     ]
   },
@@ -303581,16 +303657,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Qualitech Public Company Limited provides non-destructive testing, inspection, and certification services for welding and metal works, and equipment in Thailand and internationally. The company offers technical services testing, inspection, and certification for operation safety of industry equipment, pressure vessels, industrial boilers, piping, and steel structures; asset integrity and plant inspection; and welding solutions. It provides advanced and conventional non-destructive tests; inspection and certification services for LPG and transportation tanks, aboveground storage tanks, and fire tube boilers; and engineering advice as an independent third-party engineering service provider to various organizations to test and evaluate equipment. In addition, the company offers metallurgical testing laboratory services comprising mechanical testing, chemical composition analysis, metallography analysis, corrosion test, and failure analysis. Further, it provides materials and equipment used in inspection engineering services; and generates and distributes electricity current from solar or alternative energy. The company serves metal manufacturers and importers, fabrication and construction industrials, power generation industries, and tank and terminal industries. The company was incorporated in 1991 and is headquartered in Rayong, Thailand.",
     "current_price": 1.61,
     "pe_ratio": 23.0,
-    "dividend_yield": 1.94,
+    "dividend_yield": 1.93,
     "high_1m": 1.77,
     "low_1m": 1.57,
     "support_levels": [
-      1.22,
-      NaN
+      1.37,
+      1.44
     ],
     "resistance_levels": [
-      NaN,
-      2.18
+      1.89,
+      2.12
     ],
     "upcoming_xd": "2026-03-12",
     "upcoming_dividend_amount": 0.03,
@@ -304120,7 +304196,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.61
       }
     ]
   },
@@ -304129,17 +304205,17 @@ var STOCKS_DATABASE = {
     "name": "QTC Energy Public Company Limited",
     "business_summary": "QTC Energy Public Company Limited, together with its subsidiaries, engages in the manufacture, sale, and distribution of electric transformers in Thailand and internationally. The company offers oil and dry type, and super low loss transformer products; EV chargers and accessories; and solar products, such as inverters, mono-facia, bi-facial, cables and connectors, and accessories. It also provides scheduled checks and maintenance, transformer repairs and maintenance, transformer oil fill, and transformer rental services; installation of electrical equipment and solar panels; sales and installation of electrical equipment, including PV panels, and solar inverters and cell equipment. In addition, the company is involved in the import and distribution of products and equipment relating to solar cells; and planning the installation, maintenance, inspection, and product and installation warranty. The company was formerly known as QTC Transformers Co., Ltd. and changed its name to QTC Energy Public Company Limited in August 2010. QTC Energy Public Company Limited was founded in 1996 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.76,
-    "pe_ratio": 8.5,
-    "dividend_yield": 4.24,
+    "pe_ratio": 8.65,
+    "dividend_yield": 4.2,
     "high_1m": 5.0,
     "low_1m": 4.64,
     "support_levels": [
-      3.13,
-      NaN
+      3.28,
+      4.53
     ],
     "resistance_levels": [
-      NaN,
-      5.55
+      5.2,
+      5.4
     ],
     "upcoming_xd": "2026-04-10",
     "upcoming_dividend_amount": 0.2,
@@ -304669,7 +304745,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.76
       }
     ]
   },
@@ -304683,12 +304759,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.15,
     "low_1m": 0.12,
     "support_levels": [
-      0.08,
-      NaN
+      0.1,
+      0.1,
+      0.13
     ],
     "resistance_levels": [
-      NaN,
-      0.2
+      0.15,
+      0.16,
+      0.18
     ],
     "upcoming_xd": null,
     "upcoming_dividend_amount": null,
@@ -305177,7 +305255,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.14
       }
     ]
   },
@@ -305191,11 +305269,10 @@ var STOCKS_DATABASE = {
     "high_1m": 4.9,
     "low_1m": 4.46,
     "support_levels": [
-      4.46,
-      NaN
+      4.46
     ],
     "resistance_levels": [
-      NaN,
+      5.1,
       7.45
     ],
     "upcoming_xd": null,
@@ -305357,7 +305434,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.86
       }
     ]
   },
@@ -305372,11 +305449,13 @@ var STOCKS_DATABASE = {
     "low_1m": 0.26,
     "support_levels": [
       0.25,
-      NaN
+      0.26,
+      0.27
     ],
     "resistance_levels": [
-      NaN,
-      0.43
+      0.33,
+      0.36,
+      0.37
     ],
     "upcoming_xd": "1996-05-07",
     "upcoming_dividend_amount": null,
@@ -305865,7 +305944,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.28
       }
     ]
   },
@@ -305879,11 +305958,10 @@ var STOCKS_DATABASE = {
     "high_1m": 21.45,
     "low_1m": 17.6,
     "support_levels": [
-      16.9,
-      NaN
+      17.91
     ],
     "resistance_levels": [
-      NaN,
+      22.26,
       21.45
     ],
     "upcoming_xd": "2026-03-25",
@@ -306414,7 +306492,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 21.2
       }
     ]
   },
@@ -306424,16 +306502,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Ratch Group Public Company Limited, an energy and infrastructure company, engages in the generation and sales of electricity and steam in Thailand, Australia, Singapore, Indonesia, and internationally. The company operates through four segments: Domestic Electricity Generating, Domestic Renewable Energy, International Power Projects, and Domestic Related Business and Infrastructure. It generates electricity through natural gas, coal, and fuel oil, as well as invests in renewable power generation including solar, wind, biomass and hydro power. The company also offers power plant operation and maintenance services, as well as invests in the power energy business. Ratch Group Public Company Limited was incorporated in 2000 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 35.7,
     "pe_ratio": 14.06,
-    "dividend_yield": 4.11,
+    "dividend_yield": 3.92,
     "high_1m": 36.7,
-    "low_1m": 33.9,
+    "low_1m": 33.8,
     "support_levels": [
-      26.01,
-      NaN
+      28.27,
+      35.59
     ],
     "resistance_levels": [
-      NaN,
-      39.5
+      38.76
     ],
     "upcoming_xd": "2026-09-08",
     "upcoming_dividend_amount": 0.7,
@@ -306963,7 +307040,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 35.7
       }
     ]
   },
@@ -306973,16 +307050,18 @@ var STOCKS_DATABASE = {
     "business_summary": "R&B Food Supply Public Company Limited, together with its subsidiaries, manufactures and trades in bread products, colours, fragrances, and chemicals that are used in food, beverage, and consumer product industries in Thailand. R&B Food Supply Public Company Limited was founded in 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.96,
     "pe_ratio": 17.1,
-    "dividend_yield": 4.18,
+    "dividend_yield": 4.23,
     "high_1m": 5.3,
     "low_1m": 4.4,
     "support_levels": [
-      2.74,
-      NaN
+      3.56,
+      4.54,
+      4.9
     ],
     "resistance_levels": [
-      NaN,
-      5.55
+      5.1,
+      5.25,
+      5.5
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.21,
@@ -307500,7 +307579,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.96
       }
     ]
   },
@@ -307510,16 +307589,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Regional Container Lines Public Company Limited, together with its subsidiaries, engages in the feeder and vessel operations in Thailand, Singapore, Hong Kong, the People's Republic of China, Taiwan, and internationally. It also provides sea freight services for oversized cargo and dangerous goods; and logistics solutions comprising ocean freight/air freight/cross border, inland haulage, multiple drops pick up/delivery, domestic transportation, warehouse management and storage, consolidation center, order fulfillment, packing, loading/unloading, container inspection, fumigation, import/export documentation, customs clearance, and license application services. In addition, the company offers consulting, ship management, cargo consolidation and operation, shipping agency, and transportation and cargo handling services. As of December 31, 2025, its fleet consisted of 46 container vessels covering Northeast Asia, Southeast Asia, Indian sub-continent, South Asia, the Middle East, the Red Sea, and East Africa. Regional Container Lines Public Company Limited was founded in 1979 and is headquartered in Bangkok, Thailand.",
     "current_price": 38.6,
     "pe_ratio": 3.68,
-    "dividend_yield": 6.6,
+    "dividend_yield": 6.48,
     "high_1m": 39.8,
     "low_1m": 36.2,
     "support_levels": [
-      24.85,
-      NaN
+      25.31,
+      29.45,
+      36.3
     ],
     "resistance_levels": [
-      NaN,
-      51.58
+      45.65,
+      49.44
     ],
     "upcoming_xd": "2026-11-19",
     "upcoming_dividend_amount": 0.5,
@@ -308049,7 +308129,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 38.6
       }
     ]
   },
@@ -308059,16 +308139,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Readyplanet Public Company Limited operates a sales and marketing platform in Thailand. The company offers website, online advertising, and customer relationship management systems through its platform; and digital advertising services. It also operates a hotel direct booking platform for hotels and resorts. The company was incorporated in 2000 and is based in Bangkok, Thailand.",
     "current_price": 2.5,
     "pe_ratio": 7.35,
-    "dividend_yield": 11.72,
+    "dividend_yield": 12.0,
     "high_1m": 2.8,
     "low_1m": 2.4,
     "support_levels": [
-      2.4,
-      NaN
+      2.4
     ],
     "resistance_levels": [
-      NaN,
-      3.23
+      2.93,
+      3.05,
+      3.14
     ],
     "upcoming_xd": "2026-08-20",
     "upcoming_dividend_amount": 0.15,
@@ -308578,7 +308658,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.5
       }
     ]
   },
@@ -308592,11 +308672,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.16,
     "low_1m": 0.14,
     "support_levels": [
-      0.13,
-      NaN
+      0.14,
+      0.15
     ],
     "resistance_levels": [
-      NaN,
+      0.17,
+      0.19,
       0.2
     ],
     "upcoming_xd": "2023-05-03",
@@ -309123,7 +309204,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.16
       }
     ]
   },
@@ -309133,15 +309214,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Rajthanee Hospital Public Company Limited, together with its subsidiaries, provides healthcare services in Thailand. The company operates medical centers, including trauma emergency and neurosurgery, non-trauma emergency, cardiology, minimally invasive surgery, surgery, orthopedic, wellness and occupational health, radiology, MRI, ophthalmology, hemodialysis, sleep lab, dental, physical therapy, and laboratory centers. It also operates pediatric and adolescent, pediatric for children of all ages and newborns, heart, pelvic floor rehabilitation, internal medicine, bone and joint, health and occupational examination, computerized tomography and diagnostic radiology, MRI, eye, tai chi, sleep health, dental, physical therapy, full-service laboratory, and comprehensive weight management center. In addition, provides internal medicine clinic specializing in hematology, ayurveda and integrated thai traditional medicine, specialized internal medicine for arthritis and rheumatism, dermatology, allergy and immunology specialist, internal medicine specializing in oncology and chemotherapy, stroke specialist, endocrine specialist, respiratory medicine, gastrointestinal and liver specialist, cardiac electrophysiology, obstetrics and gynecology, maternal and fetal medicine, ear, nose and throat, and psychiatric clinics, as well as offers ambulance services. The company generates and sells solar power. Rajthanee Hospital Public Company Limited was incorporated in 1990 and is headquartered in Phra Nakhon Si Ayutthaya, Thailand.",
     "current_price": 18.4,
     "pe_ratio": 10.28,
-    "dividend_yield": 5.59,
+    "dividend_yield": 5.43,
     "high_1m": 19.35,
     "low_1m": 17.41,
     "support_levels": [
-      10.67,
-      NaN
+      12.79,
+      14.64,
+      15.73
     ],
     "resistance_levels": [
-      NaN,
+      19.32,
       19.69
     ],
     "upcoming_xd": "2026-11-26",
@@ -309672,7 +309754,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 18.4
       }
     ]
   },
@@ -309687,11 +309769,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.06,
     "support_levels": [
       0.06,
-      NaN
+      0.07
     ],
     "resistance_levels": [
-      NaN,
-      0.14
+      0.08,
+      0.09,
+      0.1
     ],
     "upcoming_xd": "2019-05-08",
     "upcoming_dividend_amount": 0.01,
@@ -310209,7 +310292,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.07
       }
     ]
   },
@@ -310219,16 +310302,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Rockworth Public Company Limited engages in the manufacture and distribution of furniture in Thailand and Asia. It offers smart office solutions, such as workspace booking software and smart lockers; architectural and acoustic solutions, including modular carpets and acoustic panels; storage and workshop tools; and seating products comprising chairs, modular seating lounges, sofas, and beam seating products. The company also provides desk systems and tables; room elements and space division products that include pods, screen and space dividers, panel systems, and reception; pedestals and personal storage systems, shelves and cabinets, and lockers; and collaborative tools, desk accessories and decor products, as well as technology support, power access, and lighting solutions. Rockworth Public Company Limited was founded in 1972 and is headquartered in Bangkok, Thailand.",
     "current_price": 10.45,
     "pe_ratio": 3.69,
-    "dividend_yield": 9.17,
+    "dividend_yield": 9.57,
     "high_1m": 13.25,
     "low_1m": 10.2,
     "support_levels": [
-      8.54,
-      NaN
+      9.2,
+      9.62,
+      10.43
     ],
     "resistance_levels": [
-      NaN,
-      13.3
+      10.9,
+      11.34
     ],
     "upcoming_xd": "2026-05-06",
     "upcoming_dividend_amount": 1.0,
@@ -310754,7 +310838,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.45
       }
     ]
   },
@@ -310768,12 +310852,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.59,
     "low_1m": 0.51,
     "support_levels": [
-      0.49,
-      NaN
+      0.5,
+      0.53
     ],
     "resistance_levels": [
-      NaN,
-      0.77
+      0.56,
+      0.58,
+      0.61
     ],
     "upcoming_xd": "2026-08-03",
     "upcoming_dividend_amount": 0.02,
@@ -311303,7 +311388,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.54
       }
     ]
   },
@@ -311314,7 +311399,7 @@ var STOCKS_DATABASE = {
     "current_price": 0.13,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 0.51,
+    "high_1m": 0.27,
     "low_1m": 0.11,
     "support_levels": [
       0.11,
@@ -311849,6 +311934,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 0.13
+      },
+      {
+        "date": "2026-12-18",
+        "close": 0.13
       }
     ]
   },
@@ -311857,17 +311946,19 @@ var STOCKS_DATABASE = {
     "name": "Rojana Industrial Park Public Company Limited",
     "business_summary": "Rojana Industrial Park Public Company Limited, together with its subsidiaries, engages in the manufacture and sale of electricity from solar cell system in Thailand. The company operates through Real Estate Development and Related Service, Electricity Generating, and Production and Distribution Industrial Water segments. It also offers industrial water and wastewater treatment services; develops real estate properties; operates a renewable solar rooftop on the roof. In addition, the company imports and distributes pharmaceutical and medical goods; manufactures electricity from solar cell systems; and performs real estate business development. Rojana Industrial Park Public Company Limited was founded in 1988 and is headquartered in Bangkok, Thailand.",
     "current_price": 5.54,
-    "pe_ratio": 3.57,
-    "dividend_yield": 9.09,
+    "pe_ratio": 3.53,
+    "dividend_yield": 9.03,
     "high_1m": 5.64,
     "low_1m": 5.3,
     "support_levels": [
-      3.96,
-      NaN
+      3.98,
+      4.53,
+      5.38
     ],
     "resistance_levels": [
-      NaN,
-      6.45
+      5.75,
+      5.95,
+      6.24
     ],
     "upcoming_xd": "2026-04-30",
     "upcoming_dividend_amount": 0.5,
@@ -312397,7 +312488,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 5.54
       }
     ]
   },
@@ -312411,12 +312502,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.61,
     "low_1m": 0.48,
     "support_levels": [
-      0.44,
-      NaN
+      0.47
     ],
     "resistance_levels": [
-      NaN,
-      0.92
+      0.54,
+      0.64,
+      0.69
     ],
     "upcoming_xd": "2020-08-10",
     "upcoming_dividend_amount": 0.01,
@@ -312926,7 +313017,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.5
       }
     ]
   },
@@ -312940,12 +313031,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.41,
     "low_1m": 0.37,
     "support_levels": [
-      0.25,
-      NaN
+      0.32,
+      0.33,
+      0.36
     ],
     "resistance_levels": [
-      NaN,
-      0.5
+      0.38,
+      0.43,
+      0.46
     ],
     "upcoming_xd": "2026-04-29",
     "upcoming_dividend_amount": 0.01,
@@ -313475,7 +313568,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.37
       }
     ]
   },
@@ -313489,12 +313582,10 @@ var STOCKS_DATABASE = {
     "high_1m": 4.82,
     "low_1m": 4.7,
     "support_levels": [
-      4.42,
-      NaN
+      4.63
     ],
     "resistance_levels": [
-      NaN,
-      4.98
+      4.9
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.08,
@@ -314024,7 +314115,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.74
       }
     ]
   },
@@ -314039,11 +314130,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.11,
     "support_levels": [
       0.11,
-      NaN
+      0.11
     ],
     "resistance_levels": [
-      NaN,
-      0.24
+      0.13,
+      0.14,
+      0.17
     ],
     "upcoming_xd": "2023-10-04",
     "upcoming_dividend_amount": 0.3,
@@ -314573,7 +314665,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.12
       }
     ]
   },
@@ -314587,12 +314679,14 @@ var STOCKS_DATABASE = {
     "high_1m": 1.25,
     "low_1m": 1.01,
     "support_levels": [
-      0.86,
-      NaN
+      0.88,
+      0.93,
+      1.02
     ],
     "resistance_levels": [
-      NaN,
-      1.36
+      1.08,
+      1.18,
+      1.22
     ],
     "upcoming_xd": "2025-04-29",
     "upcoming_dividend_amount": 0.18,
@@ -315114,7 +315208,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.04
       }
     ]
   },
@@ -315128,12 +315222,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.28,
     "low_1m": 0.25,
     "support_levels": [
-      0.24,
-      NaN
+      0.25,
+      0.26
     ],
     "resistance_levels": [
-      NaN,
-      0.34
+      0.28,
+      0.29,
+      0.3
     ],
     "upcoming_xd": "2022-03-11",
     "upcoming_dividend_amount": 0.01,
@@ -315631,7 +315726,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.27
       }
     ]
   },
@@ -315645,12 +315740,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.68,
     "low_1m": 0.45,
     "support_levels": [
-      0.13,
-      NaN
+      0.17,
+      0.36,
+      0.45
     ],
     "resistance_levels": [
-      NaN,
-      0.68
+      0.58,
+      0.61
     ],
     "upcoming_xd": "2022-03-09",
     "upcoming_dividend_amount": 0.1,
@@ -316148,7 +316244,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.55
       }
     ]
   },
@@ -316776,11 +316872,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.5,
     "support_levels": [
       0.46,
-      NaN
+      0.49
     ],
     "resistance_levels": [
-      NaN,
-      0.63
+      0.52,
+      0.55,
+      0.59
     ],
     "upcoming_xd": "2026-03-13",
     "upcoming_dividend_amount": 0.01,
@@ -317310,7 +317407,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.51
       }
     ]
   },
@@ -317320,15 +317417,16 @@ var STOCKS_DATABASE = {
     "business_summary": "S 11 Group Public Company Limited, through its subsidiary, engages in the hire-purchase of motorcycles and motorcycle registration loans to individuals in Thailand. The company offers motorcycle hire-purchase and personal loans. It also provides after-sales services, including registration tax renewal and insurance services. S 11 Group Public Company Limited was founded in 2011 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.6,
     "pe_ratio": 6.05,
-    "dividend_yield": 6.55,
+    "dividend_yield": 6.52,
     "high_1m": 4.66,
     "low_1m": 4.2,
     "support_levels": [
-      2.96,
-      NaN
+      3.81,
+      4.15,
+      4.27
     ],
     "resistance_levels": [
-      NaN,
+      4.83,
       4.83
     ],
     "upcoming_xd": "2026-11-23",
@@ -317859,7 +317957,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.6
       }
     ]
   },
@@ -317871,14 +317969,13 @@ var STOCKS_DATABASE = {
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 6.94,
-    "low_1m": 6.46,
+    "low_1m": 6.1,
     "support_levels": [
-      6.25,
-      NaN
+      6.1,
+      5.87
     ],
     "resistance_levels": [
-      NaN,
-      7.3
+      7.15
     ],
     "upcoming_xd": "2025-03-11",
     "upcoming_dividend_amount": 0.08,
@@ -318388,7 +318485,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 6.18
       }
     ]
   },
@@ -318402,12 +318499,12 @@ var STOCKS_DATABASE = {
     "high_1m": 4.62,
     "low_1m": 3.24,
     "support_levels": [
-      2.86,
-      NaN
+      3.48,
+      4.42
     ],
     "resistance_levels": [
-      NaN,
-      5.3
+      4.69,
+      4.99
     ],
     "upcoming_xd": "2025-11-27",
     "upcoming_dividend_amount": 0.05,
@@ -318937,7 +319034,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.62
       }
     ]
   },
@@ -318947,16 +319044,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Sabina Public Company Limited, together with its subsidiaries, manufactures and sells readymade clothes for women in Thailand and internationally. The company offers underwear, function bras, shape wear, and swimwear for children's, pre-teens', teenagers, working women, young women, and older women under the Sabina, PRETTY, PERFECT bra, Forever Young, Sbn SPORT, TWENTY FIVE, MODERN V, DoommSoft, DoommDoomm, SABINA kids, MATERNITY, mad moiselle INTIMATES, MAGGIE MAE, SABINA SWIM, wearever, bratops., Shapewear, movv, PANTY ZONE, SABINA accessories, and Cris's Collection brands. It sells its products through department stores, modern trade outlets, and various shops, as well as online platforms, catalogs, and TV sales. The company exports its products to the Philippines. It also invests in other companies. The company was formerly known as J&D Apparel Public Company Limited and changed its name to Sabina Public Company Limited in May 2007. Sabina Public Company Limited was incorporated in 1995 and is headquartered in Hankha, Thailand.",
     "current_price": 15.5,
     "pe_ratio": 13.03,
-    "dividend_yield": 7.46,
+    "dividend_yield": 7.48,
     "high_1m": 15.6,
     "low_1m": 15.25,
     "support_levels": [
-      14.0,
-      NaN
+      14.38,
+      15.29
     ],
     "resistance_levels": [
-      NaN,
-      16.51
+      16.14
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.58,
@@ -319486,7 +319582,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 15.5
       }
     ]
   },
@@ -319501,11 +319597,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.3,
     "support_levels": [
       0.29,
-      NaN
+      0.3
     ],
     "resistance_levels": [
-      NaN,
-      0.48
+      0.34,
+      0.35,
+      0.4
     ],
     "upcoming_xd": "2025-08-26",
     "upcoming_dividend_amount": 0.01,
@@ -320007,7 +320104,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.31
       }
     ]
   },
@@ -320022,11 +320119,12 @@ var STOCKS_DATABASE = {
     "low_1m": 4.36,
     "support_levels": [
       4.36,
-      NaN
+      4.27
     ],
     "resistance_levels": [
-      NaN,
-      6.68
+      5.35,
+      5.8,
+      5.95
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.41,
@@ -320528,7 +320626,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.5
       }
     ]
   },
@@ -320538,16 +320636,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Saksiam Leasing Public Company Limited provides financial services in Thailand. It operates through Hire-purchase and Personal Loan, and Others segments. The company offers personal and secured loans, nano finance under supervision, and hire purchase loans. It also sells and trades drone equipment and agricultural drones. In addition, the company engages in the production and sales of solar energy; and renewable energy business. Saksiam Leasing Public Company Limited was incorporated in 1995 and is headquartered in Uttaradit, Thailand.",
     "current_price": 3.08,
     "pe_ratio": 7.16,
-    "dividend_yield": 6.45,
+    "dividend_yield": 6.49,
     "high_1m": 3.12,
     "low_1m": 3.04,
     "support_levels": [
-      2.9,
-      NaN
+      2.91,
+      3.06
     ],
     "resistance_levels": [
-      NaN,
-      3.76
+      3.16,
+      3.48,
+      3.67
     ],
     "upcoming_xd": "2026-04-29",
     "upcoming_dividend_amount": 0.2,
@@ -321061,7 +321160,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.08
       }
     ]
   },
@@ -321071,16 +321170,18 @@ var STOCKS_DATABASE = {
     "business_summary": "Salee Industry Public Company Limited, together with its subsidiaries, manufactures and distributes plastic supplies, parts, tools, and equipment primarily in Thailand. It operates through Manufacture and Distribution of Plastic Parts; Label Printing Service; Manufacture and Distribution of Household Plastic Supplies; and Manufacture and Distribution of Religious Supplies segments. The company offers mold, injection, and vacuum parts, as well as corrugated plastic containers. The company was founded in 1993 and is based in Pathum Thani, Thailand.",
     "current_price": 0.49,
     "pe_ratio": 9.8,
-    "dividend_yield": 2.5,
+    "dividend_yield": 2.45,
     "high_1m": 0.53,
     "low_1m": 0.46,
     "support_levels": [
-      0.33,
-      NaN
+      0.34,
+      0.37,
+      0.48
     ],
     "resistance_levels": [
-      NaN,
-      0.72
+      0.59,
+      0.61,
+      0.68
     ],
     "upcoming_xd": "2026-04-29",
     "upcoming_dividend_amount": 0.01,
@@ -321610,7 +321711,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.49
       }
     ]
   },
@@ -322144,16 +322245,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Samart Corporation Public Company Limited engages in the design, installation, and sale of telecommunications systems and equipment in Thailand, Cambodia, and internationally. It operates through the Digital ICT Solution, Digital Communications, and Utilities and Transportation segments. The Digital ICT Solution segment offers telecommunications and IT network system services, including satellite communications solutions, digital communication networks, DWDM/MPLS, SD-WAN solutions, and digital trunked radio systems; enhanced technology solutions comprising advanced security, cyber security, advanced metering infrastructure, energy management, cloud and data center, e-document and data management, and big data analytics solutions; and business application solutions, such as ERP, core banking systems, e-payment, electronic data interchange, and e-learning solutions. The Digital Communications segment provides digital trunked radio systems (DTRS) and co-tower rental services for mobile operators; and digital content, such as news and entertainment content, fortunetelling, and sports services, as well as VDO streaming, real-time interactions, and one-on-one consultation services. The Utilities and Transportation segment offers aviation solutions, including air traffic control services; construction and maintenance services for high-voltage substations and transmission systems; and other solutions and manufacturing services comprising excise tax collection services (direct coding), and comprehensive security and audio-visual communication systems, as well as design and manufacturing services for metal products. Samart Corporation Public Company Limited was founded in 1989 and is based in Nonthaburi, Thailand.",
     "current_price": 5.24,
     "pe_ratio": 8.59,
-    "dividend_yield": 5.41,
+    "dividend_yield": 5.34,
     "high_1m": 5.48,
-    "low_1m": 5.18,
+    "low_1m": 5.1,
     "support_levels": [
-      4.86,
-      NaN
+      5.14
     ],
     "resistance_levels": [
-      NaN,
-      6.37
+      5.46,
+      5.73,
+      6.03
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.14,
@@ -322683,7 +322784,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 5.24
       }
     ]
   },
@@ -322693,16 +322794,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Sammakorn Public Company Limited, together with its subsidiaries, engages in the real estate development business in Thailand. It operates through four segments: Real Estate Development; Rental; Service; and Restaurant and Bakery. The company develops single houses, townhomes, home offices, condominiums, and upcountry projects. It is also involved in developing land into community malls; provision of real estate management and other related services; and operating food and beverage restaurants. The company was founded in 1970 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.63,
     "pe_ratio": null,
-    "dividend_yield": 3.13,
+    "dividend_yield": 3.17,
     "high_1m": 0.67,
     "low_1m": 0.6,
     "support_levels": [
       0.6,
-      NaN
+      0.6
     ],
     "resistance_levels": [
-      NaN,
-      1.04
+      0.7,
+      0.73,
+      0.84
     ],
     "upcoming_xd": "2026-04-29",
     "upcoming_dividend_amount": 0.02,
@@ -323232,7 +323334,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.63
       }
     ]
   },
@@ -323242,16 +323344,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Samart Telcoms Public Company Limited engages in the integrated telecommunications, communication network, and information technology businesses in Thailand. The company operates through three segments: Network Infrastructure Solutions, Enhanced Technology Solutions, and Business Application. The Network Infrastructure Solutions segment provides solutions for telecommunications and data communication networks comprising consultation, survey, design, installation and implementation, and system management services, as well as professional maintenance services for wired and wireless networks, including core networks, access networks, network equipment and end devices, and various communications services through high-speed networks and satellite communications. The Enhanced Technology Solutions segment offers solutions, such as consultation, engineering design and software development, installation, project management, management, and maintenance services for information technology systems consists of advanced systems customization. The Business Application segment provides advanced software application services for the corporate and public sector client operations. In addition, it is involved in the design and installation of communication network, and enterprise resource planning system and integrated ERP solution for government and public sectors; electronic payment system and data interchange services; production of software packages; software development services; internet and cloud services; learning management platform; cyber security services; communication equipment and computer distribution activities; repair and maintenance of systems; consultation, design, installation, and maintenance of IT systems; and development of soft application, including e-document and data management solution. The company was founded in 1986 and is based in Pathum Thani, Thailand. Samart Telcoms Public Company Limited is a subsidiary of Samart Corporation Public Company Limited.",
     "current_price": 3.14,
     "pe_ratio": 10.83,
-    "dividend_yield": 4.49,
+    "dividend_yield": 4.46,
     "high_1m": 3.26,
     "low_1m": 2.96,
     "support_levels": [
-      2.89,
-      NaN
+      2.96
     ],
     "resistance_levels": [
-      NaN,
-      4.16
+      3.34,
+      3.91
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.07,
@@ -323781,7 +323882,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.14
       }
     ]
   },
@@ -323791,15 +323892,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Sanko Diecasting (Thailand) Public Company Limited manufactures and distributes aluminum parts and molds in Thailand. It offers automotive parts, such as engine, headlamp heatsinks, fan clutch, air compressor, audio heatsink, and other parts; motorcycle parts, including engine, cosmetic, clutch, and frame arm parts; and electric products comprising CCTV, air-conditioner, and washing machine parts, as well as agricultural machinery, engine parts and accessories. The company also provides home decoration products for modern, antique, sculpture, buddhist, and portrait styles. It offers its products to automotive industry including automobile and motorcycle manufacturers. Sanko Diecasting (Thailand) Public Company Limited was founded in 1996 and is headquartered in Rayong, Thailand.",
     "current_price": 1.04,
     "pe_ratio": 5.47,
-    "dividend_yield": 4.04,
-    "high_1m": 1.01,
+    "dividend_yield": 3.85,
+    "high_1m": 1.06,
     "low_1m": 0.9,
     "support_levels": [
-      0.76,
-      NaN
+      0.78,
+      0.87,
+      0.9
     ],
     "resistance_levels": [
-      NaN,
+      1.27,
+      1.35,
       1.57
     ],
     "upcoming_xd": "2026-05-08",
@@ -324322,7 +324425,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.04
       }
     ]
   },
@@ -324336,12 +324439,12 @@ var STOCKS_DATABASE = {
     "high_1m": 33.1,
     "low_1m": 29.1,
     "support_levels": [
-      26.9,
-      NaN
+      27.61,
+      29.16
     ],
     "resistance_levels": [
-      NaN,
-      36.25
+      32.25,
+      35.59
     ],
     "upcoming_xd": "2026-04-29",
     "upcoming_dividend_amount": 1.75,
@@ -324871,7 +324974,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 31.8
       }
     ]
   },
@@ -324881,15 +324984,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Somboon Advance Technology Public Company Limited, together with its subsidiaries, engages in the manufacturing and sale of automotive parts for pickup and trucks, passenger cars, and agricultural machinery in Thailand. The company operates through Axles and Trunnion Shafts, and Other Auto Parts and Others segments. It offers exhaust manifold, camshaft, flywheel, stabilizer bar, inner shaft, brake disc, coil spring, leaf spring, brake drum, and axle shaft. The company also provides tractor parts, such as case bevel gear, case front gear, cover front axle, holder front, case front axle, holder rear, manifold exhaust, case rear, case break, and case hyd. cylinder; and combine harvester parts, including v-pulley, gear case, knift guard, ass'y balde, roller guide, roller 180 and 275, guide crawler, frame tension, and case unloader 1, 2, and 3. In addition, it is involved in renting and investing in real estate, as well as researching, analyzing, designing, developing, importing, and selling electric car propulsion structures and batteries. The company serves original equipment manufacturers and replacement equipment manufacturers. It exports its products worldwide, including Asia-Pacific, South America, and Europe. Somboon Advance Technology Public Company Limited was founded in 1995 and is headquartered in Samut Prakan, Thailand.",
     "current_price": 17.4,
     "pe_ratio": 9.83,
-    "dividend_yield": 9.28,
+    "dividend_yield": 9.2,
     "high_1m": 17.65,
     "low_1m": 15.75,
     "support_levels": [
-      12.9,
-      NaN
+      13.08,
+      13.66,
+      15.82
     ],
     "resistance_levels": [
-      NaN,
+      18.27,
       17.65
     ],
     "upcoming_xd": "2026-08-24",
@@ -325420,7 +325524,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 17.4
       }
     ]
   },
@@ -325434,12 +325538,12 @@ var STOCKS_DATABASE = {
     "high_1m": 41.5,
     "low_1m": 40.6,
     "support_levels": [
-      36.83,
-      NaN
+      37.79,
+      38.98,
+      40.59
     ],
     "resistance_levels": [
-      NaN,
-      42.0
+      41.26
     ],
     "upcoming_xd": "2026-04-30",
     "upcoming_dividend_amount": 1.81,
@@ -325969,7 +326073,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 41.0
       }
     ]
   },
@@ -325979,16 +326083,14 @@ var STOCKS_DATABASE = {
     "business_summary": "Samart Aviation Solutions Public Company Limited, an investment holding company, provides air traffic control services in Cambodia, Laos, and Thailand. The company offers air navigation services, including air traffic management, aeronautical communications, aeronautical information services, and flight procedure design services. It also provides programming for billing and payment processing, website design, hardware maintenance, and other IT software solutions. In addition, it is involved in utilities and transportation. The company was formerly known as SamartTransolutions Co., Ltd. The company was founded in 2017 and is headquartered in Pak Kret, Thailand. Samart Aviation Solutions Public Company Limited is a subsidiary of Samart U-Trans Co., Ltd.",
     "current_price": 11.85,
     "pe_ratio": 13.62,
-    "dividend_yield": 7.5,
+    "dividend_yield": 7.59,
     "high_1m": 12.4,
     "low_1m": 10.85,
     "support_levels": [
-      9.81,
-      NaN
+      10.51
     ],
     "resistance_levels": [
-      NaN,
-      12.95
+      12.67
     ],
     "upcoming_xd": "2026-08-20",
     "upcoming_dividend_amount": 0.4,
@@ -326502,7 +326604,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 11.85
       }
     ]
   },
@@ -326516,12 +326618,12 @@ var STOCKS_DATABASE = {
     "high_1m": 22.6,
     "low_1m": 20.4,
     "support_levels": [
-      19.58,
-      NaN
+      19.58
     ],
     "resistance_levels": [
-      NaN,
-      29.79
+      23.47,
+      25.83,
+      29.55
     ],
     "upcoming_xd": "2026-10-06",
     "upcoming_dividend_amount": 0.35,
@@ -327051,7 +327153,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 20.6
       }
     ]
   },
@@ -327599,6 +327701,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 6.4
+      },
+      {
+        "date": "2026-12-18",
+        "close": 6.4
       }
     ]
   },
@@ -327608,16 +327714,17 @@ var STOCKS_DATABASE = {
     "business_summary": "SC Asset Corporation Public Company Limited, together with its subsidiaries, engages in the real estate development business in Thailand. It operates through Real Estates Sales; Rental and Rendering of Services; and Consulting and Management Service segments. The company develops and sells single detached houses, townhomes, condominiums, and office buildings; and rents office and technical buildings. It also provides consulting, management, mental health analysis services using Artificial Intelligence, and healthcare consulting services. SC Asset Corporation Public Company Limited was founded in 1989 and is based in Bangkok, Thailand.",
     "current_price": 1.87,
     "pe_ratio": 5.19,
-    "dividend_yield": 8.6,
+    "dividend_yield": 8.56,
     "high_1m": 1.88,
     "low_1m": 1.76,
     "support_levels": [
-      1.48,
-      NaN
+      1.5,
+      1.57,
+      1.74
     ],
     "resistance_levels": [
-      NaN,
-      2.16
+      1.95,
+      2.12
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.06,
@@ -328147,7 +328254,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.87
       }
     ]
   },
@@ -328161,12 +328268,13 @@ var STOCKS_DATABASE = {
     "high_1m": 1.64,
     "low_1m": 1.43,
     "support_levels": [
-      0.89,
-      NaN
+      0.91,
+      0.97
     ],
     "resistance_levels": [
-      NaN,
-      1.98
+      1.65,
+      1.8,
+      1.9
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.07,
@@ -328696,7 +328804,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.45
       }
     ]
   },
@@ -328706,16 +328814,16 @@ var STOCKS_DATABASE = {
     "business_summary": "SCB X Public Company Limited engages in the banking, consumer and digital finance, and platform and technology businesses in Thailand and internationally. It operates through Corporate, SME, Retail, and Others segments. The company offers commercial banking and associated financial management services; CardX for credit and personal loans; AutoX for vehicle title loans; MONIX for digital lending through the FINNIX app; ABACUS Digital for digital lending through the Money Thunder app; Alpha X for luxury financing services; InnovestX, an integrated investing platform; SCB 10X, a technology investment arm; Token X, an initial coin offering portal; and Point X, a point redemption service. It also engages in the hire purchase, leasing, and refinancing business for cars, motorcycles, and watercraft; title loans; credit cards, personal loans, and nano finance for non-banks; debt collection; life and non-life insurance brokerage; strategic data and AI partner business; AI-powered digital lending platform business; investment in and incubation of tech ventures related to blockchain, digital assets, the Metaverse, Web 3.0, and DeepTech; data analytics business; securities business, including fund management and investment services covering various assets such as Thai and foreign stocks, mutual funds, bonds, and digital assets; asset fractionalization and TKX enterprise solutions; consulting services for digital technology development and solutions; lending and retail lending; asset investigation; and specialized technology services. In addition, the company develops and manages customer loyalty programs; purchases, transfers, and manages non-performing assets from financial institutions and financial business operators; leases office buildings; and provides training and seminars. It serves corporate, commercial, SME, and individual customers, as well as small businesses. SCB X Public Company Limited was founded in 1906 and is headquartered in Bangkok, Thailand.",
     "current_price": 151.0,
     "pe_ratio": 12.07,
-    "dividend_yield": 7.5,
+    "dividend_yield": 7.47,
     "high_1m": 156.0,
     "low_1m": 149.5,
     "support_levels": [
-      123.77,
-      NaN
+      125.73,
+      144.0,
+      148.81
     ],
     "resistance_levels": [
-      NaN,
-      158.0
+      156.33
     ],
     "upcoming_xd": "2026-09-08",
     "upcoming_dividend_amount": 2.0,
@@ -329241,7 +329349,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 151.0
       }
     ]
   },
@@ -329251,16 +329359,18 @@ var STOCKS_DATABASE = {
     "business_summary": "The Siam Cement Public Company Limited, together with its subsidiaries, operates in the cement and building materials, chemicals, and packaging businesses in Thailand and internationally. It operates through SCG Cement and Green Solutions; SCG Smart Living and SCG Distribution and Retail; SCG Decor; SCG Chemicals; SCGP; and Other segments. The SCG Cement and Green Solutions segment produces cement, concrete products, and refractory cement, manages natural resource utilization. The SCG Smart Living and SCG Distribution and Retail segment manufactures building materials, including roof, ceiling and wall, fiberglass insulation, wood substitute, landscape, lightweight concrete block, paint, including smart solutions for home and building, and energy management, etc. This segment also distributes and retails cement, building materials, and other home and living products, as well as provides international supply chain solutions; and invests in logistics business. The SCG Decor segment produces and distributes ceramic tiles, sanitary ware, and related products, services, and solutions. The SCG Chemicals segment manufactures and sells olefins, polyolefins, vinyl, other chemical products, as well as provides industrial services and solutions. The SCGP segment engages in the integrated packaging of fiber packaging, packaging paper, consumer and performance packaging, and medical supplies and labware; and recycling of packaging material. This segment is also involved in the fibrous business comprising foodservice packaging, and pulp and paper products. The Other segment engages in the clean energy, pertinent technologies, and investment in other businesses. The Siam Cement Public Company Limited was founded in 1913 and is headquartered in Bangkok, Thailand.",
     "current_price": 237.0,
     "pe_ratio": 17.29,
-    "dividend_yield": 2.97,
+    "dividend_yield": 2.95,
     "high_1m": 241.0,
     "low_1m": 221.0,
     "support_levels": [
-      158.9,
-      NaN
+      162.31,
+      222.01,
+      233.86
     ],
     "resistance_levels": [
-      NaN,
-      278.0
+      244.71,
+      262.0,
+      269.0
     ],
     "upcoming_xd": "2026-08-05",
     "upcoming_dividend_amount": 3.5,
@@ -329790,7 +329900,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 237.0
       }
     ]
   },
@@ -329804,12 +329914,12 @@ var STOCKS_DATABASE = {
     "high_1m": 154.0,
     "low_1m": 150.0,
     "support_levels": [
-      130.85,
-      NaN
+      134.75,
+      139.3,
+      150.4
     ],
     "resistance_levels": [
-      NaN,
-      156.5
+      153.88
     ],
     "upcoming_xd": "2026-08-18",
     "upcoming_dividend_amount": 4.0,
@@ -330339,7 +330449,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 153.0
       }
     ]
   },
@@ -330353,12 +330463,13 @@ var STOCKS_DATABASE = {
     "high_1m": 2.44,
     "low_1m": 2.26,
     "support_levels": [
-      2.0,
-      NaN
+      2.14,
+      2.24
     ],
     "resistance_levels": [
-      NaN,
-      3.22
+      2.7,
+      2.8,
+      2.92
     ],
     "upcoming_xd": "2025-04-30",
     "upcoming_dividend_amount": 0.05,
@@ -330888,7 +330999,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.38
       }
     ]
   },
@@ -330898,15 +331009,16 @@ var STOCKS_DATABASE = {
     "business_summary": "SCG Decor Public Company Limited, through its subsidiaries, produces and distributes ceramic tiles, sanitary ware, and other related products and services in Thailand, Vietnam, and internationally. The company operates through two segments, Decor Surfaces Business and Bathroom Business. It offers faucets and fittings, porcelain tiles, floor and wall tiles, tile adhesive, and grout products. The company also provides stone vinyl and plastic composite products, and vinyl tile products. It provides its products under the Italia Espana, COTTO, CAMPANA, SOSUCO, LT by COTTO, Prema, Prime, Premier, MARIWASA, Luxuria PORCLELAIN TILES, KIA, and Impresso CERAMICS brands. The company was formerly known as SCG Building Materials Company Limited and changed its name to SCG Decor Company Limited in February 2023. The company was incorporated in 2023 and is headquartered in Bangkok, Thailand. SCG Decor Public Company Limited is a subsidiary of The Siam Cement Public Company Limited.",
     "current_price": 7.02,
     "pe_ratio": 26.0,
-    "dividend_yield": 4.37,
+    "dividend_yield": 4.42,
     "high_1m": 7.2,
     "low_1m": 5.64,
     "support_levels": [
-      4.29,
-      NaN
+      4.61,
+      4.84,
+      5.28
     ],
     "resistance_levels": [
-      NaN,
+      7.37,
       7.2
     ],
     "upcoming_xd": "2026-08-04",
@@ -331421,7 +331533,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 7.02
       }
     ]
   },
@@ -331431,16 +331543,18 @@ var STOCKS_DATABASE = {
     "business_summary": "SCG Packaging Public Company Limited provides consumer packaging solutions in Thailand, Vietnam, Indonesia, China, and internationally. It operates through Integrated Packaging Business, Fibrous Business, and Recycling Business and Corporate segments. The Integrated Packaging segment offers fiber packaging, such as corrugated containers; retail display packaging; packaging paper products, including containerboard, coated duplex board, and sack kraft; and plasterboard liners. This segment also offers consumer and performance packaging comprising flexible packaging products; flexible packaging; rigid packaging products; and medical supplies and labware. Its Fibrous Business segment provides food service; pulp; and paper products. The Recycling Business and Others segment offers packaging materials recycling and investment services. The company was formerly known as SCG Paper Public Company Limited and changed its name to SCG Packaging Public Company Limited in June 2015. The company was founded in 1975 and is based in Bangkok, Thailand. SCG Packaging Public Company Limited is a subsidiary of The Siam Cement Public Company Limited.",
     "current_price": 24.1,
     "pe_ratio": 14.79,
-    "dividend_yield": 3.29,
+    "dividend_yield": 3.32,
     "high_1m": 26.5,
     "low_1m": 23.5,
     "support_levels": [
-      14.93,
-      NaN
+      16.78,
+      19.1,
+      22.99
     ],
     "resistance_levels": [
-      NaN,
-      32.25
+      25.66,
+      31.25,
+      32.0
     ],
     "upcoming_xd": "2026-08-04",
     "upcoming_dividend_amount": 0.4,
@@ -331970,7 +332084,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 24.1
       }
     ]
   },
@@ -331985,11 +332099,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.6,
     "support_levels": [
       0.6,
-      NaN
+      0.58
     ],
     "resistance_levels": [
-      NaN,
-      1.05
+      0.9,
+      0.96,
+      0.98
     ],
     "upcoming_xd": "2020-03-06",
     "upcoming_dividend_amount": 0.02,
@@ -332499,7 +332614,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.61
       }
     ]
   },
@@ -332509,16 +332624,18 @@ var STOCKS_DATABASE = {
     "business_summary": "S.C.L Motor Part Public Company Limited engages in the distribution of motor parts and spare parts in Thailand. The company offers engine spare parts, including gasket seals, belts, crankshafts, pistons, connecting rods, valve and related parts, engine and transmission mounts, water pumps and valves, radiators and related parts, turbo systems, and injection and delivery systems. It also provides engine, fuel, air, and transmission filters, as well as water separator; and engine and gear oil, radiator coolant, and other products. In addition, it provides clutch discs, plates, bearings, master cylinders and repair kits; gears, seals, related bearings, and gear levers and cables; and brake pads, repair kits, and related parts. Further, the company offers lower ball and steering ball joints, shock absorbers, spring coils, shock absorber mounts, and bearings and other parts; bumpers, fenders and other body parts, front and rear doors and related parts, windshields, door windows, side mirrors, console and interior bodies, spoilers, skirts, accessories, stickers, and markings; head, tail, and fog lights; and turn signals, alternators, starter motors, wirings, relays and fuses, spark plugs and ignition systems, air conditioning spare parts, switches, sensors, and devices. The company was incorporated in 1964 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.56,
     "pe_ratio": 7.09,
-    "dividend_yield": 8.68,
+    "dividend_yield": 8.85,
     "high_1m": 1.71,
     "low_1m": 1.55,
     "support_levels": [
-      1.09,
-      NaN
+      1.14,
+      1.39,
+      1.51
     ],
     "resistance_levels": [
-      NaN,
-      1.93
+      1.64,
+      1.72,
+      1.85
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.05,
@@ -333024,7 +333141,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.56
       }
     ]
   },
@@ -333038,12 +333155,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.13,
     "low_1m": 0.11,
     "support_levels": [
-      0.1,
-      NaN
+      0.11
     ],
     "resistance_levels": [
-      NaN,
-      0.18
+      0.13,
+      0.14,
+      0.15
     ],
     "upcoming_xd": "2024-08-21",
     "upcoming_dividend_amount": 0.04,
@@ -333565,7 +333682,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.12
       }
     ]
   },
@@ -333579,12 +333696,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.43,
     "low_1m": 0.39,
     "support_levels": [
-      0.3,
-      NaN
+      0.34,
+      0.39
     ],
     "resistance_levels": [
-      NaN,
-      0.54
+      0.41,
+      0.43,
+      0.45
     ],
     "upcoming_xd": "2024-05-07",
     "upcoming_dividend_amount": 0.01,
@@ -334110,7 +334228,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.4
       }
     ]
   },
@@ -334120,15 +334238,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Southern Concrete Pile Public Company Limited manufactures, sells, installs, and services prestressed concrete products in Thailand. The company offers prestressed concrete products comprising prestressed concrete piles, prestressed concrete spun piles, prestressed concrete slaps, prestressed plank girders, and retaining prestressed concrete piles. It also provides electricity concrete products, such as prestressed concrete poles, cross-arms, and stabs, as well as prestressed anchors and pole foundations; and precasted concrete products, including concrete flooring tiles, concrete mortar flooring tiles, concrete paving blocks, round big curbs, precast reinforced concrete, and main-hold, as well as precast rectangular reinforced concrete pipes. In addition, the company provides pilling services, such as pure drive, pre-bore, auger press with final drive, hydraulic static pile driver or jack in pile, and auger press with toe-grouting. Southern Concrete Pile Public Company Limited was incorporated in 1979 and is headquartered in Bangkok, Thailand.",
     "current_price": 9.92,
     "pe_ratio": 9.45,
-    "dividend_yield": 10.12,
+    "dividend_yield": 10.08,
     "high_1m": 9.98,
     "low_1m": 9.48,
     "support_levels": [
-      7.08,
-      NaN
+      7.95,
+      8.99,
+      9.3
     ],
     "resistance_levels": [
-      NaN,
+      10.42,
       9.98
     ],
     "upcoming_xd": "2026-03-12",
@@ -334659,7 +334778,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 9.92
       }
     ]
   },
@@ -334674,10 +334793,10 @@ var STOCKS_DATABASE = {
     "low_1m": 0.01,
     "support_levels": [
       0.01,
-      NaN
+      0.02
     ],
     "resistance_levels": [
-      NaN,
+      0.03,
       0.04
     ],
     "upcoming_xd": "2015-08-24",
@@ -335208,7 +335327,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.02
       }
     ]
   },
@@ -335218,16 +335337,18 @@ var STOCKS_DATABASE = {
     "business_summary": "SiamEast Solutions Public Company Limited engages in the procurement and distribution of industrial products and services for water, liquids, slurries, and related equipment to industrial factories in Thailand. It operates through five segments: Technology Business and Pump Systems, Piping Process Management Business, Innovative Materials Business, Service Business, and Utilities Business and Power. The company involved in the distribution of pumping system and piping solutions, materials, process equipment, as well as medical supplies. It also provides installation, commissioning, test run, repair, and overhaul services for pump, equipment, and floor coating; hot, cold, and sound insulation services; design and installation of galvanized steel pipes coated with polyethylene, HDPE plastic pipes, PP-R, UPVC, CPVC, or glass reinforced epoxy pipes; and pump energy audit services. In addition, the company engages in the production and providing pipe and industrial tank repair services, metal fabrication and custom engineering, and investment activities. Solutions Public Company Limited was founded in 1993 and is headquartered in Mueang Rayong, Thailand.",
     "current_price": 0.42,
     "pe_ratio": 10.5,
-    "dividend_yield": 6.46,
+    "dividend_yield": 6.31,
     "high_1m": 0.43,
     "low_1m": 0.4,
     "support_levels": [
-      0.38,
-      NaN
+      0.39,
+      0.4,
+      0.42
     ],
     "resistance_levels": [
-      NaN,
-      0.57
+      0.47,
+      0.5,
+      0.55
     ],
     "upcoming_xd": "2026-03-11",
     "upcoming_dividend_amount": 0.03,
@@ -335757,7 +335878,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.42
       }
     ]
   },
@@ -335767,16 +335888,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Seafco Public Company Limited, together with its subsidiaries, engages in the construction of foundation and general public works in Thailand and internationally. The company offers small and large bored piling services; rectangular, L shape, and T shape barrette piling products for expressways, transmission towers, MRTA subway stations and high-rise buildings; diaphragm walls for deep basements, underpass tunnels, deep shafts, MRTA subway stations, and cut and cover tunnels; and vertical drain installation services. It is also involved in the ground improvement business, including soil improvement, enabling deep mixing, and jet grouting for embankment foundations of highways, canals, riverbanks, tunnel openings, etc. Seafco Public Company Limited was incorporated in 1974 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.54,
     "pe_ratio": 5.52,
-    "dividend_yield": 7.81,
+    "dividend_yield": 7.87,
     "high_1m": 2.72,
     "low_1m": 2.36,
     "support_levels": [
-      1.82,
-      NaN
+      2.19,
+      2.28,
+      2.42
     ],
     "resistance_levels": [
-      NaN,
-      3.06
+      2.97
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.08,
@@ -336306,7 +336427,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.54
       }
     ]
   },
@@ -336314,7 +336435,7 @@ var STOCKS_DATABASE = {
     "symbol": "SEAGATE23",
     "name": "Seagate Technology Holdings plc",
     "business_summary": "Seagate Technology Holdings plc engages in providing data storage solutions in Singapore, the United States, the Netherlands, and internationally. The company offers External and internal hard drives; external and internal solid-state drives (SSDs); enterprise hard drives and SSDs; data storage systems; network attached storage (NAS) hard drives; video and analytics hard drives; and hyperscale and cloud solution. It offers its products for Healthcare, Media & Entertainment, Surveillance & Security, and telecommunication industry. The company sells its products primarily to original equipment manufacturers, distributors, and retailers. The company was founded in 1978 and is based in Singapore.",
-    "current_price": 4.36,
+    "current_price": 4.34,
     "pe_ratio": null,
     "dividend_yield": 0.71,
     "high_1m": 4.48,
@@ -337031,7 +337152,7 @@ var STOCKS_DATABASE = {
     "symbol": "SEAGATE80",
     "name": "Seagate Technology Holdings plc",
     "business_summary": "Seagate Technology Holdings plc engages in providing data storage solutions in Singapore, the United States, the Netherlands, and internationally. The company offers External and internal hard drives; external and internal solid-state drives (SSDs); enterprise hard drives and SSDs; data storage systems; network attached storage (NAS) hard drives; video and analytics hard drives; and hyperscale and cloud solution. It offers its products for Healthcare, Media & Entertainment, Surveillance & Security, and telecommunication industry. The company sells its products primarily to original equipment manufacturers, distributors, and retailers. The company was founded in 1978 and is based in Singapore.",
-    "current_price": 2.32,
+    "current_price": 2.34,
     "pe_ratio": null,
     "dividend_yield": 1.32,
     "high_1m": 2.36,
@@ -337328,16 +337449,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Sea Oil Public Company Limited engages in the retail sale of fuel and lubricant oils, and related products in Thailand and internationally. It offers high-speed diesel oil, marine fuels, lubricants, and benzene. The company also provides catering and supply management, and other services for sea habitation and marine and offshore oil rigs, and gas for onshore and offshore; and leases a solvent and petrochemical factory. It serves tankers, fishery boats, and reefer vessels, as well as land customers, factories, land transportation, and buses. The company was incorporated in 1997 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.38,
     "pe_ratio": 6.04,
-    "dividend_yield": 5.88,
+    "dividend_yield": 5.92,
     "high_1m": 3.52,
     "low_1m": 3.26,
     "support_levels": [
-      2.78,
-      NaN
+      3.0,
+      3.14,
+      3.29
     ],
     "resistance_levels": [
-      NaN,
-      4.0
+      3.43,
+      3.69
     ],
     "upcoming_xd": "2026-11-26",
     "upcoming_dividend_amount": 0.1,
@@ -337867,7 +337989,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.38
       }
     ]
   },
@@ -337876,17 +337998,16 @@ var STOCKS_DATABASE = {
     "name": "nForce Secure Public Company Limited",
     "business_summary": "nForce Secure Public Company Limited operates as a specialty distributor of IT security, information management, network solutions, and cloud security in Thailand. It sells computer hardware and software, all related equipment, and network communication equipment and software. The company also offers application, cloud, email, endpoint, network, and PDPA and data security software products; identity and access management, network performance and monitoring, network operating platform solutions; and AI and OT security, cyber risk exposure management, cyber threat intelligence, and others. In addition, it is involved in the development of enterprise software; and provides project management, business consulting, risk assessment, and planning and training services. Further, the company offers installation and support services, as well as products training services. The company was founded in 2005 and is headquartered in Bangkok, Thailand.",
     "current_price": 13.6,
-    "pe_ratio": 13.74,
-    "dividend_yield": 7.46,
-    "high_1m": 13.6,
+    "pe_ratio": 14.02,
+    "dividend_yield": 7.35,
+    "high_1m": 13.95,
     "low_1m": 11.85,
     "support_levels": [
-      10.93,
-      NaN
+      11.37,
+      12.35
     ],
     "resistance_levels": [
-      NaN,
-      16.5
+      15.3
     ],
     "upcoming_xd": "2026-03-12",
     "upcoming_dividend_amount": 1.0,
@@ -338400,7 +338521,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 13.6
       }
     ]
   },
@@ -338409,17 +338530,18 @@ var STOCKS_DATABASE = {
     "name": "SEI Medical Public Company Limited",
     "business_summary": "SEI Medical Public Company Limited engages in the distribution of scientific instruments and medical equipment in Thailand. The company offers endoscopy, surgical, aesthetic, neonatal care, and laboratory equipment. It is also involved in the service and medical equipment lease contract businesses. The company was founded in 1986 and is based in Bangkok, Thailand.",
     "current_price": 1.6,
-    "pe_ratio": 8.89,
-    "dividend_yield": 6.92,
+    "pe_ratio": 20.0,
+    "dividend_yield": 6.88,
     "high_1m": 1.69,
     "low_1m": 1.5,
     "support_levels": [
-      1.49,
-      NaN
+      1.5,
+      1.56
     ],
     "resistance_levels": [
-      NaN,
-      2.57
+      1.81,
+      2.06,
+      2.18
     ],
     "upcoming_xd": "2026-03-12",
     "upcoming_dividend_amount": 0.11,
@@ -338917,7 +339039,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.6
       }
     ]
   },
@@ -338928,15 +339050,15 @@ var STOCKS_DATABASE = {
     "current_price": 3.2,
     "pe_ratio": 10.0,
     "dividend_yield": 1.1,
-    "high_1m": 3.2,
+    "high_1m": 3.24,
     "low_1m": 2.72,
     "support_levels": [
-      2.31,
-      NaN
+      2.74,
+      2.94,
+      3.11
     ],
     "resistance_levels": [
-      NaN,
-      3.34
+      3.29
     ],
     "upcoming_xd": "2026-05-06",
     "upcoming_dividend_amount": 0.04,
@@ -339466,7 +339588,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.2
       }
     ]
   },
@@ -339481,11 +339603,12 @@ var STOCKS_DATABASE = {
     "low_1m": 1.25,
     "support_levels": [
       1.25,
-      NaN
+      1.2
     ],
     "resistance_levels": [
-      NaN,
-      1.96
+      1.69,
+      1.77,
+      1.81
     ],
     "upcoming_xd": "2026-05-13",
     "upcoming_dividend_amount": 0.14,
@@ -340015,7 +340138,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.26
       }
     ]
   },
@@ -340025,16 +340148,16 @@ var STOCKS_DATABASE = {
     "business_summary": "SEN X Public Company Limited engages in the property development business in Thailand. The company provides property and common area management services, such as condominium juristic persons, housing estates, commercial buildings, warehouses, and shopping centers, as well as projects related to hotel and residential business; domestic and international project sales agent business; buying and selling of land and real estate services; residential service and digital platform business; real estate investment and business matching services; and real estate rental management service business. It also operates retail and residential service business under the Smartify Home and SEN PROP application brand; provides real estate brokerage and agency services; and decoration and amenity sourcing services. The company was formerly known as SENA J Property Public Company Limited and changed its name to SEN X Public Company Limited in May 2023. SEN X Public Company Limited was founded in 2010 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.21,
     "pe_ratio": 21.0,
-    "dividend_yield": 2.35,
+    "dividend_yield": 2.24,
     "high_1m": 0.23,
     "low_1m": 0.2,
     "support_levels": [
-      0.19,
-      NaN
+      0.2
     ],
     "resistance_levels": [
-      NaN,
-      0.31
+      0.22,
+      0.23,
+      0.24
     ],
     "upcoming_xd": "2026-05-12",
     "upcoming_dividend_amount": 0.0,
@@ -340556,7 +340679,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.21
       }
     ]
   },
@@ -340570,12 +340693,13 @@ var STOCKS_DATABASE = {
     "high_1m": 3.04,
     "low_1m": 2.84,
     "support_levels": [
-      2.58,
-      NaN
+      2.62,
+      2.85
     ],
     "resistance_levels": [
-      NaN,
-      3.34
+      3.0,
+      3.15,
+      3.26
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.17,
@@ -341105,7 +341229,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.98
       }
     ]
   },
@@ -341115,16 +341239,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Shrinkflex (Thailand) Public Company Limited manufactures and distributes shrink sleeve labels in Thailand. It offers gravure and digital printing systems, green and flexible packaging, service, and stretch film products and solutions. The company also exports its products. Shrinkflex (Thailand) Public Company Limited was incorporated in 2007 and is headquartered in Chachoengsao, Thailand.",
     "current_price": 1.43,
     "pe_ratio": 11.0,
-    "dividend_yield": 4.93,
+    "dividend_yield": 4.9,
     "high_1m": 1.48,
     "low_1m": 1.34,
     "support_levels": [
-      1.33,
-      NaN
+      1.39
     ],
     "resistance_levels": [
-      NaN,
-      2.11
+      1.52,
+      1.98
     ],
     "upcoming_xd": "2026-03-19",
     "upcoming_dividend_amount": 0.07,
@@ -341638,7 +341761,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.43
       }
     ]
   },
@@ -341652,12 +341775,13 @@ var STOCKS_DATABASE = {
     "high_1m": 1.68,
     "low_1m": 1.41,
     "support_levels": [
-      0.7,
-      NaN
+      0.81,
+      1.47,
+      1.53
     ],
     "resistance_levels": [
-      NaN,
-      2.26
+      1.87,
+      2.16
     ],
     "upcoming_xd": "2023-04-27",
     "upcoming_dividend_amount": 0.11,
@@ -342151,7 +342275,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.61
       }
     ]
   },
@@ -342165,12 +342289,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.16,
     "low_1m": 0.13,
     "support_levels": [
-      0.11,
-      NaN
+      0.12,
+      0.13
     ],
     "resistance_levels": [
-      NaN,
-      0.22
+      0.15,
+      0.16,
+      0.19
     ],
     "upcoming_xd": "1997-04-24",
     "upcoming_dividend_amount": null,
@@ -342659,7 +342784,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.14
       }
     ]
   },
@@ -342673,12 +342798,13 @@ var STOCKS_DATABASE = {
     "high_1m": 8.0,
     "low_1m": 7.4,
     "support_levels": [
-      6.9,
-      NaN
+      7.05,
+      7.76
     ],
     "resistance_levels": [
-      NaN,
-      9.65
+      8.02,
+      8.9,
+      9.55
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.2,
@@ -343208,7 +343334,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 7.9
       }
     ]
   },
@@ -343755,6 +343881,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 42.0
+      },
+      {
+        "date": "2026-12-18",
+        "close": 42.0
       }
     ]
   },
@@ -343764,16 +343894,14 @@ var STOCKS_DATABASE = {
     "business_summary": "Shin-Etsu Chemical Co., Ltd. provides infrastructure, electronics, and functional materials in Japan. The company operates through Electronic Materials; Living environment basic materials; Functional materials; and Processing, trading and technical services segments It offers polyvinyl chloride resin, caustic soda, methanol, chloromethanes, and polyvinyl alcohol; and semiconductor silicon, rare earth magnets, semiconductor encapsulating materials, LED packaging materials, photoresists, photomask blanks, and synthetic quartz products. The company also sells silicones, cellulose derivatives, silicon metal, synthetic pheromones, vinyl chloride-vinyl acetate copolymer, liquid fluoroelastomers, pellicles, and silicon anode material for lithium-ion batteries. In addition, it is involved in the processed plastics; export of technologies and plants; export and import of products; and engineering activities. The company was formerly known as Shin-Etsu Nitrogen Fertilizer Co., Ltd. and changed its name to Shin-Etsu Chemical Co., Ltd. in 1940. Shin-Etsu Chemical Co., Ltd. was incorporated in 1926 and is headquartered in Tokyo, Japan.",
     "current_price": 2.38,
     "pe_ratio": 0.04,
-    "dividend_yield": 1.72,
+    "dividend_yield": 1.71,
     "high_1m": 2.62,
     "low_1m": 2.24,
     "support_levels": [
-      2.24,
-      NaN
+      2.24
     ],
     "resistance_levels": [
-      NaN,
-      3.15
+      2.68
     ],
     "upcoming_xd": "2027-03-30",
     "upcoming_dividend_amount": 0.03,
@@ -344223,7 +344351,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.38
       }
     ]
   },
@@ -344233,16 +344361,16 @@ var STOCKS_DATABASE = {
     "business_summary": "S Hotels and Resorts Public Company Limited, together with its subsidiaries, engages in the investment and hospitality businesses. The company offers a portfolio of properties to guests in the Republic of Maldives, the Republic of Fiji, the Republic of Mauritius, the United Kingdom, and Thailand. S Hotels and Resorts Public Company Limited was founded in 2014 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.41,
     "pe_ratio": null,
-    "dividend_yield": 5.0,
+    "dividend_yield": 4.96,
     "high_1m": 1.47,
     "low_1m": 1.38,
     "support_levels": [
-      1.38,
-      NaN
+      1.4
     ],
     "resistance_levels": [
-      NaN,
-      1.9
+      1.47,
+      1.61,
+      1.73
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.01,
@@ -344752,7 +344880,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.41
       }
     ]
   },
@@ -344766,12 +344894,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.85,
     "low_1m": 0.77,
     "support_levels": [
-      0.61,
-      NaN
+      0.65,
+      0.68,
+      0.75
     ],
     "resistance_levels": [
-      NaN,
-      1.12
+      0.8,
+      0.87,
+      0.91
     ],
     "upcoming_xd": "2024-05-10",
     "upcoming_dividend_amount": 0.01,
@@ -345301,7 +345431,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.79
       }
     ]
   },
@@ -345311,16 +345441,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Silicon Craft Technology Public Company Limited designs, develops, markets, and sells integrated circuits and embedded systems in Thailand and internationally. The company offers industrial IoT, advanced NFC, animal ID, immobilizer, microchips for access and immobilizer systems, livestock management tags, near field communications, and access control and interrogator or reader systems. Its products are used in various applications, such as automotive, live-stock, anti-counterfeiting, smart home and building, medical devices, healthcare, and toys and games. Silicon Craft Technology Public Company Limited was incorporated in 2002 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.92,
     "pe_ratio": 15.37,
-    "dividend_yield": 0.87,
-    "high_1m": 2.9,
+    "dividend_yield": 0.86,
+    "high_1m": 2.92,
     "low_1m": 2.62,
     "support_levels": [
-      2.18,
-      NaN
+      2.27,
+      2.64,
+      2.84
     ],
     "resistance_levels": [
-      NaN,
-      3.72
+      3.19,
+      3.56
     ],
     "upcoming_xd": "2026-05-05",
     "upcoming_dividend_amount": 0.03,
@@ -345834,7 +345965,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.92
       }
     ]
   },
@@ -345845,15 +345976,15 @@ var STOCKS_DATABASE = {
     "current_price": 1.57,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 1.63,
+    "high_1m": 1.64,
     "low_1m": 1.24,
     "support_levels": [
-      0.92,
-      NaN
+      1.12,
+      1.24,
+      1.34
     ],
     "resistance_levels": [
-      NaN,
-      1.66
+      1.61
     ],
     "upcoming_xd": "2025-11-27",
     "upcoming_dividend_amount": 0.09,
@@ -346379,7 +346510,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.57
       }
     ]
   },
@@ -346393,12 +346524,13 @@ var STOCKS_DATABASE = {
     "high_1m": 11.65,
     "low_1m": 9.66,
     "support_levels": [
-      4.1,
-      NaN
+      4.73,
+      9.94,
+      10.4
     ],
     "resistance_levels": [
-      NaN,
-      14.9
+      13.1,
+      14.5
     ],
     "upcoming_xd": "2023-05-03",
     "upcoming_dividend_amount": 0.26,
@@ -346928,7 +347060,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.55
       }
     ]
   },
@@ -346942,11 +347074,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.96,
     "low_1m": 0.88,
     "support_levels": [
-      0.64,
-      NaN
+      0.81,
+      0.84,
+      0.88
     ],
     "resistance_levels": [
-      NaN,
+      0.97,
       0.96
     ],
     "upcoming_xd": "2026-11-27",
@@ -347465,7 +347598,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.92
       }
     ]
   },
@@ -347475,16 +347608,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Sansiri Public Company Limited, together with its subsidiaries, engages in the property development business in Thailand. The company operates through three segments: Property Development Business; Building Management, Project Management, and Real Estate Brokerage Business; and Hotel Business. It develops single houses, townhomes, home offices, and condominium projects. The company also offers property and asset management services, including property brokerage services, property sales management, property development consultancy, and property management activities. In addition, it is involved in agency services and facility management; club management; invests in development of hotel and hospitalities, brokerage, securities dealing, financial advisory, securities underwriting, solar energy platforms, and electric vehicle changing stations; land and housing projects, residential condominium projects, and rental of serviced apartments for rent, and office buildings for rent. Sansiri Public Company Limited was founded in 1984 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.43,
     "pe_ratio": 5.72,
-    "dividend_yield": 9.15,
+    "dividend_yield": 9.09,
     "high_1m": 1.44,
     "low_1m": 1.36,
     "support_levels": [
-      1.18,
-      NaN
+      1.19,
+      1.37
     ],
     "resistance_levels": [
-      NaN,
-      1.5
+      1.46
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.05,
@@ -348014,7 +348146,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.43
       }
     ]
   },
@@ -348028,12 +348160,14 @@ var STOCKS_DATABASE = {
     "high_1m": 23.95,
     "low_1m": 22.1,
     "support_levels": [
-      17.76,
-      NaN
+      17.95,
+      19.7,
+      20.8
     ],
     "resistance_levels": [
-      NaN,
-      27.5
+      23.05,
+      24.1,
+      25.42
     ],
     "upcoming_xd": "2026-03-06",
     "upcoming_dividend_amount": 1.22,
@@ -348563,7 +348697,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 22.65
       }
     ]
   },
@@ -348573,16 +348707,17 @@ var STOCKS_DATABASE = {
     "business_summary": "SISB Public Company Limited provides educational services in Thailand. The company owns and manages Singapore international schools in Thailand. It offers activities, sports and academies, experiential learning, and community services. The company was incorporated in 2001 and is headquartered in Bangkok, Thailand.",
     "current_price": 8.14,
     "pe_ratio": 8.39,
-    "dividend_yield": 6.28,
+    "dividend_yield": 6.27,
     "high_1m": 8.68,
     "low_1m": 8.1,
     "support_levels": [
       8.1,
-      NaN
+      7.73
     ],
     "resistance_levels": [
-      NaN,
-      13.2
+      9.17,
+      10.8,
+      12.82
     ],
     "upcoming_xd": "2026-03-06",
     "upcoming_dividend_amount": 0.51,
@@ -349100,7 +349235,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.14
       }
     ]
   },
@@ -349114,12 +349249,14 @@ var STOCKS_DATABASE = {
     "high_1m": 1.06,
     "low_1m": 0.8,
     "support_levels": [
-      0.8,
-      NaN
+      0.93,
+      0.95,
+      0.98
     ],
     "resistance_levels": [
-      NaN,
-      1.2
+      1.05,
+      1.09,
+      1.18
     ],
     "upcoming_xd": "2026-08-25",
     "upcoming_dividend_amount": 0.02,
@@ -349649,7 +349786,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.02
       }
     ]
   },
@@ -349663,11 +349800,12 @@ var STOCKS_DATABASE = {
     "high_1m": 11.8,
     "low_1m": 10.2,
     "support_levels": [
-      6.03,
-      NaN
+      7.1,
+      9.2,
+      10.4
     ],
     "resistance_levels": [
-      NaN,
+      11.55,
       11.8
     ],
     "upcoming_xd": "2026-08-26",
@@ -350198,7 +350336,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 11.0
       }
     ]
   },
@@ -350212,12 +350350,11 @@ var STOCKS_DATABASE = {
     "high_1m": 0.55,
     "low_1m": 0.51,
     "support_levels": [
-      0.49,
-      NaN
+      0.52
     ],
     "resistance_levels": [
-      NaN,
-      0.64
+      0.54,
+      0.59
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.03,
@@ -350727,7 +350864,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.52
       }
     ]
   },
@@ -350741,12 +350878,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.2,
     "low_1m": 0.18,
     "support_levels": [
-      0.13,
-      NaN
+      0.16,
+      0.17,
+      0.18
     ],
     "resistance_levels": [
-      NaN,
-      0.25
+      0.2,
+      0.22,
+      0.24
     ],
     "upcoming_xd": "2021-03-15",
     "upcoming_dividend_amount": 0.01,
@@ -351248,7 +351387,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.19
       }
     ]
   },
@@ -351260,14 +351399,15 @@ var STOCKS_DATABASE = {
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 0.73,
-    "low_1m": 0.53,
+    "low_1m": 0.51,
     "support_levels": [
-      0.53,
-      NaN
+      0.51,
+      0.48
     ],
     "resistance_levels": [
-      NaN,
-      1.53
+      0.95,
+      1.01,
+      1.13
     ],
     "upcoming_xd": null,
     "upcoming_dividend_amount": null,
@@ -351756,7 +351896,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.51
       }
     ]
   },
@@ -351766,16 +351906,18 @@ var STOCKS_DATABASE = {
     "business_summary": "S.Kijchai Enterprise Public Company Limited manufactures and distributes medium density fiber boards in Thailand. The company engages in the manufacture of medium density fiberboard; glue and chemical products; and paper pulp and paper through recycling of wastepaper. It offers its products to building materials industry, interior work, and furniture production. It also exports its products. The company was incorporated in 2010 and is headquartered in Rayong, Thailand. S.Kijchai Enterprise Public Company Limited operates as a subsidiary of S.Kijchai Capital Company Limited.",
     "current_price": 4.96,
     "pe_ratio": 70.86,
-    "dividend_yield": 5.0,
+    "dividend_yield": 5.04,
     "high_1m": 5.17,
     "low_1m": 4.77,
     "support_levels": [
-      4.27,
-      NaN
+      4.38,
+      4.54,
+      4.96
     ],
     "resistance_levels": [
-      NaN,
-      6.82
+      5.05,
+      5.29,
+      5.58
     ],
     "upcoming_xd": "2026-11-27",
     "upcoming_dividend_amount": 0.25,
@@ -352301,7 +352443,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.96
       }
     ]
   },
@@ -352311,16 +352453,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Sikarin Public Company Limited, together with its subsidiaries, operates hospitals in Thailand. The company operates diabetes and endocrine center, general medicine clinic, emergency and trauma center, surgery clinic, children's dental center, aesthetic center, laboratory department, diagnostic radiology center, CT scan unit, operating rooms, hemodialysis units, physical therapy department with physical medicine and rehabilitation specialist, catheter laboratory, intensive care units, coronary care units, inpatient wards and international wards, after heart and thoracic surgery ward, medical-surgical ward, and pediatric ward. It also operates woman's health center, health center, fertility center, delivery room, nursery department and the inpatient wards, obstetrics and gynecology ward, stroke center, EENT center, international medical center, orthopedics center, and MRI center. In addition, the company is involved in the management of rental spaces; and sale of food and beverages, as well as restaurant and medical clinic business. The company was founded in 1979 and is headquartered in Bangkok, Thailand.",
     "current_price": 8.0,
     "pe_ratio": 26.67,
-    "dividend_yield": 3.23,
+    "dividend_yield": 3.25,
     "high_1m": 8.7,
     "low_1m": 7.96,
     "support_levels": [
-      6.23,
-      NaN
+      7.01,
+      7.5,
+      7.81
     ],
     "resistance_levels": [
-      NaN,
-      8.7
+      8.08
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.1,
@@ -352850,7 +352992,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.0
       }
     ]
   },
@@ -352859,17 +353001,18 @@ var STOCKS_DATABASE = {
     "name": "Sky ICT Public Company Limited",
     "business_summary": "Sky ICT Public Company Limited, together with its subsidiaries, engages in information and communication technology (ICT), and system integration businesses in Thailand. It operates through two segments, System Integration, and Sales and Service. The company offers consulting, design, installation, maintenance, and procurement services; and distributes products and equipment related to ICT and system integration. It develops and trades software; provides information systems and information technology services; and operates aviation services. The company was formerly known as CCN-TECH Public Company Limited and changed its name to Sky ICT Public Company Limited in July 2017. The company was founded in 1997 and is based in Bangkok, Thailand.",
     "current_price": 13.9,
-    "pe_ratio": 11.78,
-    "dividend_yield": 2.14,
+    "pe_ratio": 11.98,
+    "dividend_yield": 2.16,
     "high_1m": 15.2,
     "low_1m": 13.6,
     "support_levels": [
-      9.56,
-      NaN
+      9.76,
+      11.69
     ],
     "resistance_levels": [
-      NaN,
-      20.3
+      14.63,
+      17.3,
+      18.1
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.3,
@@ -353375,7 +353518,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 13.9
       }
     ]
   },
@@ -353389,12 +353532,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.44,
     "low_1m": 0.39,
     "support_levels": [
-      0.3,
-      NaN
+      0.36,
+      0.38,
+      0.41
     ],
     "resistance_levels": [
-      NaN,
-      0.61
+      0.47,
+      0.5,
+      0.52
     ],
     "upcoming_xd": "2019-05-02",
     "upcoming_dividend_amount": 0.01,
@@ -353916,7 +354061,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.44
       }
     ]
   },
@@ -353930,12 +354075,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.59,
     "low_1m": 0.52,
     "support_levels": [
-      0.37,
-      NaN
+      0.38,
+      0.48,
+      0.53
     ],
     "resistance_levels": [
-      NaN,
-      0.72
+      0.59,
+      0.68
     ],
     "upcoming_xd": "2027-04-20",
     "upcoming_dividend_amount": 0.07,
@@ -354453,7 +354599,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.55
       }
     ]
   },
@@ -354463,16 +354609,17 @@ var STOCKS_DATABASE = {
     "business_summary": "SMD Rise Public Company Limited engages in the import and distribution of medical devices, equipment, and supplies in Thailand. The company is involved in providing sleep testing services; and rental, hire purchase, and leasing of the medical equipment, as well as offers wellness equipment services. It also imports and distributes products related to radiology and other similar medical products. In addition, the company designs and develops software and information technology systems. Further, it imports and distributes automated medication dispensing machines, pharmaceutical products, medical robots, vascular technologies and equipment, and other related devices. The company also provides medical diagnostic imaging services. SMD Rise Public Company Limited was formerly known as SaintMed Public Company Limited and changed its name to SMD Rise Public Company Limited in January 2025. The company was founded in 1998 and is based in Nonthaburi, Thailand.",
     "current_price": 1.54,
     "pe_ratio": 8.11,
-    "dividend_yield": 4.03,
+    "dividend_yield": 4.05,
     "high_1m": 1.56,
     "low_1m": 1.45,
     "support_levels": [
-      1.04,
-      NaN
+      1.15,
+      1.45,
+      1.52
     ],
     "resistance_levels": [
-      NaN,
-      2.6
+      1.59,
+      1.77
     ],
     "upcoming_xd": "2026-05-08",
     "upcoming_dividend_amount": 0.06,
@@ -354994,7 +355141,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.54
       }
     ]
   },
@@ -355004,16 +355151,14 @@ var STOCKS_DATABASE = {
     "business_summary": "Sahamit Machinery Public Company Limited imports and distributes materials, machinery, and appliances for industries in Thailand. The company operates through three segments: Steel & Heat Treatment, Machine Tools & Tooling, and Others. It provides special steels for making molds, including hot work tool steel for aluminum extrusion and die-casting; cold work tool steel for blanking and punching tools, shear blades, automobiles, and electronic appliances; high speed steel for end mill cutters, twist drills, and wood-working tools; and plastic mold steel for PVC pipes, melamine kitchenware, and screw parts in the plastic injection machines. The company offers heat treatment, such as vacuum hardening, tempering, nitriding and nitrocarburizing, annealing, stress relieving, normalizing, sub-zero treatment or cryogenic, oil quenching, atmosphere tempering and carburizing, and atmosphere carbonitriding; aluminum plates, sheets, coil, alloy, and bars; aluminum alloy powders; and machinery and carbon steel, seamless tubes, steel pipes. In addition, it provides CNC EDM, wire cutting, high speed machining center, and measuring machines; carbide cutting tools, digital readout, measuring equipment, milling machine, surface grinding machine, and automatic band sawing machine; chipper knife, flaker knife, technical information, circular knives, and straight knives; machinery, pulp and paper, and paper converting services; panel boards, chipping plants, plywood mill, furniture factory, and wood pelleting. Further, the company offers electrical engineering products, including power capacitors, electronics capacitors, radio interference suppression components, switchgears, electrical measuring instruments, batteries, antennas, cores, and potentiometers, as well as provides services for fields of galvanization, tool shop and management and maintenance of buildings. The company was incorporated in 1973 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.52,
     "pe_ratio": 12.57,
-    "dividend_yield": 6.86,
+    "dividend_yield": 6.82,
     "high_1m": 3.58,
     "low_1m": 3.4,
     "support_levels": [
-      3.21,
-      NaN
+      3.34
     ],
     "resistance_levels": [
-      NaN,
-      3.68
+      3.65
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.1,
@@ -355543,7 +355688,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.52
       }
     ]
   },
@@ -355557,12 +355702,11 @@ var STOCKS_DATABASE = {
     "high_1m": 2.74,
     "low_1m": 2.2,
     "support_levels": [
-      2.2,
-      NaN
+      2.2
     ],
     "resistance_levels": [
-      NaN,
-      4.99
+      4.04,
+      4.87
     ],
     "upcoming_xd": "2026-05-12",
     "upcoming_dividend_amount": 0.2,
@@ -356060,7 +356204,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.58
       }
     ]
   },
@@ -356074,12 +356218,11 @@ var STOCKS_DATABASE = {
     "high_1m": 9.88,
     "low_1m": 9.54,
     "support_levels": [
-      8.06,
-      NaN
+      8.54,
+      9.4
     ],
     "resistance_levels": [
-      NaN,
-      9.95
+      9.85
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.45,
@@ -356609,7 +356752,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 9.84
       }
     ]
   },
@@ -356619,16 +356762,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Stars Microelectronics (Thailand) Public Company Limited, together with its subsidiaries, manufactures and distributes integrated circuit boards in Thailand, the United States, and internationally. It operates through Electronics Manufacturing Service; Outsourced Assembly and Test; and Fiber Optical Devices segments. The company offers outsource semiconductor assembly and test, and electronics manufacturing services that cover various stages of the product lifecycle, including design, industrialization, mass production, and distribution to end-of-life services; fiber optical devices; and optical assembly and vertical integration services. It also operates as a trading company. The company serves semiconductors, microelectronics, optics and telecommunication, industrial, automotive, and professional audio and video, and medical devices industries. Stars Microelectronics (Thailand) Public Company Limited was founded in 1995 and is headquartered in Phra Nakhon Si Ayutthaya, Thailand.",
     "current_price": 5.48,
     "pe_ratio": 32.24,
-    "dividend_yield": 0.54,
+    "dividend_yield": 0.55,
     "high_1m": 6.26,
     "low_1m": 4.88,
     "support_levels": [
-      1.05,
-      NaN
+      2.02,
+      3.16,
+      4.94
     ],
     "resistance_levels": [
-      NaN,
-      7.8
+      6.1,
+      7.75
     ],
     "upcoming_xd": "2026-04-30",
     "upcoming_dividend_amount": 0.03,
@@ -357158,7 +357302,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 5.48
       }
     ]
   },
@@ -357172,12 +357316,13 @@ var STOCKS_DATABASE = {
     "high_1m": 7.88,
     "low_1m": 7.4,
     "support_levels": [
-      5.5,
-      NaN
+      5.9,
+      6.54,
+      7.15
     ],
     "resistance_levels": [
-      NaN,
-      8.85
+      8.25,
+      8.75
     ],
     "upcoming_xd": "2023-08-24",
     "upcoming_dividend_amount": 0.25,
@@ -357707,7 +357852,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 7.8
       }
     ]
   },
@@ -357717,15 +357862,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Srinanaporn Marketing Public Company Limited engages in the manufacture and distribution of snacks and beverages in Thailand. The company provides technical and administrative services. It also offers ready to drink jellies and carrageenan jelly products under the Jele, Daiyamoto, Cooly Kool, and Magic Farm brand names; other beverage products, such as grass jelly in syrup, coconut juice with coconut jelly, and vitamins water under the Magic Farm Fresh and Jele brand names; and fruit juice mixed with coconut jelly under the Magic X brand. In addition, the company provides baked squids, squid strips, and fish strips under the Bento brand name; molded snack products and bread sticks under the Dok Bua and Lotus brand names; wafer and biscuit products under the Chocky and Bakery House brand names; and animal-based products under the Dok Bua brand name. Further, it engages in the real estate business. The company offers its products through online. It also exports its products. Srinanaporn Marketing Public Company Limited was founded in 1972 and is headquartered in Bangkok, Thailand.",
     "current_price": 6.28,
     "pe_ratio": 20.26,
-    "dividend_yield": 8.02,
+    "dividend_yield": 8.04,
     "high_1m": 6.5,
     "low_1m": 6.22,
     "support_levels": [
       6.22,
-      NaN
+      5.97
     ],
     "resistance_levels": [
-      NaN,
+      6.73,
+      6.99,
       8.1
     ],
     "upcoming_xd": "2026-08-24",
@@ -358256,7 +358402,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 6.28
       }
     ]
   },
@@ -358266,16 +358412,14 @@ var STOCKS_DATABASE = {
     "business_summary": "S&P Syndicate Public Company Limited, together with its subsidiaries, operates a chain of restaurants and bakery shops in Thailand and internationally. The company operates through Domestic Restaurants and Bakery Shops; Domestic Packaged Food and Bakery Trading Business; Overseas Restaurants; and Others segments. It offers pound and packaged cakes, frozen cakes, pastries, sandwiches and bread, cookies, moon cakes, Thai desserts, and snacks; Thai food, frozen quick meals, jelio jellies, and international and healthy food; and beverage products, such as coffee and tea bluecup, drink bottled beverages, fruit juices, and smoothies. The company also operates restaurants, including Tonkatsu Maisen, Umenohana Japanese Restaurant, Patara Fine Thai Cuisine Restaurant, Patio Kitchen, SNP Cake Studio, and Grand Seaside Restaurant, as well as Nais Table. In addition, it engages in the operation of restaurant, bakery, and bakery mart; provision of catering services to hospitals and educational institutes; and original equipment manufacturer services to chain restaurants and companies for various products, including sticky rice, sausages, cookies, and mooncakes, as well as a selection of food and bakery products. Further, the company distributes frozen food under S&P Quick Meal brand; sausage under S&P Premo brand; cookies and snack under S&P Delio brand name; carrageenan jelly under S&P Jelio brand; and mooncake under Golden Dragon brand. The company was incorporated in 1973 and is based in Bangkok, Thailand.",
     "current_price": 8.06,
     "pe_ratio": 15.5,
-    "dividend_yield": 6.19,
+    "dividend_yield": 6.2,
     "high_1m": 8.18,
     "low_1m": 7.96,
     "support_levels": [
-      7.0,
-      NaN
+      8.02
     ],
     "resistance_levels": [
-      NaN,
-      9.33
+      8.91
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.05,
@@ -358805,7 +358949,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.06
       }
     ]
   },
@@ -358817,14 +358961,13 @@ var STOCKS_DATABASE = {
     "pe_ratio": 16.08,
     "dividend_yield": 4.55,
     "high_1m": 4.42,
-    "low_1m": 4.18,
+    "low_1m": 4.1,
     "support_levels": [
-      4.01,
-      NaN
+      4.09
     ],
     "resistance_levels": [
-      NaN,
-      4.8
+      4.47,
+      4.72
     ],
     "upcoming_xd": "2026-05-05",
     "upcoming_dividend_amount": 0.19,
@@ -359326,7 +359469,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.18
       }
     ]
   },
@@ -359336,16 +359479,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Siamrajathanee Public Company Limited provides various outsourcing services in Thailand. The company operates through Outsourcing Service and Rental Services segments. It offers professional staff services, such as drivers, clerks, and technicians; car rental services; landscape management; and industrial waste disposal services. In addition, the company offers data entry and digitization; and workflow and process automation systems services. Further, the company provides recruitment and employment agency services. The company was founded in 1976 and is headquartered in Phra Pradaeng, Thailand. Siamrajathanee Public Company Limited is a subsidiary of Krainao Property Company Limited.",
     "current_price": 4.46,
     "pe_ratio": 10.14,
-    "dividend_yield": 7.93,
+    "dividend_yield": 8.07,
     "high_1m": 4.78,
     "low_1m": 4.38,
     "support_levels": [
-      3.44,
-      NaN
+      3.7,
+      4.45
     ],
     "resistance_levels": [
-      NaN,
-      4.82
+      4.49,
+      4.79
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.18,
@@ -359875,7 +360018,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.46
       }
     ]
   },
@@ -359885,16 +360028,17 @@ var STOCKS_DATABASE = {
     "business_summary": "SoftBank Group Corp. provides telecommunication services in Japan and internationally. It operates through Investment Business of Holding Companies, SoftBank Vision Funds, SoftBank, AI Computing Business, and Other segments. The company offers mobile services and broadband services to retail customers; mobile communications and solutions services to enterprise customers; ICT services products to enterprise customers; media, advertising and commerce services; and payment and financial services. It also offers design of semiconductor IP, chips, and related technology; development and sale of semiconductor chips; and sale of software tools and provision of related services. In addition, the company provides solar power plant development, construction and operation, and data center development and construction; robotics-related business; and owns professional baseball team; operation of baseball games; management and maintenance of baseball stadium and other sports facilities; and distribution of video, voice, and data content via media. Further, it engages in alternative investment management; IoT business, certification service business, security solution business, and Linux/OSS business; operation of comprehensive IT information site; mail-order sale of stationery and services; operational support of brands' own e-commerce website; and operation of fashion coordination app. Additionally, the company is involved in the genetic testing, utilization of medical data, and AI application. The company was formerly known as SoftBank Corp. and changed its name to SoftBank Group Corp. in July 2015. SoftBank Group Corp. was incorporated in 1981 and is headquartered in Tokyo, Japan.",
     "current_price": 1.66,
     "pe_ratio": 0.04,
-    "dividend_yield": 23.0,
-    "high_1m": 1.65,
+    "dividend_yield": 22.0,
+    "high_1m": 1.73,
     "low_1m": 1.07,
     "support_levels": [
-      1.07,
-      NaN
+      1.1,
+      1.39
     ],
     "resistance_levels": [
-      NaN,
-      3.42
+      1.88,
+      2.32,
+      2.54
     ],
     "upcoming_xd": "2026-09-29",
     "upcoming_dividend_amount": 0.0,
@@ -360836,7 +360980,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.66
       }
     ]
   },
@@ -360850,12 +360994,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.35,
     "low_1m": 0.27,
     "support_levels": [
-      0.14,
-      NaN
+      0.22,
+      0.24,
+      0.28
     ],
     "resistance_levels": [
-      NaN,
-      0.37
+      0.34,
+      0.35
     ],
     "upcoming_xd": "2015-05-07",
     "upcoming_dividend_amount": 0.02,
@@ -361365,7 +361510,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.33
       }
     ]
   },
@@ -361379,12 +361524,10 @@ var STOCKS_DATABASE = {
     "high_1m": 1.48,
     "low_1m": 1.43,
     "support_levels": [
-      1.32,
-      NaN
+      1.38
     ],
     "resistance_levels": [
-      NaN,
-      1.66
+      1.53
     ],
     "upcoming_xd": "2026-03-17",
     "upcoming_dividend_amount": 0.06,
@@ -361906,7 +362049,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.46
       }
     ]
   },
@@ -361916,16 +362059,16 @@ var STOCKS_DATABASE = {
     "business_summary": "S. Khonkaen Foods Public Company Limited, together with its subsidiaries, manufactures and distributes processed food products in Asia, the Americas, and Europe. It operates through four segments: Processed Food from Meat, Processed Seafood, Restaurants, and Swine Farm. The company offers local food products, such as sausages, pork rilo, and nuggets; jar yok, shredded pork, pork stick, pork ball, crispy pork, and dried pork products; and seafood products, including shrimp balls, fish balls, and fish tofu and fried fish cake products. It also provides frozen food items comprising pork leg, spicy soup, and cabbage soup with shiitake; snacks that consist of baked chicken breast, crispy pork, and roast chicken; and other food items, such as chili flakes, herbal drinks, and roasted red pork. In addition, the company is involved in breeding and sale of finishing swine products; restaurant and investment businesses; and provision of training and seminar services. S. Khonkaen Foods Public Company Limited was founded in 1984 and is headquartered in Samut Prakan, Thailand.",
     "current_price": 2.94,
     "pe_ratio": 14.0,
-    "dividend_yield": 8.68,
+    "dividend_yield": 8.5,
     "high_1m": 2.98,
     "low_1m": 2.8,
     "support_levels": [
-      2.8,
-      NaN
+      2.84
     ],
     "resistance_levels": [
-      NaN,
-      3.79
+      3.26,
+      3.42,
+      3.54
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.25,
@@ -362455,7 +362598,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.94
       }
     ]
   },
@@ -362463,7 +362606,7 @@ var STOCKS_DATABASE = {
     "symbol": "SP500US19",
     "name": "SP500US19_DR SP500US#YUANTA",
     "business_summary": "SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF is an exchange traded fund launched by State Street Global Advisors, Inc. The fund is managed by SSGA Funds Management, Inc. It invests in public equity markets of the United States. It invests in stocks of companies operating across diversified sectors. It invests in growth and value stocks of large-cap companies. It seeks to track the performance of the S&P 500 Index, by using representative sampling technique. SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF was formed on November 8, 2005 and is domiciled in the United States.",
-    "current_price": 14.35,
+    "current_price": 14.55,
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 14.82,
@@ -362995,7 +363138,7 @@ var STOCKS_DATABASE = {
     "symbol": "SP500US80",
     "name": "SP500US80_DR SP500US#KTB",
     "business_summary": "SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF is an exchange traded fund launched by State Street Global Advisors, Inc. The fund is managed by SSGA Funds Management, Inc. It invests in public equity markets of the United States. It invests in stocks of companies operating across diversified sectors. It invests in growth and value stocks of large-cap companies. It seeks to track the performance of the S&P 500 Index, by using representative sampling technique. SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF was formed on November 8, 2005 and is domiciled in the United States.",
-    "current_price": 2.86,
+    "current_price": 2.94,
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 2.97,
@@ -363526,16 +363669,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Siam Wellness Group Public Company Limited, together with its subsidiaries, engages in the spa services businesses in Thailand. It operates through three segments: Spa Services; Sales of Spa Products and Healthy Products; and Hotel and Restaurant. The company operates RarinJinda Wellness Spa, a wellness spa; Let's Relax, a day spa service; Baan Suan Massage center; Stretch me Clinic; Wellnessme clinic, a personalized wellness treatment center; RarinVillas, a private villa; a restaurant under the Deck One name; OHB cafe and meal, a restaurant and cafe; Let's Relax Lifestyle, a relaxing spa experience with its therapeutic products for body, mind, and complexion; Dr.Spiller, which offers facial treatments to rejuvenation and skincare products; and a school for Thai massage and spa. It also manufactures and distributes spa products, as well as invests in spa business. In addition, the company provides nutritional health and beauty consulting and management services. The company was incorporated in 2001 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.86,
     "pe_ratio": 19.07,
-    "dividend_yield": 3.47,
+    "dividend_yield": 3.5,
     "high_1m": 2.9,
     "low_1m": 2.6,
     "support_levels": [
-      2.6,
-      NaN
+      2.66,
+      2.83
     ],
     "resistance_levels": [
-      NaN,
-      3.95
+      3.07,
+      3.16,
+      3.4
     ],
     "upcoming_xd": "2026-04-21",
     "upcoming_dividend_amount": 0.1,
@@ -364065,7 +364209,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.86
       }
     ]
   },
@@ -364079,12 +364223,12 @@ var STOCKS_DATABASE = {
     "high_1m": 1.38,
     "low_1m": 1.1,
     "support_levels": [
-      1.05,
-      NaN
+      1.13
     ],
     "resistance_levels": [
-      NaN,
-      2.08
+      1.17,
+      1.3,
+      1.62
     ],
     "upcoming_xd": "2018-03-13",
     "upcoming_dividend_amount": 0.03,
@@ -364614,7 +364758,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.16
       }
     ]
   },
@@ -364624,16 +364768,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Supalai Public Company Limited, together with its subsidiaries, engages in the property development business in Thailand and Australia. It operates through Real estate Business; and Hotel Business and Management segments. The company owns and operates housing projects, such as detached houses, duplex houses, townhouses, and condominiums under the Supalai brand name. It also develops office buildings for rent; and provides real estate project management, as well as the management of hotels and resorts. In addition, the company is involved in developing shopping centers; deals in trades in land and real estate properties; provision of rental and/or leasing services for real estate; investing in securities; and hotel development business. Supalai Public Company Limited was founded in 1989 and is headquartered in Bangkok, Thailand.",
     "current_price": 15.25,
     "pe_ratio": 6.9,
-    "dividend_yield": 8.25,
+    "dividend_yield": 8.2,
     "high_1m": 15.45,
     "low_1m": 14.35,
     "support_levels": [
-      14.32,
-      NaN
+      14.6
     ],
     "resistance_levels": [
-      NaN,
-      17.59
+      15.94,
+      17.4
     ],
     "upcoming_xd": "2026-08-25",
     "upcoming_dividend_amount": 0.55,
@@ -365163,7 +365306,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 15.25
       }
     ]
   },
@@ -365173,15 +365316,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Saha Pathanapibul Public Company Limited, together with its subsidiaries, engages in the consumer goods distribution business in Thailand and internationally. It operates in two segments, Sales of Consumer Products; and Office Building for Rent. The company distributes food and beverages, household, personal care, and other products. It is also involved in sale of real estate properties; manufacture of instant noodles, mineral water, yoghurt, and coffee and beverage, as well as plastic packaging products; rental of office building; leasing of asset; internal and external service rendering; system implementation and computer programing services; and investment in startup businesses. The company distributes its products through traditional trade retailers and wholesalers, and modern trade retailers, including superstores and supermarket convenience stores, as well as special channels. Saha Pathanapibul Public Company Limited was founded in 1942 and is based in Bangkok, Thailand.",
     "current_price": 56.5,
     "pe_ratio": 7.06,
-    "dividend_yield": 4.27,
+    "dividend_yield": 4.25,
     "high_1m": 56.5,
     "low_1m": 55.46,
     "support_levels": [
       52.47,
-      NaN
+      54.85
     ],
     "resistance_levels": [
-      NaN,
+      59.33,
       56.5
     ],
     "upcoming_xd": "2026-11-23",
@@ -365712,7 +365855,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 56.5
       }
     ]
   },
@@ -365722,16 +365865,16 @@ var STOCKS_DATABASE = {
     "business_summary": "SPCG Public Company Limited produces and distributes electricity from solar energy in Thailand and internationally. It invests in and develops 36 solar farm projects. The company is also involved in the manufacture, trading, and installation of roof sheets and solar roofs; production and distribution from solar energy; and distribution and providing service of inverters. In addition, it develops and invests in power network. SPCG Public Company Limited was founded in 1993 and is headquartered in Bangkok, Thailand.",
     "current_price": 9.34,
     "pe_ratio": 23.35,
-    "dividend_yield": 2.77,
+    "dividend_yield": 2.78,
     "high_1m": 10.2,
-    "low_1m": 9.24,
+    "low_1m": 9.22,
     "support_levels": [
-      8.55,
-      NaN
+      8.74
     ],
     "resistance_levels": [
-      NaN,
-      13.0
+      10.01,
+      11.6,
+      12.7
     ],
     "upcoming_xd": "2026-03-13",
     "upcoming_dividend_amount": 0.26,
@@ -366261,7 +366404,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 9.34
       }
     ]
   },
@@ -366277,7 +366420,7 @@ var STOCKS_DATABASE = {
     "support_levels": [
       10.43,
       11.0,
-      11.55
+      11.57
     ],
     "resistance_levels": [
       13.02,
@@ -366825,12 +366968,12 @@ var STOCKS_DATABASE = {
     "high_1m": 34.9,
     "low_1m": 28.0,
     "support_levels": [
-      25.93,
-      NaN
+      26.09,
+      27.75,
+      32.02
     ],
     "resistance_levels": [
-      NaN,
-      39.88
+      35.31
     ],
     "upcoming_xd": "2026-11-26",
     "upcoming_dividend_amount": 0.1,
@@ -367392,16 +367535,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Star Petroleum Refining Public Company Limited engages in refinery and petroleum product distribution in Thailand and internationally. It offers petroleum products, including liquefied petroleum gas, gasoline, jet fuel, diesel, fuel oil, asphalt, and other products. The company also distributes various fuels, including premium and regular diesel, gasohol, unleaded gasoline, commercial and industrial fuels, and aviation fuel under the Caltex brand name. In addition, it operates a truck loading terminal to facilitate the distribution of petroleum products; engages in the operation of fuel service station networks; and provides property management services. The company serves commercial, industrial, automobile, and marine sectors. It exports its products to Laos, Cambodia, and Myanmar. The company was formerly known as Star Petroleum Refining Company Limited and changed its name to Star Petroleum Refining Public Company Limited in January 2012. Star Petroleum Refining Public Company Limited was founded in 1992 and is based in Mueang Rayong, Thailand. Star Petroleum Refining Public Company Limited operates as a subsidiary of Chevron South Asia Holdings Pte Ltd.",
     "current_price": 12.75,
     "pe_ratio": 2.18,
-    "dividend_yield": 8.0,
+    "dividend_yield": 7.84,
     "high_1m": 13.6,
     "low_1m": 11.85,
     "support_levels": [
-      5.2,
-      NaN
+      6.04,
+      6.61,
+      11.95
     ],
     "resistance_levels": [
-      NaN,
-      16.5
+      16.2
     ],
     "upcoming_xd": "2026-08-28",
     "upcoming_dividend_amount": 0.5,
@@ -367931,7 +368074,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 12.75
       }
     ]
   },
@@ -367941,16 +368084,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Supreme Distribution Public Company Limited engages in the installation, distribution, and leasing out computer and peripheral components in Thailand. The company is involved in the design, procurement, and installation services for complete information technology and networking systems. It also provides system integration, maintenance, repair, and rentals services for various computer systems and related peripheral devices, as well as consultation services for installation work. The company was formerly known as Supreme Distribution (Thailand) Co., Ltd. and changed its name to Supreme Distribution Public Company Limited in May 2023. Supreme Distribution Public Company Limited was incorporated in 1993 and is based in Bangkok, Thailand.",
     "current_price": 1.36,
     "pe_ratio": 4.86,
-    "dividend_yield": 8.89,
+    "dividend_yield": 8.82,
     "high_1m": 1.47,
     "low_1m": 1.33,
     "support_levels": [
-      1.27,
-      NaN
+      1.29,
+      1.35
     ],
     "resistance_levels": [
-      NaN,
-      1.63
+      1.51,
+      1.61
     ],
     "upcoming_xd": "2026-04-28",
     "upcoming_dividend_amount": 0.12,
@@ -368448,7 +368591,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.36
       }
     ]
   },
@@ -368463,10 +368606,10 @@ var STOCKS_DATABASE = {
     "low_1m": 0.01,
     "support_levels": [
       0.01,
-      NaN
+      0.01
     ],
     "resistance_levels": [
-      NaN,
+      0.01,
       0.02
     ],
     "upcoming_xd": null,
@@ -368956,7 +369099,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.01
       }
     ]
   },
@@ -368966,16 +369109,17 @@ var STOCKS_DATABASE = {
     "business_summary": "S P V I Public Company Limited engages in the distribution of computers, mobile phones, and related accessories and services in Thailand. The company distributes Apple products through various retail channels, including iStudio by SPVi, iBeat by SPVi, UStore by SPVi, AIS Shop, and Mobi, as well as authorized apple service providers under the iCenter name. It also provides Apple solutions and educational solutions; IT products and solutions; digital human resource system; printing solutions. S P V I Public Company Limited was founded in 1989 and is based in Bangkok, Thailand.",
     "current_price": 3.18,
     "pe_ratio": 6.24,
-    "dividend_yield": 4.53,
+    "dividend_yield": 4.56,
     "high_1m": 3.48,
     "low_1m": 2.96,
     "support_levels": [
-      1.93,
-      NaN
+      2.2,
+      2.68,
+      2.98
     ],
     "resistance_levels": [
-      NaN,
-      4.04
+      3.71,
+      3.94
     ],
     "upcoming_xd": "2026-03-02",
     "upcoming_dividend_amount": 0.14,
@@ -369505,7 +369649,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.18
       }
     ]
   },
@@ -369520,11 +369664,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.14,
     "support_levels": [
       0.14,
-      NaN
+      0.14
     ],
     "resistance_levels": [
-      NaN,
-      0.41
+      0.17,
+      0.18,
+      0.2
     ],
     "upcoming_xd": "2024-03-19",
     "upcoming_dividend_amount": 0.05,
@@ -370038,7 +370183,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.15
       }
     ]
   },
@@ -370052,12 +370197,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.44,
     "low_1m": 0.34,
     "support_levels": [
-      0.25,
-      NaN
+      0.3,
+      0.34,
+      0.35
     ],
     "resistance_levels": [
-      NaN,
-      0.52
+      0.4,
+      0.41,
+      0.42
     ],
     "upcoming_xd": "2020-03-09",
     "upcoming_dividend_amount": 0.03,
@@ -370575,7 +370722,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.37
       }
     ]
   },
@@ -370584,17 +370731,17 @@ var STOCKS_DATABASE = {
     "name": "Sriracha Construction Public Company Limited",
     "business_summary": "Sriracha Construction Public Company Limited engages in the construction, rendering manpower, and maintenance service businesses in Thailand and internationally. It also offers outsourcing and outsourcing maintenance services. The company was formerly known as Sriracha Construction (1994) Co. Ltd and changed its name to Sriracha Construction Public Company Limited in December 2011. Sriracha Construction Public Company Limited was founded in 1994 and is headquartered in Chonburi, Thailand.",
     "current_price": 17.85,
-    "pe_ratio": 3.23,
-    "dividend_yield": 22.6,
+    "pe_ratio": 3.2,
+    "dividend_yield": 22.41,
     "high_1m": 18.15,
     "low_1m": 16.6,
     "support_levels": [
-      7.83,
-      NaN
+      7.87,
+      14.72,
+      16.38
     ],
     "resistance_levels": [
-      NaN,
-      19.79
+      19.27
     ],
     "upcoming_xd": "2026-11-26",
     "upcoming_dividend_amount": 1.0,
@@ -371124,7 +371271,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 17.85
       }
     ]
   },
@@ -371138,12 +371285,12 @@ var STOCKS_DATABASE = {
     "high_1m": 2.26,
     "low_1m": 2.0,
     "support_levels": [
-      1.41,
-      NaN
+      1.47,
+      1.72
     ],
     "resistance_levels": [
-      NaN,
-      3.12
+      2.48,
+      2.96
     ],
     "upcoming_xd": "2025-03-11",
     "upcoming_dividend_amount": 0.05,
@@ -371653,7 +371800,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.04
       }
     ]
   },
@@ -371663,16 +371810,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Surapon Foods Public Company Limited manufactures and distributes seafood, and finished and semi-finished frozen foods in Thailand, Japan, Australia, Taiwan, the United Kingdom, South Korea, the United Arab Emirates, and internationally. The company provides various food products, including boiled shrimp, sushi shrimp, fish, squid, etc.; ready to eat products, such as dim sum, deep-fried food, and processed chicken; Halal products comprising dim sum and deep-fried foods under the Farhana brand name; and sales and marketing, as well as cold storage warehouse and logistic services. It exports its products to Cambodia, Laos, and Myanmar. The company was founded in 1977 and is headquartered in Muang, Thailand.",
     "current_price": 5.02,
     "pe_ratio": 13.57,
-    "dividend_yield": 7.41,
+    "dividend_yield": 7.38,
     "high_1m": 5.2,
     "low_1m": 4.92,
     "support_levels": [
       4.56,
-      NaN
+      4.99
     ],
     "resistance_levels": [
-      NaN,
-      5.25
+      5.1
     ],
     "upcoming_xd": "2026-05-05",
     "upcoming_dividend_amount": 0.37,
@@ -372202,7 +372348,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 5.02
       }
     ]
   },
@@ -372212,16 +372358,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Sermsang Power Corporation Public Company Limited operates in the renewable energy business in Thailand, Japan, Vietnam, Mongolia, and Indonesia. The company produces electricity through solar farms, wind power plants, biomass power plants, and through waste to energy solutions. It also engages in the installation and services of solar roof systems. In addition, the company provides investment and consultancy services. Further, it manufactures and distributes flexible packaging products. Sermsang Power Corporation Public Company Limited was founded in 2010 and is headquartered in Bangkok, Thailand.",
     "current_price": 7.06,
     "pe_ratio": 10.09,
-    "dividend_yield": 2.86,
+    "dividend_yield": 2.9,
     "high_1m": 7.42,
     "low_1m": 5.9,
     "support_levels": [
-      2.82,
-      NaN
+      2.87,
+      3.58,
+      6.0
     ],
     "resistance_levels": [
-      NaN,
-      8.5
+      8.1
     ],
     "upcoming_xd": "2026-05-05",
     "upcoming_dividend_amount": 0.2,
@@ -372751,7 +372897,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 7.06
       }
     ]
   },
@@ -372765,12 +372911,12 @@ var STOCKS_DATABASE = {
     "high_1m": 2.32,
     "low_1m": 2.22,
     "support_levels": [
-      1.89,
-      NaN
+      2.02,
+      2.1,
+      2.26
     ],
     "resistance_levels": [
-      NaN,
-      2.36
+      2.34
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.17,
@@ -373300,7 +373446,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.28
       }
     ]
   },
@@ -373314,12 +373460,12 @@ var STOCKS_DATABASE = {
     "high_1m": 1.05,
     "low_1m": 0.94,
     "support_levels": [
-      0.9,
-      NaN
+      0.96
     ],
     "resistance_levels": [
-      NaN,
-      1.56
+      1.04,
+      1.35,
+      1.48
     ],
     "upcoming_xd": "2024-05-02",
     "upcoming_dividend_amount": 0.01,
@@ -373849,7 +373995,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.96
       }
     ]
   },
@@ -373859,16 +374005,18 @@ var STOCKS_DATABASE = {
     "business_summary": "Sri Trang Agro-Industry Public Company Limited, together with its subsidiaries, manufactures and distributes natural rubber products in Thailand, China, the United States, Japan, Korea, India, Germany, and internationally. It operates through three segments: Natural Rubber Products, Gloves, and Other Businesses. The company manufactures, sells, and trades in ribbed smoked sheets, concentrated latex, and block rubbers, as well as special grade and air dried sheets; manufactures and sells powdered, powder-free, and nitrile latex gloves; and offers finished products, including examination gloves and high-pressure, compact, and mining hydraulic hoses, as well as industrial and water jet washing hoses. It also provides escalator handrails and rubber injection-moulded goods, as well as processed woods and packaging products; and engages in the plantation of rubber, palm, temperate fruits, and economic trees. In addition, the company offers engineering services, such as design, manufacturing, and installation of industrial machinery and spare parts; repair and maintenance; IT and mechanical efficiency consulting; research and development of machinery and production processes; instrument calibration services; environmental and workplace safety consulting; and other engineering services. Further, it is involved in logistics; import/export documentation; information technology; and dissolution services, as well as financial asset management and investment. The company was founded in 1987 and is headquartered in Songkhla, Thailand.",
     "current_price": 18.5,
     "pe_ratio": 16.37,
-    "dividend_yield": 5.51,
+    "dividend_yield": 5.41,
     "high_1m": 19.0,
     "low_1m": 16.45,
     "support_levels": [
-      11.25,
-      NaN
+      15.7,
+      16.34,
+      17.26
     ],
     "resistance_levels": [
-      NaN,
-      24.2
+      19.21,
+      22.9,
+      23.7
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.5,
@@ -374398,7 +374546,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 18.5
       }
     ]
   },
@@ -374408,16 +374556,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Stanley Electric Public Company Limited manufactures and sells automotive bulbs, lighting equipment, molds and dies, and product designs in Thailand and internationally. The company offers head and rear combinations, tail, turn signal, and high mount stop lamps. It also exports its products. Thai Stanley Electric Public Company Limited was incorporated in 1980 and is headquartered in Pathum Thani, Thailand.",
     "current_price": 232.0,
     "pe_ratio": 9.52,
-    "dividend_yield": 11.59,
+    "dividend_yield": 11.64,
     "high_1m": 239.0,
     "low_1m": 224.0,
     "support_levels": [
-      166.46,
-      NaN
+      173.62,
+      212.86,
+      225.0
     ],
     "resistance_levels": [
-      NaN,
-      239.0
+      233.96
     ],
     "upcoming_xd": "2026-11-10",
     "upcoming_dividend_amount": 10.0,
@@ -374947,7 +375095,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 232.0
       }
     ]
   },
@@ -374961,12 +375109,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.96,
     "low_1m": 0.88,
     "support_levels": [
-      0.72,
-      NaN
+      0.74,
+      0.81,
+      0.9
     ],
     "resistance_levels": [
-      NaN,
-      0.97
+      0.95
     ],
     "upcoming_xd": "2026-11-25",
     "upcoming_dividend_amount": 0.03,
@@ -375476,7 +375624,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.95
       }
     ]
   },
@@ -375490,12 +375638,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.75,
     "low_1m": 0.68,
     "support_levels": [
-      0.25,
-      NaN
+      0.55,
+      0.59,
+      0.62
     ],
     "resistance_levels": [
-      NaN,
-      0.79
+      0.75
     ],
     "upcoming_xd": "2026-03-13",
     "upcoming_dividend_amount": 0.01,
@@ -376005,7 +376153,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.73
       }
     ]
   },
@@ -376019,12 +376167,12 @@ var STOCKS_DATABASE = {
     "high_1m": 1.76,
     "low_1m": 1.58,
     "support_levels": [
-      0.9,
-      NaN
+      1.0,
+      1.15,
+      1.57
     ],
     "resistance_levels": [
-      NaN,
-      1.91
+      1.78
     ],
     "upcoming_xd": "2026-03-12",
     "upcoming_dividend_amount": 0.04,
@@ -376530,7 +376678,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.65
       }
     ]
   },
@@ -376540,16 +376688,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Stecon Group Public Company Limited, through its subsidiaries, engages in the engineering and construction, utilities and power, infrastructure related to logistics, transportation, and other businesses in Thailand. The company undertakes construction works, such as public utilities, building, energy, industrial, environmental construction, and other projects activities. It also engages in the sale and rental of construction machinery and spare parts; contracting services; production and transportation of precast concrete parts, such as precast boxes, concrete beams, columns, and crossbeams for infrastructure and public utilities, and building projects; production and services for piles driving; and provision of consulting services on precast concrete products. In addition, the company is involved in the data center business; water supply and distribution for household and industrial use through the water supply system; and management and provision of expressways, electric railways, and airports. Further, it engages in the office building rental; distribution and rental of machinery and construction equipment; investment in utilities and power businesses; investment in other companies; investment in transportation infrastructure; property development; provision of document storage service; and production and distribution of electricity. The company was founded in 1962 and is based in Bangkok, Thailand.",
     "current_price": 15.5,
     "pe_ratio": 9.12,
-    "dividend_yield": 3.7,
+    "dividend_yield": 3.55,
     "high_1m": 17.7,
     "low_1m": 13.3,
     "support_levels": [
-      5.3,
-      NaN
+      11.0,
+      11.5,
+      13.6
     ],
     "resistance_levels": [
-      NaN,
-      20.0
+      18.8,
+      19.75
     ],
     "upcoming_xd": "2026-03-09",
     "upcoming_dividend_amount": 0.55,
@@ -377043,7 +377192,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 15.5
       }
     ]
   },
@@ -377057,12 +377206,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.24,
     "low_1m": 0.18,
     "support_levels": [
-      0.12,
-      NaN
+      0.13,
+      0.14
     ],
     "resistance_levels": [
-      NaN,
-      0.34
+      0.21,
+      0.22,
+      0.24
     ],
     "upcoming_xd": null,
     "upcoming_dividend_amount": null,
@@ -377551,7 +377701,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.2
       }
     ]
   },
@@ -377561,16 +377711,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Sri Trang Gloves (Thailand) Public Company Limited, together with its subsidiaries, manufactures and distributes rubber gloves in Asia, North America, South America, Europe, and internationally. It operates in two segments: Gloves and Other Businesses. The company offers latex powdered, latex powder-free, nitrile powder-free, and gamma ray sterile examination gloves under various brand names for a range of applications, including healthcare and medical, agriculture and chemical, food processing and handling, manufacturing, and operations. It is also involved in the engineering business, including research and development of machinery and production processes; provision of information system services; rental property and scrap sales business, as well as financial asset management and financial investment business. The company was incorporated in 1989 and is headquartered in Hat Yai, Thailand. Sri Trang Gloves (Thailand) Public Company Limited is a subsidiary of Sri Trang Agro-Industry Public Company Limited.",
     "current_price": 8.64,
     "pe_ratio": 32.0,
-    "dividend_yield": 5.83,
+    "dividend_yield": 5.79,
     "high_1m": 9.12,
     "low_1m": 8.42,
     "support_levels": [
-      7.54,
-      NaN
+      7.77
     ],
     "resistance_levels": [
-      NaN,
-      11.92
+      9.4,
+      10.48,
+      11.1
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.25,
@@ -378100,7 +378250,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.64
       }
     ]
   },
@@ -378115,11 +378265,10 @@ var STOCKS_DATABASE = {
     "low_1m": 0.91,
     "support_levels": [
       0.91,
-      NaN
+      1.06
     ],
     "resistance_levels": [
-      NaN,
-      1.91
+      1.75
     ],
     "upcoming_xd": "2027-02-03",
     "upcoming_dividend_amount": 0.03,
@@ -378641,7 +378790,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.12
       }
     ]
   },
@@ -378656,11 +378805,11 @@ var STOCKS_DATABASE = {
     "low_1m": 0.03,
     "support_levels": [
       0.01,
-      NaN
+      0.02,
+      0.03
     ],
     "resistance_levels": [
-      NaN,
-      0.06
+      0.05
     ],
     "upcoming_xd": "2016-05-10",
     "upcoming_dividend_amount": 0.01,
@@ -379154,7 +379303,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.04
       }
     ]
   },
@@ -379164,16 +379313,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Sahathai Printing & Packaging Public Company Limited engages in the paper box printing and publication business in Thailand. The company offers design and development, pre-press, press, and post press services. Sahathai Printing & Packaging Public Company Limited was founded in 1969 and is headquartered in Bangkok, Thailand.",
     "current_price": 11.7,
     "pe_ratio": 6.29,
-    "dividend_yield": 5.08,
+    "dividend_yield": 5.13,
     "high_1m": 12.0,
     "low_1m": 11.3,
     "support_levels": [
-      9.0,
-      NaN
+      10.44,
+      11.0,
+      11.45
     ],
     "resistance_levels": [
-      NaN,
-      12.4
+      12.12
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.3,
@@ -379699,7 +379848,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 11.7
       }
     ]
   },
@@ -379713,12 +379862,12 @@ var STOCKS_DATABASE = {
     "high_1m": 4.82,
     "low_1m": 4.06,
     "support_levels": [
-      3.9,
-      NaN
+      4.09
     ],
     "resistance_levels": [
-      NaN,
-      7.1
+      4.76,
+      5.65,
+      5.85
     ],
     "upcoming_xd": "2020-03-24",
     "upcoming_dividend_amount": 0.06,
@@ -380248,7 +380397,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.2
       }
     ]
   },
@@ -380258,16 +380407,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Stone One Public Company Limited produces and distributes industrial stone products in Thailand. The company offers granite, limestone, and dolomite stone products. It also provides stone and sand transportation services. The company was incorporated in 1996 and is based in Bangkok, Thailand.",
     "current_price": 0.63,
     "pe_ratio": null,
-    "dividend_yield": 13.28,
+    "dividend_yield": 13.49,
     "high_1m": 0.7,
     "low_1m": 0.59,
     "support_levels": [
       0.59,
-      NaN
+      0.6
     ],
     "resistance_levels": [
-      NaN,
-      1.11
+      0.81,
+      0.83,
+      0.89
     ],
     "upcoming_xd": "2026-03-16",
     "upcoming_dividend_amount": 0.09,
@@ -380769,7 +380919,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.63
       }
     ]
   },
@@ -380783,12 +380933,10 @@ var STOCKS_DATABASE = {
     "high_1m": 27.0,
     "low_1m": 26.7,
     "support_levels": [
-      25.59,
-      NaN
+      25.59
     ],
     "resistance_levels": [
-      NaN,
-      28.43
+      27.48
     ],
     "upcoming_xd": "2026-03-31",
     "upcoming_dividend_amount": 1.5,
@@ -381318,7 +381466,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 26.8
       }
     ]
   },
@@ -381332,12 +381480,12 @@ var STOCKS_DATABASE = {
     "high_1m": 2.1,
     "low_1m": 1.9,
     "support_levels": [
-      1.9,
-      NaN
+      1.95
     ],
     "resistance_levels": [
-      NaN,
-      3.18
+      2.14,
+      2.46,
+      2.66
     ],
     "upcoming_xd": "2026-04-28",
     "upcoming_dividend_amount": 0.05,
@@ -381867,7 +382015,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.98
       }
     ]
   },
@@ -382128,11 +382276,10 @@ var STOCKS_DATABASE = {
     "high_1m": 0.12,
     "low_1m": 0.11,
     "support_levels": [
-      0.09,
-      NaN
+      0.1
     ],
     "resistance_levels": [
-      NaN,
+      0.13,
       0.14
     ],
     "upcoming_xd": "2022-05-03",
@@ -382635,7 +382782,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.11
       }
     ]
   },
@@ -382649,11 +382796,12 @@ var STOCKS_DATABASE = {
     "high_1m": 2.34,
     "low_1m": 2.24,
     "support_levels": [
-      1.92,
-      NaN
+      1.95,
+      2.14,
+      2.27
     ],
     "resistance_levels": [
-      NaN,
+      2.4,
       2.56
     ],
     "upcoming_xd": "2026-09-10",
@@ -383184,7 +383332,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.28
       }
     ]
   },
@@ -383198,12 +383346,12 @@ var STOCKS_DATABASE = {
     "high_1m": 3.36,
     "low_1m": 3.1,
     "support_levels": [
-      2.2,
-      NaN
+      2.68,
+      2.84,
+      3.1
     ],
     "resistance_levels": [
-      NaN,
-      3.44
+      3.38
     ],
     "upcoming_xd": "2025-05-22",
     "upcoming_dividend_amount": 0.07,
@@ -383733,7 +383881,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.28
       }
     ]
   },
@@ -383747,12 +383895,13 @@ var STOCKS_DATABASE = {
     "high_1m": 1.72,
     "low_1m": 1.6,
     "support_levels": [
-      1.26,
-      NaN
+      1.28,
+      1.47
     ],
     "resistance_levels": [
-      NaN,
-      2.6
+      1.73,
+      1.78,
+      1.86
     ],
     "upcoming_xd": "2026-03-12",
     "upcoming_dividend_amount": 0.05,
@@ -384282,7 +384431,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.61
       }
     ]
   },
@@ -384296,12 +384445,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.32,
     "low_1m": 0.28,
     "support_levels": [
-      0.25,
-      NaN
+      0.27,
+      0.28
     ],
     "resistance_levels": [
-      NaN,
-      0.49
+      0.3,
+      0.31,
+      0.32
     ],
     "upcoming_xd": "2023-08-23",
     "upcoming_dividend_amount": 0.2,
@@ -384795,7 +384945,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.29
       }
     ]
   },
@@ -384805,16 +384955,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Sun Vending Technology Public Company Limited engages in the retail vending machine business in Thailand. It operates through Selling Products through the Vending Machines; and Selling Vending Machines segments. The company distributes vending machines, which offers beverages, snacks and bakery products, instant noodles, ready to eat food products, hot and cold cup products, and other products, such as face masks, mobile gadgets, etc. It also provides vending machine services; vending machines for beverages in cans and bottles; vending machine rental services; and advertising space through Sticker Wrap and touchscreen Digital Advertising. Sun Vending Technology Public Company Limited was founded in 1975 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.52,
     "pe_ratio": 10.86,
-    "dividend_yield": 3.31,
+    "dividend_yield": 3.29,
     "high_1m": 1.54,
     "low_1m": 1.38,
     "support_levels": [
-      1.14,
-      NaN
+      1.31,
+      1.4,
+      1.5
     ],
     "resistance_levels": [
-      NaN,
-      1.7
+      1.55,
+      1.65
     ],
     "upcoming_xd": "2026-03-13",
     "upcoming_dividend_amount": 0.05,
@@ -385324,7 +385475,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.52
       }
     ]
   },
@@ -385336,7 +385487,7 @@ var STOCKS_DATABASE = {
     "pe_ratio": 12.63,
     "dividend_yield": 6.77,
     "high_1m": 4.9,
-    "low_1m": 4.44,
+    "low_1m": 4.54,
     "support_levels": [
       3.82,
       4.28,
@@ -385883,16 +386034,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Symphony Communication Public Company Limited provides circuit communication services in Thailand, Southeast Asian countries, and internationally. The company offers domestic and international network connectivity services; Internet services, including direct internet, SME broadband internet, internet exchange, and IP transit services; data center services; and cloud services comprising cloud infrastructure as a service, backup as a service, DR as a service, and cloud direct connect services. It also provides managed security services, such as network security services that consist of appliance firewall, virtual firewall, and anti-DDoS; IT security services, which include end point detection and response, data loss prevention, and web application firewall; and cybersecurity services comprising vulnerability assessment, penetration test, awareness training, and digital risk protection services, as well as log monitoring and alert incident response services. In addition, the company offers ICT solutions, including wireless solutions and cloud PABX. Symphony Communication Public Company Limited was incorporated in 2005 and is headquartered in Bangkok, Thailand.",
     "current_price": 5.76,
     "pe_ratio": 15.57,
-    "dividend_yield": 1.66,
+    "dividend_yield": 1.69,
     "high_1m": 6.32,
     "low_1m": 5.6,
     "support_levels": [
-      2.92,
-      NaN
+      4.74,
+      5.55,
+      5.7
     ],
     "resistance_levels": [
-      NaN,
-      7.15
+      5.95,
+      6.75
     ],
     "upcoming_xd": "2026-03-13",
     "upcoming_dividend_amount": 0.1,
@@ -386422,7 +386574,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 5.76
       }
     ]
   },
@@ -386436,12 +386588,12 @@ var STOCKS_DATABASE = {
     "high_1m": 9.0,
     "low_1m": 8.7,
     "support_levels": [
-      8.46,
-      NaN
+      8.75
     ],
     "resistance_levels": [
-      NaN,
-      10.74
+      9.77,
+      10.09,
+      10.4
     ],
     "upcoming_xd": "2026-08-19",
     "upcoming_dividend_amount": 0.1,
@@ -386971,7 +387123,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.88
       }
     ]
   },
@@ -386981,16 +387133,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Syntec Construction Public Company Limited, together with its subsidiaries, provides construction contracting and real estate development services in Thailand. It operates in four segments: Construction Business; Real Estate Development for Room Service or Service Apartment and Rental Business; Operate the Management Business for Hotel, Service Apartment, and Other Properties; and Provide Consulting Services, Procurement, Work Installation, Sanitary System, Electricity System, and Plumping System. The company offers construction services comprising preparatory, piling, foundation, soil erosion protection, structure, architecture, architectural, and landscape architectural works, as well as system engineering services, consisting of electrical system, mechanical system, sanitation work, elevator system, air conditioning, and various automation system works. Its construction projects include hotels, data centers, shopping centers, warehouses and factories, housing, hospitals, institutional education, energy, condominiums, and offices. The company also designs and installs solar rooftop power plants; and installs chiller systems for air conditioning in shopping malls, office buildings, industrial factories, and hospitals. In addition, it provides mechanical and electrical engineering, civil engineering and infrastructure work, piling and specialist foundation engineering, environmental engineering, specialized retrofitting and refurbishment, and engineering design with project consultancy and management services, as well as hotel business management and services. It serves public agencies and the private sector. The company was formerly known as Siam Syntech Construction Public Company Limited and changed its name to Syntec Construction Public Company Limited in April 2004. Syntec Construction Public Company Limited was incorporated in 1988 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.74,
     "pe_ratio": 4.35,
-    "dividend_yield": 6.86,
+    "dividend_yield": 6.9,
     "high_1m": 1.79,
     "low_1m": 1.71,
     "support_levels": [
-      1.48,
-      NaN
+      1.54,
+      1.71
     ],
     "resistance_levels": [
-      NaN,
-      1.99
+      1.88,
+      1.97
     ],
     "upcoming_xd": "2026-09-29",
     "upcoming_dividend_amount": 0.05,
@@ -387520,7 +387672,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.74
       }
     ]
   },
@@ -387530,16 +387682,15 @@ var STOCKS_DATABASE = {
     "business_summary": "T.A.C. Consumer Public Company Limited engages in the manufacture and distribution of beverage in Thailand and internationally. It operates through two segments, Manufacture and Distribution of Beverage; and Distribution of Dietary Supplement and Beauty Product. The company provides milk green tea under the Na-Arun name; fruit drinks under the TRIVA name; B2B cold beverage dispenser; and tea premix powder under the All Café name, as well as vending machines. It is also involved in character license business under the Dogplease, Warbie Yama, LINE CREATORS, Bellygom, OHIGE no PON, MOCHI MOCHI PANDA, Wachifield, Yale University, and VITHITA ANIMATION names. In addition, the company engages in the distribution of dietary supplements, skin care, and beauty products. T.A.C. Consumer Public Company Limited was incorporated in 2002 and is headquartered in Yan Nawa, Thailand.",
     "current_price": 5.96,
     "pe_ratio": 10.28,
-    "dividend_yield": 6.86,
+    "dividend_yield": 6.88,
     "high_1m": 6.22,
     "low_1m": 5.78,
     "support_levels": [
-      4.6,
-      NaN
+      4.96,
+      5.52
     ],
     "resistance_levels": [
-      NaN,
-      6.54
+      6.41
     ],
     "upcoming_xd": "2026-11-25",
     "upcoming_dividend_amount": 0.2,
@@ -388069,7 +388220,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 5.96
       }
     ]
   },
@@ -388078,17 +388229,19 @@ var STOCKS_DATABASE = {
     "name": "Thai Agro Energy Public Company Limited",
     "business_summary": "Thai Agro Energy Public Company Limited produces and distributes ethanol for fuel in Thailand. It also offers potassium humate, a soil conditioner. The company was founded in 2001 and is headquartered in Bangkok, Thailand. Thai Agro Energy Public Company Limited operates as a subsidiary of Lanna Resources Public Company Limited.",
     "current_price": 1.42,
-    "pe_ratio": 4.73,
-    "dividend_yield": 7.09,
+    "pe_ratio": 4.58,
+    "dividend_yield": 7.04,
     "high_1m": 1.53,
     "low_1m": 1.39,
     "support_levels": [
-      0.44,
-      NaN
+      0.94,
+      1.33,
+      1.41
     ],
     "resistance_levels": [
-      NaN,
-      1.89
+      1.63,
+      1.68,
+      1.74
     ],
     "upcoming_xd": "2026-09-04",
     "upcoming_dividend_amount": 0.05,
@@ -388618,7 +388771,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.42
       }
     ]
   },
@@ -388632,12 +388785,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.4,
     "low_1m": 0.35,
     "support_levels": [
-      0.29,
-      NaN
+      0.34,
+      0.35,
+      0.36
     ],
     "resistance_levels": [
-      NaN,
-      0.54
+      0.39,
+      0.4,
+      0.41
     ],
     "upcoming_xd": "2023-03-17",
     "upcoming_dividend_amount": 0.03,
@@ -389163,7 +389318,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.37
       }
     ]
   },
@@ -389173,16 +389328,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Tanachira Retail Corporation Public Company Limited operates as a fashion lifestyle retailer in Thailand, China, Vietnam, Japan, Hongkong, Singapore, Saudi Arabia, Norway, and internationally. The company engages in the distribution of gemstone jewelry, leather goods, bags, shoes, furniture, and home decorations. It is also involved in the general wholesale; retail sale in other non-specialised stores; wholesale and online distribution of body care, skin care, and home ambience products; spa, restaurant, and beverages businesses; and investment business. In addition, it imports and distributes incense and skin care products, as well as imports, exports, and distributes clothes, bags, and miscellaneous goods. The company offers its products under the Cath Kidston, GANNI, Gordon Ramsay Bread Street Kitchen & Bar, HARNN, Harnn Wellness and Hospitality, MM6 Maison Margiela, Marimekko, PANDORA, Street Pizza, Street Burger, LIVE!, UNITED ARROWS, and Vuudh brands. Tanachira Retail Corporation Public Company Limited was founded in 2010 and is based in Bangkok, Thailand.",
     "current_price": 3.94,
     "pe_ratio": 24.62,
-    "dividend_yield": 7.03,
+    "dividend_yield": 6.85,
     "high_1m": 4.04,
     "low_1m": 3.8,
     "support_levels": [
-      3.19,
-      NaN
+      3.54,
+      3.65,
+      3.85
     ],
     "resistance_levels": [
-      NaN,
-      4.18
+      4.06
     ],
     "upcoming_xd": "2026-05-06",
     "upcoming_dividend_amount": 0.27,
@@ -389688,7 +389843,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.94
       }
     ]
   },
@@ -389709,9 +389864,9 @@ var STOCKS_DATABASE = {
       0.57,
       0.54
     ],
-    "upcoming_xd": "2027-01-17",
+    "upcoming_xd": "2027-01-18",
     "upcoming_dividend_amount": 0.04,
-    "upcoming_payment_date": "2027-02-01",
+    "upcoming_payment_date": "2027-02-02",
     "dividend_history": [
       {
         "date": "2024-04-17",
@@ -390247,16 +390402,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Tipco Asphalt Public Company Limited, together with its subsidiaries, manufactures and distributes asphalt and petroleum products in Thailand and internationally. It operates through Manufacturing and Trading; and Construction Business segments. The company engages in manufacturing and trading of asphalt, petroleum oil, and asphalt concrete products; marine logistics; and construction services related to highway construction and road rehabilitation. It is also involved in the distribution of machines, materials, and tools for road construction; ship management and agency; marine transportation; sale of construction materials; storage; and tank rental activities. In addition, the company offers asphalt cement and emulsion, cutback asphalt, modified asphalt emulsion, polymer modified asphalt, and premium asphalt; premix, joint sealer, and coating applications; technical services; and research and development services. It serves contractors, traders, terminal owners, and distributors. Tipco Asphalt Public Company Limited was founded in 1979 and is headquartered in Bangkok, Thailand.",
     "current_price": 14.9,
     "pe_ratio": 16.37,
-    "dividend_yield": 3.3,
+    "dividend_yield": 3.36,
     "high_1m": 16.84,
-    "low_1m": 15.05,
+    "low_1m": 14.85,
     "support_levels": [
-      12.17,
-      NaN
+      12.27,
+      13.35
     ],
     "resistance_levels": [
-      NaN,
-      17.57
+      17.47
     ],
     "upcoming_xd": "2026-11-25",
     "upcoming_dividend_amount": 0.3,
@@ -390786,7 +390940,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 14.9
       }
     ]
   },
@@ -390796,16 +390950,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Auto Tools and Die Public Company Limited engages in the design, manufacture, and distribution of automotive parts in Thailand. The company offers dies, checking fixtures, assembly jigs, and automotive press parts. It also offers electronic deposition plating system products for use in the auto tool and die manufacturing industries. Thai Auto Tools and Die Public Company Limited was founded in 1993 and is headquartered in Pathum Thani, Thailand.",
     "current_price": 1.0,
     "pe_ratio": 5.0,
-    "dividend_yield": 7.07,
+    "dividend_yield": 7.0,
     "high_1m": 1.0,
     "low_1m": 0.97,
     "support_levels": [
-      0.86,
-      NaN
+      0.9,
+      0.98
     ],
     "resistance_levels": [
-      NaN,
-      1.16
+      1.03,
+      1.07
     ],
     "upcoming_xd": "2026-05-06",
     "upcoming_dividend_amount": 0.07,
@@ -391303,7 +391457,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.0
       }
     ]
   },
@@ -391313,16 +391467,17 @@ var STOCKS_DATABASE = {
     "business_summary": "TBN Corporation Public Company Limited engages in the sales and development of software in Thailand. The company provides low-code solutions to various blue-chip and multinational corporations. It also offers Mendix low-code platform, a software development technology. In addition, the company is involved in consultation on software development. TBN Corporation Public Company Limited was founded in 2008 and is based in Bangkok, Thailand.",
     "current_price": 3.2,
     "pe_ratio": null,
-    "dividend_yield": 6.25,
+    "dividend_yield": 6.56,
     "high_1m": 3.5,
-    "low_1m": 3.24,
+    "low_1m": 3.2,
     "support_levels": [
       3.18,
-      NaN
+      3.04
     ],
     "resistance_levels": [
-      NaN,
-      4.33
+      3.57,
+      3.66,
+      3.76
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.21,
@@ -391824,7 +391979,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.2
       }
     ]
   },
@@ -391836,7 +391991,7 @@ var STOCKS_DATABASE = {
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 1.08,
-    "low_1m": 0.95,
+    "low_1m": 0.98,
     "support_levels": [
       0.82,
       0.95
@@ -392384,16 +392539,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Tropical Canning (Thailand) Public Company Limited manufactures and trades in canned and pouched seafood products in Thailand, the rest of the Asia continent, the America continent, the European continent, the Australia continent, and the Africa continent. The company offers tuna, sardines, mackerel, and salmon; and wet pet food, such as canned, pouch, and aluminum tray wet food, as well as wet cat treats. It sells its products under the TCB, Snappy Tom, and hug Plus brands. Tropical Canning (Thailand) Public Company Limited was founded in 1979 and is based in Hat Yai, Thailand.",
     "current_price": 8.42,
     "pe_ratio": 7.87,
-    "dividend_yield": 3.55,
+    "dividend_yield": 3.56,
     "high_1m": 8.94,
     "low_1m": 7.9,
     "support_levels": [
-      4.65,
-      NaN
+      5.6,
+      6.55,
+      8.13
     ],
     "resistance_levels": [
-      NaN,
-      9.05
+      8.95
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.3,
@@ -392923,7 +393078,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.42
       }
     ]
   },
@@ -392933,16 +393088,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Thanachart Capital Public Company Limited, an investment holding company, offers various financial services in Thailand. It operates through The Company, Assets Management Business, Securities Business, Life Insurance Business, Non-Life Insurance Business, Asset Management Business, Hire Purchase and Leasing Business, and Other Businesses segments. The company engages in distressed asset management, commercial banking, non-performing asset management, securities brokerage, and investment businesses. It also provides asset-based financing comprising term loan and working capital; provision of life, personal accident, and health insurance products, as well as mortgage reducing term assurance for protection of individuals who are property loan borrowers. In addition, the company offers non-life insurance products in the areas of fire, automobile, marine and transportation, and miscellaneous; life and health protection insurance products to individuals, institutions, and organizations; and auto hire purchase and financials leasing services for passenger cars, as well as vehicles for commercial purposes, such as pick-ups, taxis, truck tractors and lorries, etc. The company was formerly known as National Finance Public Company Limited and changed its name to Thanachart Capital Public Company Limited in April 2006. Thanachart Capital Public Company Limited was incorporated in 1959 and is based in Bangkok, Thailand.",
     "current_price": 78.5,
     "pe_ratio": 9.3,
-    "dividend_yield": 4.76,
+    "dividend_yield": 4.71,
     "high_1m": 79.75,
     "low_1m": 75.25,
     "support_levels": [
-      50.78,
-      NaN
+      68.98,
+      74.25,
+      76.25
     ],
     "resistance_levels": [
-      NaN,
-      90.09
+      84.5,
+      87.64
     ],
     "upcoming_xd": "2026-09-11",
     "upcoming_dividend_amount": 1.5,
@@ -393472,7 +393628,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 78.5
       }
     ]
   },
@@ -393486,12 +393642,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.27,
     "low_1m": 0.24,
     "support_levels": [
-      0.24,
-      NaN
+      0.24
     ],
     "resistance_levels": [
-      NaN,
-      0.43
+      0.27,
+      0.28,
+      0.29
     ],
     "upcoming_xd": "2024-05-30",
     "upcoming_dividend_amount": 0.03,
@@ -393993,7 +394149,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.25
       }
     ]
   },
@@ -394007,12 +394163,12 @@ var STOCKS_DATABASE = {
     "high_1m": 2.84,
     "low_1m": 2.58,
     "support_levels": [
-      2.18,
-      NaN
+      2.3,
+      2.39,
+      2.7
     ],
     "resistance_levels": [
-      NaN,
-      2.9
+      2.85
     ],
     "upcoming_xd": "2018-05-07",
     "upcoming_dividend_amount": 0.02,
@@ -394536,12 +394692,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.37,
     "low_1m": 0.1,
     "support_levels": [
-      0.1,
-      NaN
+      0.12,
+      0.27,
+      0.28
     ],
     "resistance_levels": [
-      NaN,
-      0.38
+      0.34,
+      0.36
     ],
     "upcoming_xd": "2019-03-21",
     "upcoming_dividend_amount": 0.09,
@@ -395059,7 +395216,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.3
       }
     ]
   },
@@ -395618,16 +395775,18 @@ var STOCKS_DATABASE = {
     "business_summary": "Team Precision Public Company Limited, together with its subsidiaries, produces and assembles printed circuit and electronics circuit boards in Thailand and internationally. The company offers electronics manufacturing services, such as through-hole assembly; surface mount technology assembly; fine pitch ball grid array, flip chip, and chip-on-board assembly in clean-room environment; de-ionized water-cleaning; chemical compound encapsulation; and box build and retail packing services. It also provides design and prototyping services, including design for manufacturing, design for test, PCB layout design, and complete product software and hardware design. In addition, the company offers logistics and warehousing services comprising build to order, configure to order, fulfillment warehouse, hub warehousing with online monitoring, and overseas milk run services. The company serves customers in the industrial, medical, specialty, communication, and consumer industries. Team Precision Public Company Limited was incorporated in 1990 and is based in Mueang Prachinburi, Thailand.",
     "current_price": 4.72,
     "pe_ratio": 9.44,
-    "dividend_yield": 5.67,
+    "dividend_yield": 5.72,
     "high_1m": 5.2,
     "low_1m": 4.28,
     "support_levels": [
-      2.03,
-      NaN
+      3.17,
+      4.15,
+      4.38
     ],
     "resistance_levels": [
-      NaN,
-      6.9
+      4.86,
+      5.04,
+      6.17
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.12,
@@ -396157,7 +396316,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.72
       }
     ]
   },
@@ -396167,16 +396326,16 @@ var STOCKS_DATABASE = {
     "business_summary": "TEAM Consulting Engineering and Management Public Company Limited, together with its subsidiaries, provides integrated engineering, environment, and management consultancy services in Thailand and internationally. The company offers transportation and logistics services, such as roads, bridges, intercity expressways, mass transit systems, rail systems, double-track railways, high-speed trains, airports, ports, traffic engineering and management, and logistics management. It also provides services related to water supply development, and water resource management and development for consumption, irrigation, hydropower, flood prevention and drainage, coastal engineering, and water situation forecasting. The company also offers planning, designing, project analysis and management, construction supervision, operation, and maintenance for building and infrastructure projects; and services related to building and utility systems, including real estate development projects, such as condominiums, hotels, shopping centers and mixed-use complexes, industrial estates, factories, green buildings, urban and regional planning, land development planning, buildings, and industrial estates, as well as the transit oriented development. It provides consulting services related to energy, power, oil and gas, and petroleum as well as related industries including port and utilities; in the areas of strategic management, finance and investment, accounting, marketing, project management, and project development; and in the field of geotechnical, foundation, and underground structure engineering services. The company also offers architectural planning and design, interior design, urban development, and landscape architecture services; engineering, procurement, and construction services; and asset management, and climate and sustainability services, as well as installs and manages various measurement systems. The company was incorporated in 1978 and is based in Bangkok, Thailand.",
     "current_price": 2.74,
     "pe_ratio": 10.15,
-    "dividend_yield": 5.93,
+    "dividend_yield": 5.84,
     "high_1m": 2.8,
     "low_1m": 2.62,
     "support_levels": [
-      2.56,
-      NaN
+      2.66
     ],
     "resistance_levels": [
-      NaN,
-      3.45
+      3.04,
+      3.16,
+      3.28
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.16,
@@ -396706,7 +396865,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.74
       }
     ]
   },
@@ -396716,16 +396875,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Eastern Group Holdings Public Company Limited, together with its subsidiaries, engages in the rubber, crude palm oil, renewable energy and organic waste management, and logistics businesses in Thailand and internationally. It produces and trades in concentrated latex, block rubber, and palm seed oil products; and crude palm oil that is used in consumer products, and animal feed industries, as well as raw materials to produce biodiesel. The company is also involved in the treatment of wastewater; production of biogas; and operates transports raw materials. The company was founded in 1991 and is headquartered in Chonburi, Thailand.",
     "current_price": 3.16,
     "pe_ratio": 7.18,
-    "dividend_yield": 7.05,
+    "dividend_yield": 6.96,
     "high_1m": 3.2,
     "low_1m": 2.96,
     "support_levels": [
-      2.68,
-      NaN
+      2.88,
+      3.06
     ],
     "resistance_levels": [
-      NaN,
-      3.44
+      3.29,
+      3.41
     ],
     "upcoming_xd": "2026-03-19",
     "upcoming_dividend_amount": 0.22,
@@ -397231,7 +397390,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.16
       }
     ]
   },
@@ -397241,16 +397400,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Teka Construction Public Company Limited operates as a construction business in Thailand. The company provides construction services for various buildings, such as office buildings, educational buildings, shopping centers, hotels, industrial buildings, and residential buildings. It serves government and private sectors. The company was founded in 1984 and is headquartered in Nonthaburi, Thailand. Teka Construction Public Company Limited is a subsidiary of Wanit Holding Company Limited.",
     "current_price": 1.67,
     "pe_ratio": 6.96,
-    "dividend_yield": 9.15,
+    "dividend_yield": 8.98,
     "high_1m": 1.73,
     "low_1m": 1.55,
     "support_levels": [
-      1.52,
-      NaN
+      1.55
     ],
     "resistance_levels": [
-      NaN,
-      2.02
+      1.71,
+      1.78,
+      1.87
     ],
     "upcoming_xd": "2026-03-02",
     "upcoming_dividend_amount": 0.15,
@@ -397760,7 +397919,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.67
       }
     ]
   },
@@ -398284,7 +398443,7 @@ var STOCKS_DATABASE = {
     "current_price": 14.85,
     "pe_ratio": 0.13,
     "dividend_yield": 0.0,
-    "high_1m": 16.4,
+    "high_1m": 16.2,
     "low_1m": 14.6,
     "support_levels": [
       14.6,
@@ -398705,6 +398864,10 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-17",
+        "close": 14.85
+      },
+      {
+        "date": "2026-12-18",
         "close": 14.85
       }
     ]
@@ -399472,16 +399635,18 @@ var STOCKS_DATABASE = {
     "business_summary": "Terabyte Plus Public Company Limited provides IT solutions in Thailand. It offers cloud and recurring services, such as datacenter on cloud, such as Infrastructure-as-a-Service(IaaS), ERP on cloud, VDI on cloud, and other services; on-premises hardware and cyber security solutions, including identity and access management, endpoint security, network security, data loss prevention, backup and recovery, and legal compliance; logistics software intelligent transport management; and data analytics solutions and services, such as training consult, data preparation, and business intelligence solutions. The company was founded in 2005 and is based in Bangkok, Thailand.",
     "current_price": 1.17,
     "pe_ratio": 13.0,
-    "dividend_yield": 8.74,
+    "dividend_yield": 8.89,
     "high_1m": 1.38,
     "low_1m": 0.96,
     "support_levels": [
-      0.86,
-      NaN
+      0.87,
+      1.03,
+      1.1
     ],
     "resistance_levels": [
-      NaN,
-      1.64
+      1.25,
+      1.39,
+      1.55
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.04,
@@ -399987,7 +400152,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.17
       }
     ]
   },
@@ -399997,16 +400162,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Thaifoods Group Public Company Limited, together with its subsidiaries, engages in the production and distribution of chicken and swine products in Thailand, Vietnam, Japan, and internationally. It operates through five segments: Poultry Business, Swine Business, Feed Mill Business, Retail Business, and Other Businesses. The company offers frozen chicken products; and processed foods, including jumbo cheese, chicken hotdog cheese, footlong chicken, chicken cocktail cheese, chicken garlic, cheese, smoked chicken, smoked crispy chicken, and jumbo smoked chicken sausages; chili chicken and chicken yor roll, chili chicken and chicken yor slide, chili bologna, bolognas, chicken meatball with crab stick, chicken tendon meat ball, and chicken meatball with seaweed. It also provides pork products comprising collar, shoulder, knuckle, spare rib, ham, tenderloin, belly, and head; and feed products. In addition, the company is involved in production and distribution of broiler chick, and sauce and seasoning products; research of cattle disease; manufacturing of vaccine, sack, and plastic sack; retail and real estate development businesses, as well as construction business and related services; breeding and distribution of pets; production and distribution of renewable energy; and operates as a consulting and service provider for logistics software. Further, it provides credit and leasing; and asset management services. Thaifoods Group Public Company Limited was founded in 1987 and is based in Bangkok, Thailand.",
     "current_price": 9.54,
     "pe_ratio": 8.59,
-    "dividend_yield": 7.47,
+    "dividend_yield": 7.44,
     "high_1m": 9.94,
     "low_1m": 8.78,
     "support_levels": [
-      3.88,
-      NaN
+      4.03,
+      8.42,
+      9.01
     ],
     "resistance_levels": [
-      NaN,
-      11.12
+      9.87,
+      10.73
     ],
     "upcoming_xd": "2026-11-25",
     "upcoming_dividend_amount": 0.1,
@@ -400536,7 +400702,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 9.54
       }
     ]
   },
@@ -400550,11 +400716,10 @@ var STOCKS_DATABASE = {
     "high_1m": 0.05,
     "low_1m": 0.04,
     "support_levels": [
-      0.03,
-      NaN
+      0.03
     ],
     "resistance_levels": [
-      NaN,
+      0.05,
       0.06
     ],
     "upcoming_xd": "2004-03-18",
@@ -401053,7 +401218,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.04
       }
     ]
   },
@@ -401063,16 +401228,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Union Feedmill Public Company Limited, together with its subsidiaries, manufactures and distributes animal feeds in Thailand, Sri Lanka, Pakistan, Indonesia, and internationally. The company operates through four segments: Shrimp Feed Products, Fish Feed Products, Livestock Feed Products, and Others. It offers aquaculture feed products for shrimp, fish, and frog; and livestock feed products comprising chicken, duck, pig, and quail feeds, as well as crab feed products. The company markets its products under the PROFEED, PROFEED TURBO, FCR, AQUAFEED, AQUAFEED LIGHT, EGOFEED, D-GROW, NANAMI, HITECH, KHUNSUEK, NEOPRO, SEASON FAT, TUXEDO, JUMBO FISHO, START MATCH, ONIL, SUPER BLOW, D-LIGHT, GOLDEN FROG, and SILVER FROG brands. It also exports its products to Indonesia, India, Sri Lanka, Bangladesh, Malaysia, Myanmar, and Laos. The company was incorporated in 2000 and is headquartered in Samut Sakhon, Thailand. Thai Union Feedmill Public Company Limited is a subsidiary of Thai Union Group Public Company Limited.",
     "current_price": 6.02,
     "pe_ratio": 10.2,
-    "dividend_yield": 8.03,
+    "dividend_yield": 7.97,
     "high_1m": 6.18,
     "low_1m": 5.9,
     "support_levels": [
-      5.39,
-      NaN
+      5.48,
+      5.88
     ],
     "resistance_levels": [
-      NaN,
-      6.76
+      6.4,
+      6.66
     ],
     "upcoming_xd": "2026-08-13",
     "upcoming_dividend_amount": 0.18,
@@ -401598,7 +401763,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 6.02
       }
     ]
   },
@@ -402143,6 +402308,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-15",
         "close": 179.0
+      },
+      {
+        "date": "2026-12-18",
+        "close": 178.5
       }
     ]
   },
@@ -402156,12 +402325,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.9,
     "low_1m": 0.77,
     "support_levels": [
-      0.77,
-      NaN
+      0.79
     ],
     "resistance_levels": [
-      NaN,
-      1.48
+      1.16,
+      1.39,
+      1.44
     ],
     "upcoming_xd": "2026-05-06",
     "upcoming_dividend_amount": 0.0,
@@ -402667,7 +402836,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.8
       }
     ]
   },
@@ -403198,11 +403367,11 @@ var STOCKS_DATABASE = {
     "high_1m": 0.04,
     "low_1m": 0.02,
     "support_levels": [
-      0.02,
-      NaN
+      0.02
     ],
     "resistance_levels": [
-      NaN,
+      0.04,
+      0.05,
       0.06
     ],
     "upcoming_xd": "1997-04-03",
@@ -403692,7 +403861,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.03
       }
     ]
   },
@@ -403707,11 +403876,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.36,
     "support_levels": [
       0.36,
-      NaN
+      0.35
     ],
     "resistance_levels": [
-      NaN,
-      0.57
+      0.42,
+      0.45,
+      0.47
     ],
     "upcoming_xd": "2012-03-28",
     "upcoming_dividend_amount": 0.0,
@@ -404221,7 +404391,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.37
       }
     ]
   },
@@ -404231,16 +404401,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Airways International Public Company Limited, together with its subsidiaries, engages in the airline business and business units related directly with transportation in Thailand and internationally. It operates through three segments: Air Transportation Activities, Business Units, and Other Activities. The Air Transportation Activities segment provides passenger, freight, and mail services. The Business Units segment is involved in transportation activities, such as cargo and mail commercial, ground customer, ground support equipment, and catering services. The Other Activities segment provides transportation supporting activities comprising flight management services, sale of duty-free goods, and sale of souvenir products from the maintenance division. In addition, the company offers tourism, information technology for travel, and aviation training services. Further, it operates aircraft maintenance, repair and overhaul service. Thai Airways International Public Company Limited was founded in 1959 and is based in Bangkok, Thailand.",
     "current_price": 4.94,
     "pe_ratio": 8.82,
-    "dividend_yield": 4.29,
+    "dividend_yield": 4.25,
     "high_1m": 5.28,
     "low_1m": 4.78,
     "support_levels": [
-      4.78,
-      NaN
+      4.88
     ],
     "resistance_levels": [
-      NaN,
-      8.93
+      6.0,
+      6.22,
+      6.91
     ],
     "upcoming_xd": "2026-04-24",
     "upcoming_dividend_amount": 0.21,
@@ -404770,7 +404940,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.94
       }
     ]
   },
@@ -404784,12 +404954,11 @@ var STOCKS_DATABASE = {
     "high_1m": 1.8,
     "low_1m": 1.54,
     "support_levels": [
-      0.91,
-      NaN
+      1.43,
+      1.53
     ],
     "resistance_levels": [
-      NaN,
-      1.9
+      1.69
     ],
     "upcoming_xd": "2025-04-21",
     "upcoming_dividend_amount": 0.02,
@@ -405319,7 +405488,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.61
       }
     ]
   },
@@ -405333,12 +405502,14 @@ var STOCKS_DATABASE = {
     "high_1m": 2.1,
     "low_1m": 1.95,
     "support_levels": [
-      1.45,
-      NaN
+      1.46,
+      1.55,
+      1.95
     ],
     "resistance_levels": [
-      NaN,
-      2.46
+      2.11,
+      2.33,
+      2.4
     ],
     "upcoming_xd": "2026-10-07",
     "upcoming_dividend_amount": 0.06,
@@ -405868,7 +406039,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.0
       }
     ]
   },
@@ -405882,12 +406053,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.82,
     "low_1m": 0.72,
     "support_levels": [
-      0.54,
-      NaN
+      0.64,
+      0.66,
+      0.72
     ],
     "resistance_levels": [
-      NaN,
-      1.3
+      0.78,
+      0.82,
+      1.18
     ],
     "upcoming_xd": "2023-03-14",
     "upcoming_dividend_amount": 0.1,
@@ -406417,7 +406590,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.76
       }
     ]
   },
@@ -406427,16 +406600,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Thonburi Healthcare Group Public Company Limited, together with its subsidiaries, engages in the operation of hospitals in Thailand and Singapore. It operates through six segments: Hospital Operations, Hospital Management, Healthcare Solution Provider, Development and Sales of Hospital Operation Software, Property Development, and Holding. The company offers medical services for various fields, including brain and neurology, bone and joint, gastrointestinal, liver, heart, obstetrics, and gynecology, as well as management services for provincial state hospitals; and operates specialized medical service, step-down care, and hospital heart centers. It also provides senior medical and residence services; distributes medical supplies, devices, and equipment; and retail sales of pharmaceutical and medicinal goods, as well as healthcare products. In addition, the company engages in the development of software for the management of the hospital; development of projects related to health and medical services; and purchase of medicine and central medical supplies. Further, it is involved in private hospital activities; land and property development; consulting and writing computer programs; health care services and telemedicine; real estate services and property management; and production and sale of electricity. It also produces and distributes solar electric power. The company was formerly known as Thonburi Hospital Public Company Limited and changed its name to Thonburi Healthcare Group Public Company Limited in December 2015. Thonburi Healthcare Group Public Company Limited was founded in 1976 and is headquartered in Bangkok, Thailand.",
     "current_price": 7.98,
     "pe_ratio": 28.5,
-    "dividend_yield": 1.76,
+    "dividend_yield": 1.75,
     "high_1m": 7.98,
     "low_1m": 7.9,
     "support_levels": [
-      6.35,
-      NaN
+      6.45,
+      7.2,
+      7.41
     ],
     "resistance_levels": [
-      NaN,
-      9.74
+      9.15,
+      9.44
     ],
     "upcoming_xd": "2026-03-12",
     "upcoming_dividend_amount": 0.14,
@@ -406966,7 +407140,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 7.98
       }
     ]
   },
@@ -406976,16 +407150,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thantawan Industry Public Company Limited engages in the manufacture and sale of plastic products in Thailand, Europe, rest of Asia, America, Australia, and Africa. The company offers drinking straws, zipper and slider bags, general bags, cling wraps, zip profiles, and body scrubs; compostable products comprising paper and bio straws; shopping bags, gloves, cutlery and agricultural films, and garbage bags; and zipper tapes, resin scraps, etc. It sells its products under the Kitchen Neat, Fresh & Fresh, Zip Solution, SUNZIP, SUNMUM, and SUNBIO brands. The company was formerly known as Blowtech (Thailand) Co., Ltd. and changed its name to Thantawan Industry Public Company Limited in 1994. The company was founded in 1978 and is headquartered in Sam Phran, Thailand. Thantawan Industry Public Company Limited is a subsidiary of Sunflower Company Limited.",
     "current_price": 23.1,
     "pe_ratio": 9.09,
-    "dividend_yield": 6.47,
+    "dividend_yield": 6.49,
     "high_1m": 23.45,
     "low_1m": 22.2,
     "support_levels": [
-      19.72,
-      NaN
+      19.81,
+      20.76,
+      21.89
     ],
     "resistance_levels": [
-      NaN,
-      23.45
+      23.2
     ],
     "upcoming_xd": "2026-08-19",
     "upcoming_dividend_amount": 0.55,
@@ -407515,7 +407689,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 23.1
       }
     ]
   },
@@ -407529,12 +407703,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.31,
     "low_1m": 0.26,
     "support_levels": [
-      0.26,
-      NaN
+      0.26
     ],
     "resistance_levels": [
-      NaN,
-      0.41
+      0.3,
+      0.31,
+      0.32
     ],
     "upcoming_xd": "2019-07-25",
     "upcoming_dividend_amount": 0.04,
@@ -408036,7 +408210,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.29
       }
     ]
   },
@@ -408464,6 +408638,10 @@ var STOCKS_DATABASE = {
       {
         "date": "2026-12-17",
         "close": 0.46
+      },
+      {
+        "date": "2026-12-18",
+        "close": 0.46
       }
     ]
   },
@@ -408477,12 +408655,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.54,
     "low_1m": 0.29,
     "support_levels": [
-      0.29,
-      NaN
+      0.31,
+      0.35,
+      0.4
     ],
     "resistance_levels": [
-      NaN,
-      0.78
+      0.73
     ],
     "upcoming_xd": "2021-04-29",
     "upcoming_dividend_amount": 0.04,
@@ -409012,7 +409190,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.46
       }
     ]
   },
@@ -409026,12 +409204,12 @@ var STOCKS_DATABASE = {
     "high_1m": 1.25,
     "low_1m": 1.14,
     "support_levels": [
-      0.93,
-      NaN
+      0.99
     ],
     "resistance_levels": [
-      NaN,
-      1.55
+      1.26,
+      1.38,
+      1.5
     ],
     "upcoming_xd": "2024-05-03",
     "upcoming_dividend_amount": 0.07,
@@ -409561,7 +409739,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.18
       }
     ]
   },
@@ -409570,17 +409748,19 @@ var STOCKS_DATABASE = {
     "name": "Tidlor Holdings Public Company Limited",
     "business_summary": "Tidlor Holdings Public Company Limited provides loans and insurance brokerage services in Thailand. The company offers vehicle title loans for motorcycles, cars, pickups trucks, and commercial trucks; and various insurance products, such as car, electric vehicle, personal accident, travel, home, accident, life, and health under the Shield Insurance Broker, Areegator, and heygoody brands. It also provides hire purchase for vehicles. Tidlor Holdings Public Company Limited was incorporated in 2006 and is based in Bangkok, Thailand.",
     "current_price": 15.9,
-    "pe_ratio": 8.11,
-    "dividend_yield": 4.29,
+    "pe_ratio": 8.2,
+    "dividend_yield": 4.34,
     "high_1m": 17.6,
     "low_1m": 15.5,
     "support_levels": [
-      13.28,
-      NaN
+      13.57,
+      14.34,
+      15.2
     ],
     "resistance_levels": [
-      NaN,
-      20.4
+      16.84,
+      17.4,
+      19.87
     ],
     "upcoming_xd": "2026-06-02",
     "upcoming_dividend_amount": 0.69,
@@ -410078,7 +410258,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 15.9
       }
     ]
   },
@@ -410092,12 +410272,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.48,
     "low_1m": 0.35,
     "support_levels": [
-      0.21,
-      NaN
+      0.25,
+      0.35,
+      0.38
     ],
     "resistance_levels": [
-      NaN,
-      0.99
+      0.48,
+      0.5,
+      0.79
     ],
     "upcoming_xd": "2022-03-09",
     "upcoming_dividend_amount": 0.06,
@@ -410603,7 +410785,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.4
       }
     ]
   },
@@ -410639,12 +410821,13 @@ var STOCKS_DATABASE = {
     "high_1m": 6.76,
     "low_1m": 6.4,
     "support_levels": [
-      5.77,
-      NaN
+      5.84,
+      6.16
     ],
     "resistance_levels": [
-      NaN,
-      7.9
+      6.72,
+      6.99,
+      7.47
     ],
     "upcoming_xd": "2026-11-27",
     "upcoming_dividend_amount": 0.15,
@@ -411174,7 +411357,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 6.4
       }
     ]
   },
@@ -411184,16 +411367,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Dhipaya Group Holdings Public Company Limited, through its subsidiaries, provides non-life insurance products in Thailand. It operates through three segments: Non-life Insurance, Investment Business, and Insurance Supported Business. The company acts as a non-life insurance broker, and surveyor; and operates training center, as well as provides technology service. Dhipaya Group Holdings Public Company Limited was founded in 1951 and is based in Bangkok, Thailand.",
     "current_price": 24.8,
     "pe_ratio": 12.34,
-    "dividend_yield": 6.07,
+    "dividend_yield": 6.05,
     "high_1m": 24.85,
     "low_1m": 23.3,
     "support_levels": [
-      18.51,
-      NaN
+      20.98,
+      22.73,
+      23.8
     ],
     "resistance_levels": [
-      NaN,
-      26.47
+      26.0
     ],
     "upcoming_xd": "2026-09-09",
     "upcoming_dividend_amount": 0.5,
@@ -411723,7 +411906,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 24.8
       }
     ]
   },
@@ -411737,12 +411920,12 @@ var STOCKS_DATABASE = {
     "high_1m": 128.5,
     "low_1m": 123.0,
     "support_levels": [
-      100.98,
-      NaN
+      105.35,
+      111.22,
+      123.51
     ],
     "resistance_levels": [
-      NaN,
-      130.91
+      129.47
     ],
     "upcoming_xd": "2026-09-07",
     "upcoming_dividend_amount": 2.0,
@@ -412272,7 +412455,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 124.0
       }
     ]
   },
@@ -412282,15 +412465,14 @@ var STOCKS_DATABASE = {
     "business_summary": "Rhom Bho Property Public Company Limited, together with its subsidiaries, engages in the property development business in Thailand. It develops and rents residential condominiums; develops hotel properties; operates restaurants; and offers consulting and property management services. The company was founded in 1989 and is headquartered in Phuket, Thailand. Rhom Bho Property Public Company Limited is a subsidiary of 39 Estate Company Limited.",
     "current_price": 8.02,
     "pe_ratio": 6.97,
-    "dividend_yield": 5.0,
+    "dividend_yield": 4.99,
     "high_1m": 8.02,
     "low_1m": 7.72,
     "support_levels": [
-      4.81,
-      NaN
+      7.56
     ],
     "resistance_levels": [
-      NaN,
+      8.17,
       9.65
     ],
     "upcoming_xd": "2026-04-27",
@@ -412801,7 +412983,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.02
       }
     ]
   },
@@ -412815,12 +412997,12 @@ var STOCKS_DATABASE = {
     "high_1m": 4.28,
     "low_1m": 3.98,
     "support_levels": [
-      3.81,
-      NaN
+      4.02
     ],
     "resistance_levels": [
-      NaN,
-      4.68
+      4.22,
+      4.44,
+      4.61
     ],
     "upcoming_xd": "2026-03-11",
     "upcoming_dividend_amount": 0.2,
@@ -413350,7 +413532,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.04
       }
     ]
   },
@@ -413364,12 +413546,12 @@ var STOCKS_DATABASE = {
     "high_1m": 8.08,
     "low_1m": 7.8,
     "support_levels": [
-      7.03,
-      NaN
+      7.18
     ],
     "resistance_levels": [
-      NaN,
-      11.4
+      8.82,
+      9.05,
+      9.45
     ],
     "upcoming_xd": "2026-05-05",
     "upcoming_dividend_amount": 0.2,
@@ -413883,7 +414065,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 7.98
       }
     ]
   },
@@ -413897,11 +414079,11 @@ var STOCKS_DATABASE = {
     "high_1m": 5.96,
     "low_1m": 4.92,
     "support_levels": [
-      3.48,
-      NaN
+      3.77,
+      4.42
     ],
     "resistance_levels": [
-      NaN,
+      5.78,
       5.96
     ],
     "upcoming_xd": "2026-11-25",
@@ -414432,7 +414614,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 5.5
       }
     ]
   },
@@ -414446,12 +414628,12 @@ var STOCKS_DATABASE = {
     "high_1m": 7.98,
     "low_1m": 7.56,
     "support_levels": [
-      5.54,
-      NaN
+      5.63,
+      7.04,
+      7.58
     ],
     "resistance_levels": [
-      NaN,
-      8.32
+      8.04
     ],
     "upcoming_xd": "2026-08-19",
     "upcoming_dividend_amount": 0.12,
@@ -414981,7 +415163,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 7.7
       }
     ]
   },
@@ -414995,12 +415177,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.83,
     "low_1m": 0.59,
     "support_levels": [
-      0.58,
-      NaN
+      0.63,
+      0.67,
+      0.7
     ],
     "resistance_levels": [
-      NaN,
-      0.89
+      0.72,
+      0.74,
+      0.76
     ],
     "upcoming_xd": "2016-03-07",
     "upcoming_dividend_amount": 0.06,
@@ -415530,7 +415714,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.7
       }
     ]
   },
@@ -415544,12 +415728,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.43,
     "low_1m": 0.37,
     "support_levels": [
-      0.25,
-      NaN
+      0.35,
+      0.38
     ],
     "resistance_levels": [
-      NaN,
-      0.51
+      0.42,
+      0.44,
+      0.47
     ],
     "upcoming_xd": "1994-03-11",
     "upcoming_dividend_amount": null,
@@ -416038,7 +416223,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.4
       }
     ]
   },
@@ -416048,16 +416233,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Life Insurance Public Company Limited provides life insurance products in Thailand. It operates in two segments, Agent Channel and Partnership and Other Channels. The company offers life and saving products, including whole life, endowment, annuity, term life, unit link, and universal life; other products, such as personal accident and yearly renewable term, as well as credit life; and individual and group products comprising protection, savings, investment, and legacy-planning. It sells its products through commercial banks, government banks and organizations, leasing and hire-purchase, consumer finance partners, direct marketing, group employee benefits, and digital platforms. The company was founded in 1942 and is headquartered in Bangkok, Thailand. Thai Life Insurance Public Company Limited operates as a subsidiary of V.C. Property Company Limited.",
     "current_price": 10.0,
     "pe_ratio": 10.0,
-    "dividend_yield": 8.46,
+    "dividend_yield": 8.5,
     "high_1m": 11.1,
     "low_1m": 9.9,
     "support_levels": [
-      8.3,
-      NaN
+      9.22,
+      9.59
     ],
     "resistance_levels": [
-      NaN,
-      11.93
+      10.98,
+      11.49
     ],
     "upcoming_xd": "2026-08-28",
     "upcoming_dividend_amount": 0.25,
@@ -416571,7 +416756,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.0
       }
     ]
   },
@@ -416585,12 +416770,13 @@ var STOCKS_DATABASE = {
     "high_1m": 1.15,
     "low_1m": 1.02,
     "support_levels": [
-      0.75,
-      NaN
+      0.9,
+      1.0,
+      1.03
     ],
     "resistance_levels": [
-      NaN,
-      1.5
+      1.13,
+      1.39
     ],
     "upcoming_xd": "2024-04-25",
     "upcoming_dividend_amount": 0.03,
@@ -417112,7 +417298,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.08
       }
     ]
   },
@@ -417122,16 +417308,16 @@ var STOCKS_DATABASE = {
     "business_summary": "T.Man Pharmaceutical Public Company Limited manufactures and sells pharmaceuticals and health care products in Thailand. The company operates through three segments: Manufactured Products Under Own Brand, Manufactured Products Under Third Parties' Brand, and Trading Products. It offers antibacterial, central nervous system, corticosteroid, chronic diseases, gastrointestinal, respiratory, and musculoskeletal drugs, as well as medical devices, vaginal suppositories, dermatological, mouth, and throat products. The company also provides herbal and traditional medicines, dietary supplements, vitamins and minerals, skin care and aesthetics, whey protein, and mommy and kid products, as well as cosmetics, modern medicines, mossi guard, nevtral, propolis, and vita-c products. In addition, it offers products under various brand names, such as Iyara, Propoliz, POLAR, and Fibermate. Further, the company offers original equipment manufacturing services. Additionally, it offers medicines in the form of tablets, capsules, powders, liquids, and semisolids. The company also exports its products. T.Man Pharmaceutical Public Company Limited was founded in 1991 and is based in Bangkok, Thailand.",
     "current_price": 10.45,
     "pe_ratio": 8.1,
-    "dividend_yield": 5.33,
+    "dividend_yield": 5.36,
     "high_1m": 10.75,
     "low_1m": 10.05,
     "support_levels": [
-      9.52,
-      NaN
+      10.18
     ],
     "resistance_levels": [
-      NaN,
-      12.95
+      10.72,
+      11.54,
+      12.63
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.24,
@@ -417637,7 +417823,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.45
       }
     ]
   },
@@ -417651,12 +417837,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.68,
     "low_1m": 0.64,
     "support_levels": [
-      0.63,
-      NaN
+      0.67
     ],
     "resistance_levels": [
-      NaN,
-      0.77
+      0.7,
+      0.72,
+      0.75
     ],
     "upcoming_xd": "2014-05-06",
     "upcoming_dividend_amount": 0.04,
@@ -418158,7 +418344,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.68
       }
     ]
   },
@@ -418168,16 +418354,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Metal Drum Manufacturing Public Company Limited, together with its subsidiaries, manufactures and distributes metal drums and plastic products in Thailand and internationally. It operates through Productions and Sales of Metal Drums; Productions and Sales of Plastic Products; Rental Service and Income; and Others segments. The company also provides office buildings for rent, as well as operates as a distributor of raw materials for the production of containers. Thai Metal Drum Manufacturing Public Company Limited was incorporated in 1958 and is based in Bangkok, Thailand.",
     "current_price": 27.3,
     "pe_ratio": 11.14,
-    "dividend_yield": 6.27,
+    "dividend_yield": 6.23,
     "high_1m": 27.3,
     "low_1m": 26.7,
     "support_levels": [
-      23.89,
-      NaN
+      24.91,
+      26.16,
+      27.04
     ],
     "resistance_levels": [
-      NaN,
-      28.75
+      27.45
     ],
     "upcoming_xd": "2026-03-12",
     "upcoming_dividend_amount": 1.7,
@@ -418707,7 +418893,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 27.3
       }
     ]
   },
@@ -418719,14 +418905,15 @@ var STOCKS_DATABASE = {
     "pe_ratio": 11.75,
     "dividend_yield": 2.13,
     "high_1m": 0.5,
-    "low_1m": 0.46,
+    "low_1m": 0.45,
     "support_levels": [
       0.44,
-      NaN
+      0.45
     ],
     "resistance_levels": [
-      NaN,
-      0.59
+      0.5,
+      0.54,
+      0.57
     ],
     "upcoming_xd": "2026-03-10",
     "upcoming_dividend_amount": 0.01,
@@ -419256,7 +419443,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.47
       }
     ]
   },
@@ -419270,12 +419457,13 @@ var STOCKS_DATABASE = {
     "high_1m": 2.24,
     "low_1m": 2.1,
     "support_levels": [
-      1.71,
-      NaN
+      1.96,
+      2.14
     ],
     "resistance_levels": [
-      NaN,
-      2.85
+      2.38,
+      2.55,
+      2.73
     ],
     "upcoming_xd": "2026-11-12",
     "upcoming_dividend_amount": 0.06,
@@ -419805,7 +419993,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.22
       }
     ]
   },
@@ -419815,16 +420003,15 @@ var STOCKS_DATABASE = {
     "business_summary": "TMT Steel Public Company Limited, together with its subsidiaries, engages in the manufacture, processing, distribution, and sale of structural steel plates and sheets in Thailand. The company offers flat products, including hot rolled cut sheets/plates, hot rolled plates, slitted coils, flat bars, and checkered plates; and hot rolled steel sections comprising H-beams/wide flanges, I-beams, channels, angles, cut-beams, round bars, and deformed bars. It also provides cold formed products, including round, square, and rectangular tubes; square and rectangular tube GI; carbon steel pressure pipes; lip and light channels; lip channel GI; and light angles. In addition, the company offers electronic commerce services. The company was formerly known as Thai Metal Trade Public Company Limited. TMT Steel Public Company Limited was founded in 1976 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.96,
     "pe_ratio": 7.33,
-    "dividend_yield": 12.2,
+    "dividend_yield": 12.63,
     "high_1m": 4.6,
     "low_1m": 3.9,
     "support_levels": [
-      2.46,
-      NaN
+      2.51,
+      3.1
     ],
     "resistance_levels": [
-      NaN,
-      4.6
+      4.46
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.25,
@@ -420354,7 +420541,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.96
       }
     ]
   },
@@ -420368,12 +420555,12 @@ var STOCKS_DATABASE = {
     "high_1m": 54.25,
     "low_1m": 50.0,
     "support_levels": [
-      49.33,
-      NaN
+      50.73,
+      53.58
     ],
     "resistance_levels": [
-      NaN,
-      59.38
+      56.44,
+      59.15
     ],
     "upcoming_xd": "2026-08-04",
     "upcoming_dividend_amount": 4.07,
@@ -420903,7 +421090,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 54.0
       }
     ]
   },
@@ -420917,11 +421104,11 @@ var STOCKS_DATABASE = {
     "high_1m": 0.32,
     "low_1m": 0.27,
     "support_levels": [
-      0.11,
-      NaN
+      0.14,
+      0.18,
+      0.21
     ],
     "resistance_levels": [
-      NaN,
       0.35
     ],
     "upcoming_xd": "2021-11-26",
@@ -421452,7 +421639,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.28
       }
     ]
   },
@@ -421462,16 +421649,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Nakarin Hospital Public Company Limited, together with its subsidiaries engages in the hospital business in Thailand. The company offers medical services in the areas of heart, bone and joint, holistic oncology, hemodialysis, hepato-biliary and pancreas, mental health clinics, and traditional Chinese medical clinic, as well as operates dental, check up center, gastrointestinal, skin and laser, urology clinics, lasik center, rehabilitation, breast care, diabetes and endocrinology clinic, eye, emergency, X-ray, surgery, obstetrics and gynecology ear, nose, and throat, medicine, nursery, pediatrics, brain, and neurology center. It also engages in mobile checkup and small healthcare services. Thai Nakarin Hospital Public Company Limited was founded in 1993 and is headquartered in Bangkok, Thailand.",
     "current_price": 26.8,
     "pe_ratio": 15.58,
-    "dividend_yield": 2.11,
+    "dividend_yield": 2.05,
     "high_1m": 27.4,
     "low_1m": 26.1,
     "support_levels": [
-      25.48,
-      NaN
+      26.17
     ],
     "resistance_levels": [
-      NaN,
-      34.06
+      28.06,
+      29.16,
+      30.14
     ],
     "upcoming_xd": "2026-12-08",
     "upcoming_dividend_amount": 0.55,
@@ -422001,7 +422188,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 26.8
       }
     ]
   },
@@ -422012,15 +422199,16 @@ var STOCKS_DATABASE = {
     "current_price": 2.34,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 2.34,
+    "high_1m": 2.36,
     "low_1m": 2.02,
     "support_levels": [
-      1.98,
-      NaN
+      2.08,
+      2.3
     ],
     "resistance_levels": [
-      NaN,
-      3.12
+      2.4,
+      2.52,
+      2.8
     ],
     "upcoming_xd": "2022-08-26",
     "upcoming_dividend_amount": 0.17,
@@ -422550,7 +422738,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.34
       }
     ]
   },
@@ -422560,16 +422748,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thanulux Public Company Limited, an investment holding company, provides financial solutions in Thailand. It operates in five segments: Investment Business; Secured Lending Business; Assets Management Business; Real Estate Development Business; and Financial Advisory Business. The company engages in secured lending, asset management, and buying and selling of real estate. It is also involved in the residential real estate development-for-sale business; provision of customized financial solutions, including collateral and loans to individuals and businesses; and management of collateralised non-performing loans and non-performing assets acquired from financial institutions. In addition, the company provides financial advisory services, such as debt financing and restructuring, rehabilitation advisory and liquidation analysis, and merger and acquisition advisory, as well as other financial services, including target due diligence, valuation, and business plan evaluation to SMEs and large publicly listed companies. The company was incorporated in 1975 and is headquartered in Bangkok, Thailand.",
     "current_price": 18.0,
     "pe_ratio": 15.93,
-    "dividend_yield": 3.3,
+    "dividend_yield": 3.33,
     "high_1m": 19.0,
     "low_1m": 15.2,
     "support_levels": [
       15.2,
-      NaN
+      17.1
     ],
     "resistance_levels": [
-      NaN,
-      24.0
+      19.43,
+      23.39
     ],
     "upcoming_xd": "2026-03-10",
     "upcoming_dividend_amount": 0.6,
@@ -423109,16 +423297,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thanapiriya Public Company Limited, together with its subsidiaries, operates retail and wholesale superstores in Thailand. The company engages in the wholesale and retail of consumer goods under the Thanapiriya brand name. It is also involved in the rental, purchase, and sale of real estate properties. The company was founded in 1965 and is headquartered in Mueang Chiang Rai, Thailand.",
     "current_price": 2.78,
     "pe_ratio": 9.93,
-    "dividend_yield": 3.8,
+    "dividend_yield": 3.78,
     "high_1m": 2.82,
     "low_1m": 2.66,
     "support_levels": [
-      2.52,
-      NaN
+      2.56,
+      2.68
     ],
     "resistance_levels": [
-      NaN,
-      3.04
+      2.87,
+      3.0
     ],
     "upcoming_xd": "2026-08-25",
     "upcoming_dividend_amount": 0.05,
@@ -423648,7 +423836,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.78
       }
     ]
   },
@@ -423660,14 +423848,15 @@ var STOCKS_DATABASE = {
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 0.89,
-    "low_1m": 0.79,
+    "low_1m": 0.65,
     "support_levels": [
-      0.7,
-      NaN
+      0.65,
+      0.7
     ],
     "resistance_levels": [
-      NaN,
-      1.02
+      0.8,
+      0.88,
+      0.91
     ],
     "upcoming_xd": "2024-05-07",
     "upcoming_dividend_amount": 0.02,
@@ -424197,7 +424386,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.74
       }
     ]
   },
@@ -424207,16 +424396,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Nippon Rubber Industry Public Co., Ltd., together with its subsidiaries, manufactures and distributes condoms and lubricating gels under the ONETOUCH brand in Thailand and internationally. The company also offers medicinal plants and paper packaging products, and other printing, including herbal extraction products. In addition, it provides analytical, research, and test services to find substances in various types of medicinal plants and agricultural crops. Thai Nippon Rubber Industry Public Co., Ltd. was incorporated in 1993 and is headquartered in Bangkok, Thailand.",
     "current_price": 5.88,
     "pe_ratio": 9.05,
-    "dividend_yield": 8.47,
+    "dividend_yield": 8.5,
     "high_1m": 5.98,
     "low_1m": 5.62,
     "support_levels": [
-      4.47,
-      NaN
+      4.73,
+      5.23,
+      5.56
     ],
     "resistance_levels": [
-      NaN,
-      6.04
+      5.89
     ],
     "upcoming_xd": "2026-11-26",
     "upcoming_dividend_amount": 0.3,
@@ -424746,7 +424935,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 5.88
       }
     ]
   },
@@ -424760,12 +424949,13 @@ var STOCKS_DATABASE = {
     "high_1m": 15.9,
     "low_1m": 14.8,
     "support_levels": [
-      11.22,
-      NaN
+      11.52,
+      13.24,
+      14.7
     ],
     "resistance_levels": [
-      NaN,
-      16.39
+      15.42,
+      16.0
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.38,
@@ -425295,7 +425485,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 15.2
       }
     ]
   },
@@ -425309,12 +425499,12 @@ var STOCKS_DATABASE = {
     "high_1m": 7.24,
     "low_1m": 6.96,
     "support_levels": [
-      5.86,
-      NaN
+      6.28,
+      6.51,
+      6.96
     ],
     "resistance_levels": [
-      NaN,
-      7.59
+      7.52
     ],
     "upcoming_xd": "2026-08-14",
     "upcoming_dividend_amount": 0.15,
@@ -425844,7 +426034,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 7.14
       }
     ]
   },
@@ -425854,16 +426044,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Oil Public Company Limited, together with its subsidiaries, engages in the oil refining and distributions, petrochemicals, lube base oil, and other businesses in Thailand, Indonesia, and internationally. It operates through Oil Refinery, Lube Base Oil Refinery, Aromatics and LAB, Power Generation, Solvent, Ethanol, Olefins, and Others segments. The company offers refined fuels, including gasoline, diesel/gas oil, jet fuel, kerosene, fuel oil, and liquefied petroleum gas; and lube base oil, bitumen/asphalt, by-products, and special products, such as treated distillate aromatics extract and slack wax. It also provides petrochemicals comprising paraxylene, benzene, toluene, and mixed xylenes; linear alkyl benzene, heavy alkyl benzene, and molex raffinates; and polyethylene and polypropylene resins, styrene monomer, butadiene, and olefins. In addition, the company operates natural gas-fired co-generation power plants that generate and distribute electricity, steam, industrial water, and public utilities; and develops, invests, and operates power businesses. Further, it is involved in the manufacturing and distribution of solvents and chemicals; investments in venture capital funds and startup businesses; production of ethanol; management of human resources; provision of technical support and treasury advice; design, development, and maintenance of digital services and systems; social enterprise operation support; and pipeline transportation of refined petroleum products. The company was founded in 1961 and is headquartered in Bangkok, Thailand.",
     "current_price": 53.75,
     "pe_ratio": 2.49,
-    "dividend_yield": 5.28,
+    "dividend_yield": 5.21,
     "high_1m": 59.75,
     "low_1m": 52.0,
     "support_levels": [
-      33.17,
-      NaN
+      43.08
     ],
     "resistance_levels": [
-      NaN,
-      79.0
+      64.37,
+      67.31,
+      77.75
     ],
     "upcoming_xd": "2026-09-09",
     "upcoming_dividend_amount": 1.4,
@@ -426393,7 +426583,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 53.75
       }
     ]
   },
@@ -426954,14 +427144,13 @@ var STOCKS_DATABASE = {
     "pe_ratio": 60.0,
     "dividend_yield": 0.0,
     "high_1m": 2.76,
-    "low_1m": 2.5,
+    "low_1m": 2.4,
     "support_levels": [
-      2.2,
-      NaN
+      2.22,
+      2.32
     ],
     "resistance_levels": [
-      NaN,
-      3.1
+      2.72
     ],
     "upcoming_xd": "2024-05-07",
     "upcoming_dividend_amount": 0.25,
@@ -427501,16 +427690,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Plaspac Public Company Limited, together with its subsidiaries, manufactures and distributes plastic packaging products in Thailand and internationally. The company offers injection, extrusion blow, and pet moulding, as well as in-mould labelling, and combi cup. The company serves food, beverage, pharmaceutical, personal care, homecare, and industrial sectors. Thai Plaspac Public Company Limited was incorporated in 1983 and is headquartered in Bangkok, Thailand.",
     "current_price": 9.6,
     "pe_ratio": 5.78,
-    "dividend_yield": 4.58,
+    "dividend_yield": 4.56,
     "high_1m": 9.6,
     "low_1m": 9.14,
     "support_levels": [
-      7.52,
-      NaN
+      7.63,
+      8.36,
+      9.05
     ],
     "resistance_levels": [
-      NaN,
-      11.2
+      9.85,
+      10.8
     ],
     "upcoming_xd": "2026-05-08",
     "upcoming_dividend_amount": 0.44,
@@ -428040,7 +428230,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 9.6
       }
     ]
   },
@@ -428050,16 +428240,16 @@ var STOCKS_DATABASE = {
     "business_summary": "TPBI Public Company Limited, together with its subsidiaries, manufactures and distributes plastic bags and plastic packaging and machines for plastic bags production products in Thailand, Australia, the United Kingdom, the United States, Japan, New Zealand, and internationally. The company operates through seven segments: Manufacturing and Distribution of Plastic Packaging; Manufacturing and Distribution of Film; Manufacturing and Distribution of Flexible Packaging; Manufacturing and Distribution of Plastic Beads; Trading; Manufacturing and Distribution of Paper Packaging; and Other. It offers paper packaging products, such as paper cups and bowls, flat and satchel, SOS paper bags, and paper bags with twisted and tape handle; paper packaging for beer and wine bottles; paper box for pizza; and plastic bags, which include mailing, garbage, drawstring, flap tie, reusable, zipper, food storage, security bag ICAO certified duty free, STEB, tax-free, money, and piping bags. The company also provides multilayer blown films; flexibles packaging for frozen food, ready-to-eat food, and others; and digital printing. In addition, it manufactures and distributes paints and coating products; provides services for molding, cutting, and film-blowing for plastic bags; manufactures and distributes machines for plastic bags production; and trades in paper and plastic packaging products, as well as biodegradable packaging products. TPBI Public Company Limited was formerly known as Thai Plastic Bags Industries Co., Ltd. The company was founded in 1981 and is headquartered in Nakhon Pathom, Thailand.",
     "current_price": 3.76,
     "pe_ratio": 6.84,
-    "dividend_yield": 6.08,
+    "dividend_yield": 6.12,
     "high_1m": 3.9,
     "low_1m": 3.6,
     "support_levels": [
-      2.6,
-      NaN
+      2.95,
+      3.14,
+      3.52
     ],
     "resistance_levels": [
-      NaN,
-      3.94
+      3.88
     ],
     "upcoming_xd": "2026-05-05",
     "upcoming_dividend_amount": 0.23,
@@ -428581,7 +428771,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.76
       }
     ]
   },
@@ -428595,12 +428785,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.85,
     "low_1m": 0.76,
     "support_levels": [
-      0.76,
-      NaN
+      0.77
     ],
     "resistance_levels": [
-      NaN,
-      2.42
+      1.0,
+      1.44,
+      1.5
     ],
     "upcoming_xd": "2025-04-29",
     "upcoming_dividend_amount": 0.04,
@@ -429130,7 +429320,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.79
       }
     ]
   },
@@ -429140,15 +429330,16 @@ var STOCKS_DATABASE = {
     "business_summary": "TPCS Public Company Limited, together with its subsidiaries, manufactures and sells non-woven fabric products in Thailand and internationally. It operates through two segments, Products for Industries; and Products for Sanitation and Household and Others. The company offers sanitation and household products; and fabrics for automobiles, such as rigid tapes, handle adjust reclining, pocket nets, sunshades, seat backs, air cabin filters, trunk liners, and headliners; textiles for industrial applications, including aircraft interiors, boats and sails, and air conditioners; validator nodes; and healthcare products comprising face masks, medical masks, and N95 masks. It also provides home and living textile products, such as wet wipes, facial tissues, and toothbrushes; and medical support products, such as back support belts, posture control braces, lumbar support belts, adjustable wrist supports, wrist supports, ankle supports, and adjustable ankle supports. In addition, the company offers products for garments and garment accessories, and sportswear; and heat sinks for applications in lighting, household appliances, air conditioners, electronics, automation control products, EV cars, communications, inverters, and machines. Further, it engages in the trading of goods; hire of work; investing in digital assets; branding, strategic marketing, advertising, and e-commerce solutions; management of specialty coffee shops; and cryptocurrency advisory activities. The company exports its products to Asia and Africa. The company was formerly known as Textile Prestige Public Company Limited and changed its name to TPCS Public Company Limited in April 2021. TPCS Public Company Limited was founded in 1976 and is headquartered in Bangkok, Thailand.",
     "current_price": 10.1,
     "pe_ratio": 19.42,
-    "dividend_yield": 7.14,
+    "dividend_yield": 6.93,
     "high_1m": 10.3,
     "low_1m": 9.8,
     "support_levels": [
       8.37,
-      NaN
+      9.11,
+      9.99
     ],
     "resistance_levels": [
-      NaN,
+      10.61,
       11.44
     ],
     "upcoming_xd": "2026-05-07",
@@ -429679,7 +429870,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.1
       }
     ]
   },
@@ -429693,12 +429884,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.81,
     "low_1m": 0.75,
     "support_levels": [
-      0.65,
-      NaN
+      0.69,
+      0.77
     ],
     "resistance_levels": [
-      NaN,
-      1.04
+      0.78,
+      0.91,
+      0.93
     ],
     "upcoming_xd": "2026-03-11",
     "upcoming_dividend_amount": 0.03,
@@ -430228,7 +430420,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.77
       }
     ]
   },
@@ -430243,11 +430435,12 @@ var STOCKS_DATABASE = {
     "low_1m": 1.31,
     "support_levels": [
       1.31,
-      NaN
+      1.29
     ],
     "resistance_levels": [
-      NaN,
-      2.08
+      1.76,
+      1.82,
+      1.92
     ],
     "upcoming_xd": "2026-03-11",
     "upcoming_dividend_amount": 0.07,
@@ -430777,7 +430970,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.36
       }
     ]
   },
@@ -430791,12 +430984,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.41,
     "low_1m": 0.35,
     "support_levels": [
-      0.34,
-      NaN
+      0.37
     ],
     "resistance_levels": [
-      NaN,
-      0.67
+      0.46,
+      0.48,
+      0.5
     ],
     "upcoming_xd": null,
     "upcoming_dividend_amount": null,
@@ -431285,7 +431478,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.4
       }
     ]
   },
@@ -431295,16 +431488,14 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Plastic Industrial (1994) Public Company Limited manufactures and sells food plastic bags, food plastic wrappers, and food paper containers in Thailand. The company offers high-density polyethylene, poly-propylene, thin and thick T-shirt bag, LL T-shirt bag, PP T-shirt bag, LL beverage bag, flexible straws under the Makrook brand name; LDPE clear cold storage bags; food and bowl food containers beat box; PP bag side folding type; and poly-vinyi chloride food wrapping films under the Vow Wrap brand name. Thai Plastic Industrial (1994) Public Company Limited was incorporated in 1994 and is headquartered in Nonthaburi, Thailand.",
     "current_price": 0.93,
     "pe_ratio": 13.29,
-    "dividend_yield": 4.26,
+    "dividend_yield": 4.3,
     "high_1m": 1.01,
     "low_1m": 0.9,
     "support_levels": [
-      0.76,
-      NaN
+      0.78
     ],
     "resistance_levels": [
-      NaN,
-      1.33
+      1.19
     ],
     "upcoming_xd": "2026-04-10",
     "upcoming_dividend_amount": 0.04,
@@ -431826,7 +432017,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.93
       }
     ]
   },
@@ -431841,11 +432032,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.05,
     "support_levels": [
       0.05,
-      NaN
+      0.05
     ],
     "resistance_levels": [
-      NaN,
-      0.31
+      0.09,
+      0.1,
+      0.11
     ],
     "upcoming_xd": "2021-05-06",
     "upcoming_dividend_amount": 0.01,
@@ -432367,7 +432559,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.05
       }
     ]
   },
@@ -432377,16 +432569,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Packaging & Printing Public Company Limited, together with its subsidiaries, manufactures and distributes box packaging products. It offers corrugated boxed and white paper printed products in offset designs for automotive, electric, medical appliance, food and beverage, houseware, fast-moving consumer, toy, and miscellaneous sectors. The company also provides offset printing folding boxes, offset printing corrugated printing boxes, corrugated master cartons, cup sleeves, leaflet brochures and magazines, and food grade packaging products. In addition, it engages in investment in listed securities and non-listed companies, as well as operating as a service agent for air cargo. Thai Packaging & Printing Public Company Limited was incorporated in 1983 and is based in Samut Prakan, Thailand.",
     "current_price": 12.2,
     "pe_ratio": 6.49,
-    "dividend_yield": 8.13,
+    "dividend_yield": 8.2,
     "high_1m": 12.65,
     "low_1m": 12.1,
     "support_levels": [
-      9.41,
-      NaN
+      9.47,
+      10.25
     ],
     "resistance_levels": [
-      NaN,
-      14.0
+      12.69,
+      13.4
     ],
     "upcoming_xd": "2026-03-13",
     "upcoming_dividend_amount": 1.0,
@@ -432916,7 +433108,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 12.2
       }
     ]
   },
@@ -432930,12 +433122,11 @@ var STOCKS_DATABASE = {
     "high_1m": 3.1,
     "low_1m": 2.98,
     "support_levels": [
-      2.95,
-      NaN
+      3.01
     ],
     "resistance_levels": [
-      NaN,
-      3.53
+      3.18,
+      3.5
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.03,
@@ -433461,7 +433652,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.06
       }
     ]
   },
@@ -433470,17 +433661,17 @@ var STOCKS_DATABASE = {
     "name": "TQM Alpha Public Company Limited",
     "business_summary": "TQM Alpha Public Company Limited engages in the insurance brokerage business in Thailand. It offers individual and group life insurance products; non-life insurance products comprising motor and non-motor, health, and accident insurance; life insurance broker; reinsurance products; and consulting services for insurance claims. The company also provides personal loans; IT and software services; procurement and consulting services for computer software and hardware; and consultation, advice, and services for secured loans. In addition, it manages an online platform for providing insurance broker service to customers. Further, the company provides services as a manager, caregiver, and collects benefits, as well as property management services. Additionally, it operates as a third-party administrator for providing medical claims assessment; and a medical benefits administrator that offers clinical benefits navigation, mental health therapy, and virtual primary care. The company was formerly known as TQM Corporation Public Company Limited and changed its name to TQM Alpha Public Company Limited in May 2022. The company was founded in 2011 and is headquartered in Bangkok, Thailand. TQM Alpha Public Company Limited operates as a subsidiary of Eternal Growth Corporation Company Limited.",
     "current_price": 14.95,
-    "pe_ratio": 12.78,
-    "dividend_yield": 8.78,
+    "pe_ratio": 12.46,
+    "dividend_yield": 8.7,
     "high_1m": 15.35,
     "low_1m": 13.6,
     "support_levels": [
-      10.12,
-      NaN
+      11.72,
+      12.84,
+      13.85
     ],
     "resistance_levels": [
-      NaN,
-      17.43
+      16.81
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.65,
@@ -434010,7 +434201,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 14.95
       }
     ]
   },
@@ -434020,16 +434211,16 @@ var STOCKS_DATABASE = {
     "business_summary": "TQR Public Company Limited operates as a reinsurance broker in Thailand and internationally. It operates through three segments: Traditional Business, Alternatives Business, and Other Business. The company offers treaty and facultative reinsurance; and motor car, motorcycle, extended warranty, travel, cyber security, medical malpractice, and director and officer liability insurance services. It also provides packaged software and seminar services. TQR Public Company Limited was founded in 2012 and is based in Bangkok, Thailand.",
     "current_price": 6.04,
     "pe_ratio": 12.33,
-    "dividend_yield": 6.74,
+    "dividend_yield": 6.72,
     "high_1m": 6.2,
     "low_1m": 5.86,
     "support_levels": [
-      4.4,
-      NaN
+      4.63,
+      5.08,
+      5.88
     ],
     "resistance_levels": [
-      NaN,
-      6.55
+      6.4
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.2,
@@ -434559,7 +434750,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 6.04
       }
     ]
   },
@@ -434573,12 +434764,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.35,
     "low_1m": 0.23,
     "support_levels": [
-      0.23,
-      NaN
+      0.24
     ],
     "resistance_levels": [
-      NaN,
-      0.75
+      0.49,
+      0.5,
+      0.64
     ],
     "upcoming_xd": "2018-05-04",
     "upcoming_dividend_amount": 0.02,
@@ -435108,7 +435299,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.25
       }
     ]
   },
@@ -436102,11 +436293,10 @@ var STOCKS_DATABASE = {
     "high_1m": 0.03,
     "low_1m": 0.02,
     "support_levels": [
-      0.01,
-      NaN
+      0.02
     ],
     "resistance_levels": [
-      NaN,
+      0.03,
       0.03
     ],
     "upcoming_xd": "2019-05-10",
@@ -436601,7 +436791,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.03
       }
     ]
   },
@@ -436611,16 +436801,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Aesthetic Connect Public Company Limited engages in cosmetic surgery services in Thailand. It offers facelift, facial fat injection, facial contour, endotine, double eyelid, swollen bags under the eyes, ptosis, double eye correction, rhinoplasty, nose correction, nose piercing, proactive healthcare, and skin services. Aesthetic Connect Public Company Limited was incorporated in 2016 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.64,
     "pe_ratio": 14.56,
-    "dividend_yield": 6.79,
+    "dividend_yield": 6.87,
     "high_1m": 3.7,
     "low_1m": 3.48,
     "support_levels": [
-      3.48,
-      NaN
+      3.54
     ],
     "resistance_levels": [
-      NaN,
-      4.64
+      4.02,
+      4.34
     ],
     "upcoming_xd": "2026-05-11",
     "upcoming_dividend_amount": 0.25,
@@ -437126,7 +437315,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.64
       }
     ]
   },
@@ -437136,16 +437325,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Tirathai Public Company Limited, together with its subsidiaries, manufactures, repairs, maintains, and sells transformer equipment in Thailand and internationally. The company offers power, distribution, and special transformers; and provides erection and installation of transformers, oil filling, transformer maintenance, modification and repairs, testing, and transformer rental services. It also engages in aerial/digger derrick crane; contractual for welding and assembling of steel fabrication work; welding of general steel fabrication; engineering, procurement, and construction project; construction; operation and maintenance of conveyor systems; and coal conveyor system service. In addition, the company is involved in the distribution, installation, and maintenance of electrical power equipment, vehicle with installed machinery, and transformer; and general custom metal work services. It serves turbine buildings for biomass or waste power plants, warehouse buildings, office buildings, and other areas. The company was incorporated in 1987 and is based in Samut Prakan, Thailand.",
     "current_price": 9.92,
     "pe_ratio": 9.45,
-    "dividend_yield": 6.6,
+    "dividend_yield": 6.65,
     "high_1m": 10.4,
     "low_1m": 8.7,
     "support_levels": [
-      2.87,
-      NaN
+      3.62,
+      8.88
     ],
     "resistance_levels": [
-      NaN,
-      15.27
+      12.63,
+      15.08
     ],
     "upcoming_xd": "2026-11-23",
     "upcoming_dividend_amount": 0.2,
@@ -437675,7 +437864,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 9.92
       }
     ]
   },
@@ -437685,15 +437874,14 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Rung Union Car Public Company Limited engages in the car assembly and modification, and the manufacture and distribution of parts and molds in Thailand. It operates through three segments: Car Assembly and Other Related Car Services; Manufacture of Equipment for Production of Car Accessories; and Sales of Cars, and Car Service Centre Business. The company manufactures and sells dies, including progressive dies, cutting dies, and bending dies; molds; car accessories and spare parts. It also design, manufacture, and distribute various types of truck bodies and special vehicles; provides car assembly and other related car services; main and sub-assembly jigs for complete vehicles; checking services for checking fixtures for door, roof, chassis, hood, and wheelhouse; vehicle modification; and painting services. In addition, the company offers pick up, motorcycle, machinery, and new energy vehicle parts; contract assembly; and research and car development services. Thai Rung Union Car Public Company Limited was founded in 1967 and is headquartered in Bangkok, Thailand.",
     "current_price": 3.8,
     "pe_ratio": 10.56,
-    "dividend_yield": 6.72,
+    "dividend_yield": 6.58,
     "high_1m": 3.88,
     "low_1m": 3.62,
     "support_levels": [
-      3.5,
-      NaN
+      3.66
     ],
     "resistance_levels": [
-      NaN,
+      3.99,
       3.96
     ],
     "upcoming_xd": "2026-05-11",
@@ -438224,7 +438412,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.8
       }
     ]
   },
@@ -438238,12 +438426,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.9,
     "low_1m": 0.77,
     "support_levels": [
-      0.48,
-      NaN
+      0.59,
+      0.65,
+      0.79
     ],
     "resistance_levels": [
-      NaN,
-      1.39
+      0.87,
+      1.1,
+      1.14
     ],
     "upcoming_xd": "2026-04-30",
     "upcoming_dividend_amount": 0.0,
@@ -438773,7 +438963,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.83
       }
     ]
   },
@@ -438783,16 +438973,17 @@ var STOCKS_DATABASE = {
     "business_summary": "True Corporation Public Company Limited, together with its subsidiaries, provides telecommunications and value-added services in Thailand. The company operates through Mobile, Pay TV, and Broadband internet and others segments. It offers mobile, broadband Internet, Wi-Fi, television, and digital platforms and solutions. The company is also involved in entertainment, mobile equipment lessor, program production, non-government telecommunication, artist management, Internet services provider and distributor, and marketing management activities. In addition, it operates news channel; and provides business solutions, online digital media services on website and telecommunication devices, distribution center services, advertising sale and agency services, wireless telecommunication services, pay television, and football club and related activities management services. Further, the company designs, develops, produces, and sells software products; and offers digital solutions, and privilege and online-to-offline platforms, as well as business process outsourcing services in technical service, marketing, and customer relations. The company was formerly known as TelecomAsia Corporation Public Company Limited and changed its name to True Corporation Public Company Limited in April 2004. True Corporation Public Company Limited was incorporated in 1990 and is based in Bangkok, Thailand.",
     "current_price": 13.0,
     "pe_ratio": 19.12,
-    "dividend_yield": 4.45,
+    "dividend_yield": 4.38,
     "high_1m": 13.0,
     "low_1m": 11.95,
     "support_levels": [
-      9.79,
-      NaN
+      10.17,
+      12.23,
+      12.95
     ],
     "resistance_levels": [
-      NaN,
-      14.51
+      13.14,
+      13.98
     ],
     "upcoming_xd": "2026-11-13",
     "upcoming_dividend_amount": 0.16,
@@ -439322,7 +439513,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 13.0
       }
     ]
   },
@@ -439337,11 +439528,11 @@ var STOCKS_DATABASE = {
     "low_1m": 1.2,
     "support_levels": [
       1.04,
-      NaN
+      1.43
     ],
     "resistance_levels": [
-      NaN,
-      1.98
+      1.8,
+      1.92
     ],
     "upcoming_xd": null,
     "upcoming_dividend_amount": null,
@@ -439830,7 +440021,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.79
       }
     ]
   },
@@ -439840,16 +440031,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Steel Cable Public Company Limited manufactures and distributes automobile and motorcycle control cables, and automobile window regulators in Thailand. It offers accelerator, door lock, fuel lid opener, hood release, key inter lock, manual parking release, parking brake, seat belt, transmission AT and MT, and trunk opener cables; window regulators; LAB services; and motorcycle products comprising brake, clutch, seat lock, speedometer, tachometer, and throttle cables. The company serves automobile and motorcycle manufacturers, and spare parts centers. It also exports its products. The Company Limited was founded in 1978 and is based in Chonburi, Thailand.",
     "current_price": 15.7,
     "pe_ratio": 12.27,
-    "dividend_yield": 7.67,
-    "high_1m": 15.75,
+    "dividend_yield": 7.64,
+    "high_1m": 15.8,
     "low_1m": 15.0,
     "support_levels": [
-      13.53,
-      NaN
+      13.81,
+      14.94
     ],
     "resistance_levels": [
-      NaN,
-      15.75
+      16.48,
+      15.8
     ],
     "upcoming_xd": "2027-01-29",
     "upcoming_dividend_amount": 0.4,
@@ -440379,7 +440570,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 15.7
       }
     ]
   },
@@ -440393,12 +440584,14 @@ var STOCKS_DATABASE = {
     "high_1m": 1.02,
     "low_1m": 0.82,
     "support_levels": [
-      0.34,
-      NaN
+      0.74,
+      0.79,
+      0.82
     ],
     "resistance_levels": [
-      NaN,
-      1.41
+      0.87,
+      1.05,
+      1.27
     ],
     "upcoming_xd": "2024-03-13",
     "upcoming_dividend_amount": 0.05,
@@ -440928,7 +441121,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.85
       }
     ]
   },
@@ -440943,10 +441136,11 @@ var STOCKS_DATABASE = {
     "low_1m": 0.03,
     "support_levels": [
       0.03,
-      NaN
+      0.03
     ],
     "resistance_levels": [
-      NaN,
+      0.05,
+      0.06,
       0.07
     ],
     "upcoming_xd": "2010-03-31",
@@ -441477,7 +441671,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.03
       }
     ]
   },
@@ -441499,9 +441693,9 @@ var STOCKS_DATABASE = {
       0.14,
       0.15
     ],
-    "upcoming_xd": "2027-01-17",
+    "upcoming_xd": "2027-01-18",
     "upcoming_dividend_amount": 0.01,
-    "upcoming_payment_date": "2027-02-01",
+    "upcoming_payment_date": "2027-02-02",
     "dividend_history": [
       {
         "date": "2023-05-03",
@@ -442587,16 +442781,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Tata Steel (Thailand) Public Company Limited, together with its subsidiaries, engages in the manufacturing, distribution, and trading of steel bars, wire rods, and small section products in Thailand and internationally. The company was formerly known as Millennium Steel Public Company Limited and changed its name to Tata Steel (Thailand) Public Company Limited in December 2006. The company was incorporated in 2002 and is headquartered in Bangkok, Thailand. Tata Steel (Thailand) Public Company Limited operates as a subsidiary of T S Global Holdings Pte Ltd.",
     "current_price": 0.79,
     "pe_ratio": 5.64,
-    "dividend_yield": 3.75,
+    "dividend_yield": 3.8,
     "high_1m": 0.83,
     "low_1m": 0.77,
     "support_levels": [
-      0.6,
-      NaN
+      0.69,
+      0.72
     ],
     "resistance_levels": [
-      NaN,
-      1.12
+      0.95,
+      1.06
     ],
     "upcoming_xd": "2026-05-21",
     "upcoming_dividend_amount": 0.03,
@@ -443106,7 +443300,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.79
       }
     ]
   },
@@ -443120,12 +443314,13 @@ var STOCKS_DATABASE = {
     "high_1m": 5.0,
     "low_1m": 4.38,
     "support_levels": [
-      3.74,
-      NaN
+      3.86,
+      4.45
     ],
     "resistance_levels": [
-      NaN,
-      6.1
+      4.99,
+      5.2,
+      5.35
     ],
     "upcoming_xd": "2026-03-19",
     "upcoming_dividend_amount": 0.25,
@@ -443655,7 +443850,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.48
       }
     ]
   },
@@ -443665,15 +443860,16 @@ var STOCKS_DATABASE = {
     "business_summary": "TMBThanachart Bank Public Company Limited provides various commercial banking products and services to individuals, large-sized and medium-sized business, small-size business, and corporate customers primarily in Thailand. It operates through Commercial Banking and Retail Banking segments. The company offers commercial banking services to wholesale banking, including corporate loans, letters of guarantee, deposits, trade finance and foreign exchange, supply chain solution, financial management, and other financial services; small enterprise, such as corporate loans, deposits and bancassurance. It also provides deposits, housing loans, hire purchase, finance lease, personal loans, cards services, mutual funds, and foreign currency services. It serves large, medium, and small sized business customers. The company was formerly known as TMB Bank Public Company Limited and changed its name to TMBThanachart Bank Public Company Limited in May 2021. TMBThanachart Bank Public Company Limited was founded in 1957 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.54,
     "pe_ratio": 10.58,
-    "dividend_yield": 6.43,
+    "dividend_yield": 6.38,
     "high_1m": 2.72,
     "low_1m": 2.5,
     "support_levels": [
-      1.86,
-      NaN
+      1.87,
+      2.08,
+      2.22
     ],
     "resistance_levels": [
-      NaN,
+      3.07,
       3.16
     ],
     "upcoming_xd": "2026-09-07",
@@ -444204,7 +444400,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.54
       }
     ]
   },
@@ -444763,16 +444959,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Textile Industry Public Company Limited, together with its subsidiaries, engages in the manufacturing, service render and distributing yarns, apparels, and fabrics in Thailand and internationally. It also provides dyed fabrics, woven fabrics with custom patterns, as well as ready-made garments. The company was founded in 1969 and is headquartered in Samut Prakan, Thailand.",
     "current_price": 24.8,
     "pe_ratio": null,
-    "dividend_yield": 2.05,
+    "dividend_yield": 2.02,
     "high_1m": 30.0,
     "low_1m": 24.0,
     "support_levels": [
       23.0,
-      NaN
+      24.33
     ],
     "resistance_levels": [
-      NaN,
-      30.5
+      26.12
     ],
     "upcoming_xd": "2026-03-12",
     "upcoming_dividend_amount": 0.5,
@@ -445311,17 +445506,18 @@ var STOCKS_DATABASE = {
     "name": "Toray Textiles (Thailand) Public Company Limited",
     "business_summary": "Toray Textiles (Thailand) Public Company Limited manufactures and markets various fabric products in Asia, Africa, the United States, Europe, and the Oceania. It operates through two segments: Textile and Industrial Material Product. The company offers polyester and cotton blended, polyester viscose, filament woven, woven, spun, and knitted fabrics, as well as denim yarn; and industrial materials, such as cords, airbags, canvas, and car seat fabrics. Toray Textiles (Thailand) Public Company Limited was incorporated in 2019 and is based in Bangkok, Thailand. Toray Textiles (Thailand) Public Company Limited is a subsidiary of Toray Industries, Inc.",
     "current_price": 53.0,
-    "pe_ratio": 14.02,
-    "dividend_yield": 6.48,
-    "high_1m": 52.5,
+    "pe_ratio": 11.21,
+    "dividend_yield": 6.42,
+    "high_1m": 53.0,
     "low_1m": 46.0,
     "support_levels": [
-      35.61,
-      NaN
+      40.01,
+      43.0,
+      46.42
     ],
     "resistance_levels": [
-      NaN,
-      52.5
+      55.65,
+      53.0
     ],
     "upcoming_xd": "2026-06-24",
     "upcoming_dividend_amount": 1.7,
@@ -445851,7 +446047,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 53.0
       }
     ]
   },
@@ -445861,16 +446057,16 @@ var STOCKS_DATABASE = {
     "business_summary": "TTW Public Company Limited, together with its subsidiaries, engages in the production and sale of treated water in Thailand. The company supplies water to the Provincial Waterworks Authority in the Amphur Nakorn Chaisri, Amphur Sam Pran, and Amphur Budha Monthon areas of Nakhon Pathom; and Amphur Muang and Amphur Kratumban areas of Samut Sakhon. It also provides water treatment and maintenance services to Provincial Waterworks; manages wastewater treatment systems; and operates and maintains water supply projects. The company was formerly known as Thai Tap Water Supply Public Company Limited and changed its name to TTW Public Company Limited in March 2014. TTW Public Company Limited was incorporated in 2000 and is based in Sam Phran, Thailand.",
     "current_price": 10.1,
     "pe_ratio": 13.47,
-    "dividend_yield": 6.06,
+    "dividend_yield": 5.94,
     "high_1m": 10.1,
     "low_1m": 9.52,
     "support_levels": [
-      8.41,
-      NaN
+      8.86,
+      9.62,
+      9.98
     ],
     "resistance_levels": [
-      NaN,
-      10.39
+      10.17
     ],
     "upcoming_xd": "2026-09-09",
     "upcoming_dividend_amount": 0.3,
@@ -446400,7 +446596,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.1
       }
     ]
   },
@@ -446410,15 +446606,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Union Group Public Company Limited, together with its subsidiaries, manufactures and sells frozen, chilled, and canned seafood in Thailand and internationally. The company operates through four segments: Ambient Seafood; Frozen and Chilled Seafood and Related Businesses; Pet food; and Value-Added and Other Businesses. It provides ambient seafood products, including tuna, sardines, mackerel, herring, and salmon for retail and wholesale customers; frozen and chilled seafood products, such as shrimp, lobster, and crab that are sold directly to restaurants, hotels, caterers, and retail customers; ready-to-cook or ready-to-serve products, and bakery treats; marine ingredients for use in consumer goods, such as infant formula, cosmetics, dietary supplements, and clinical nutrition; and pet care products comprising wet-based food and treats. The company offers its products under the Chicken of the Sea, Genova, John West, Petit Navire, Parmentier, King Oscar, Mareblu, Rügen Fisch, Sealect, Fisho, QFresh, MONORI, Bellotta, Marvo, ChangeTer, Calico Bay, Paramount, and Zeavita brand names. It also manufactures and distributes animal feeds, frozen food, aquatic animals, ingredient products, canned tuna, seafood, and smoked salmon products, as well as distributes shrimp feeds. In addition, the company offers packaging, printing, training and management, e-commerce, consultancy, and property rental services. Further, it is involved in the tuna oil refinery, shrimp farming, and shrimp breeding and hatchery businesses; import and distribution of pet food and pet related products; import of seafood; and operation of seafood restaurant outlets. The company was formerly known as Thai Union Frozen Products Public Company Limited and changed its name to Thai Union Group Public Company Limited in September 2015. The company was founded in 1977 and is headquartered in Mueang Samut Sakhon, Thailand.",
     "current_price": 14.0,
     "pe_ratio": 11.57,
-    "dividend_yield": 5.84,
+    "dividend_yield": 5.71,
     "high_1m": 14.4,
     "low_1m": 12.7,
     "support_levels": [
-      10.09,
-      NaN
+      10.65,
+      12.4,
+      12.85
     ],
     "resistance_levels": [
-      NaN,
+      14.7,
       14.4
     ],
     "upcoming_xd": "2026-08-14",
@@ -446949,7 +447146,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 14.0
       }
     ]
   },
@@ -446963,12 +447160,13 @@ var STOCKS_DATABASE = {
     "high_1m": 1.6,
     "low_1m": 1.43,
     "support_levels": [
-      1.19,
-      NaN
+      1.2,
+      1.39
     ],
     "resistance_levels": [
-      NaN,
-      1.93
+      1.5,
+      1.55,
+      1.63
     ],
     "upcoming_xd": null,
     "upcoming_dividend_amount": null,
@@ -447457,7 +447655,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.46
       }
     ]
   },
@@ -447468,7 +447666,7 @@ var STOCKS_DATABASE = {
     "current_price": 2.9,
     "pe_ratio": null,
     "dividend_yield": 0.0,
-    "high_1m": 3.8,
+    "high_1m": 3.78,
     "low_1m": 2.0,
     "support_levels": [
       2.4,
@@ -448010,11 +448208,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.03,
     "support_levels": [
       0.02,
-      NaN
+      0.03
     ],
     "resistance_levels": [
-      NaN,
-      0.1
+      0.04,
+      0.05,
+      0.06
     ],
     "upcoming_xd": "2020-11-26",
     "upcoming_dividend_amount": 0.05,
@@ -448540,7 +448739,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.03
       }
     ]
   },
@@ -448554,12 +448753,13 @@ var STOCKS_DATABASE = {
     "high_1m": 11.1,
     "low_1m": 9.86,
     "support_levels": [
-      8.1,
-      NaN
+      8.71,
+      9.5,
+      10.1
     ],
     "resistance_levels": [
-      NaN,
-      12.7
+      11.93,
+      12.3
     ],
     "upcoming_xd": "2026-03-13",
     "upcoming_dividend_amount": 0.44,
@@ -449061,7 +449261,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 10.4
       }
     ]
   },
@@ -449070,17 +449270,17 @@ var STOCKS_DATABASE = {
     "name": "Thai Vegetable Oil Public Company Limited",
     "business_summary": "Thai Vegetable Oil Public Company Limited, together with its subsidiary, Prodigy Public Company Limited, manufactures and distributes soy meal and soybean oil in Thailand and internationally. The company offers soybean, sunflower, corn, and canola oils under the ANGOON, Champ, Healthy Chef, and Queen brands; olive oil under the MONINI brand; Camellia Oleifera oil; and canned fish products under the Siam Yim and Dolly brands. It also provides dehulled soymeal, hipromeal, dehulled full fat soy, and full fat soy animal feeds; and lecithin, soy hull, and crude degummed soybean oil under the TVO brand, as well as industrial oil. In addition, the company manufactures and distributes packaging products. The company was founded in 1985 and is headquartered in Bangkok, Thailand.",
     "current_price": 28.4,
-    "pe_ratio": 8.96,
-    "dividend_yield": 6.47,
+    "pe_ratio": 8.77,
+    "dividend_yield": 6.34,
     "high_1m": 28.6,
     "low_1m": 27.2,
     "support_levels": [
-      19.8,
-      NaN
+      24.96,
+      26.46,
+      27.75
     ],
     "resistance_levels": [
-      NaN,
-      30.25
+      28.81
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.9,
@@ -449610,7 +449810,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 28.4
       }
     ]
   },
@@ -449625,11 +449825,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.17,
     "support_levels": [
       0.17,
-      NaN
+      0.18
     ],
     "resistance_levels": [
-      NaN,
-      0.27
+      0.21,
+      0.23,
+      0.24
     ],
     "upcoming_xd": "2022-05-05",
     "upcoming_dividend_amount": 0.03,
@@ -450135,7 +450336,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.19
       }
     ]
   },
@@ -450149,12 +450350,12 @@ var STOCKS_DATABASE = {
     "high_1m": 1.45,
     "low_1m": 1.2,
     "support_levels": [
-      1.0,
-      NaN
+      1.06,
+      1.11
     ],
     "resistance_levels": [
-      NaN,
-      2.04
+      1.26,
+      1.92
     ],
     "upcoming_xd": "2025-03-13",
     "upcoming_dividend_amount": 0.01,
@@ -450684,7 +450885,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.24
       }
     ]
   },
@@ -450698,12 +450899,11 @@ var STOCKS_DATABASE = {
     "high_1m": 2.44,
     "low_1m": 2.36,
     "support_levels": [
-      2.34,
-      NaN
+      2.38
     ],
     "resistance_levels": [
-      NaN,
-      3.07
+      2.68,
+      2.94
     ],
     "upcoming_xd": "2026-04-29",
     "upcoming_dividend_amount": 0.11,
@@ -451233,7 +451433,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.4
       }
     ]
   },
@@ -451248,10 +451448,10 @@ var STOCKS_DATABASE = {
     "low_1m": 0.01,
     "support_levels": [
       0.01,
-      NaN
+      0.01
     ],
     "resistance_levels": [
-      NaN,
+      0.02,
       0.03
     ],
     "upcoming_xd": "2019-05-03",
@@ -451782,7 +451982,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.01
       }
     ]
   },
@@ -452313,15 +452513,16 @@ var STOCKS_DATABASE = {
     "business_summary": "UAC Global Public Company Limited, together with its subsidiaries, engages in the trading, alternative and renewable energy, and petroleum businesses in Thailand and internationally. The company operates through Trading, Manufacturing and Sales of Petroleum, Consulting, and Others segments. It imports and distributes chemicals and equipment used in various industries, such as off-shore natural gas exploration and production, oil refinery and upstream petrochemicals, engine oil lubricant manufacturing plant, polymer and plastic manufacturing plant, chemical industrial plant, power plant, and utilities system as well as investment in alternative energy and utilities system. The company also provides consultant and advising for marketing products and services; produces and distributes biogas used in power generation, transportation, and industries; and produces and distributes petroleum manufacturing such as compressed natural gas, liquefied petroleum gas, and natural gas liquid, as well as engages in the subcontracting of construction of machines and equipment. In addition, it engages in the generation and sale of electricity and alternative energy; land development business for construction of waste management plant to produce renewable energy; and production and distribution of fuel briquette and refuse derived fuel. UAC Global Public Company Limited was incorporated in 1985 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.3,
     "pe_ratio": 23.0,
-    "dividend_yield": 8.77,
+    "dividend_yield": 8.7,
     "high_1m": 2.44,
     "low_1m": 2.28,
     "support_levels": [
       2.28,
-      NaN
+      2.18
     ],
     "resistance_levels": [
-      NaN,
+      2.46,
+      2.62,
       2.9
     ],
     "upcoming_xd": "2026-04-28",
@@ -452852,7 +453053,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.3
       }
     ]
   },
@@ -452862,16 +453063,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Utility Business Alliance Public Company Limited provides technical engineering and other related services in Thailand. The company undertakes the contracts for wastewater treatment system operation, which includes wastewater treatment system maintenance services. It also offers integrated operation and maintenance services, including startup and commissioning, water system operation and management, maintenance, and troubleshooting services. In addition, the company provides engineering services and equipment procurement, such as design and consulting, procurement and installation for machinery and equipment, and construction services. Utility Business Alliance Public Company Limited was founded in 2000 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.3,
     "pe_ratio": 10.0,
-    "dividend_yield": 7.6,
+    "dividend_yield": 7.48,
     "high_1m": 1.3,
     "low_1m": 1.2,
     "support_levels": [
-      0.8,
-      NaN
+      1.08,
+      1.22
     ],
     "resistance_levels": [
-      NaN,
-      1.56
+      1.41,
+      1.49
     ],
     "upcoming_xd": "2026-05-05",
     "upcoming_dividend_amount": 0.1,
@@ -453377,7 +453578,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.3
       }
     ]
   },
@@ -453391,12 +453592,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.57,
     "low_1m": 0.52,
     "support_levels": [
-      0.4,
-      NaN
+      0.42,
+      0.54
     ],
     "resistance_levels": [
-      NaN,
-      0.92
+      0.58,
+      0.61,
+      0.64
     ],
     "upcoming_xd": "2026-03-10",
     "upcoming_dividend_amount": 0.02,
@@ -453906,7 +454108,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.54
       }
     ]
   },
@@ -453920,12 +454122,14 @@ var STOCKS_DATABASE = {
     "high_1m": 1.31,
     "low_1m": 0.99,
     "support_levels": [
-      0.87,
-      NaN
+      0.89,
+      0.95,
+      0.99
     ],
     "resistance_levels": [
-      NaN,
-      1.76
+      1.24,
+      1.36,
+      1.45
     ],
     "upcoming_xd": "2021-11-02",
     "upcoming_dividend_amount": 0.18,
@@ -454455,7 +454659,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.05
       }
     ]
   },
@@ -454465,16 +454669,18 @@ var STOCKS_DATABASE = {
     "business_summary": "Unimit Engineering Public Company Limited, together with its subsidiaries, engages in the design, shop fabrication, field installation, and erection of steel products and construction works in Thailand and internationally. The company offers pressure vessels, including columns/towers, cryogenic and LPG tanks, shell and tube heat exchangers, spherical tanks, and vessels/drums. It also provides machinery parts, such as diverters, fan casings and preheaters, furnace casings, stacks and chimneys, and water treatment parts. In addition, the company provides storage tanks, including API storage tanks and silo hopper products; and steel structures, piping shop fabrication products, and platforms and ladders. Further, it is involved in mechanical installation services, such as piping and equipment installations, module works and shut down and modification works services. Additionally, the company exports its products. Unimit Engineering Public Company Limited was founded in 1982 and is based in Samut Bangkok, Thailand.",
     "current_price": 0.68,
     "pe_ratio": null,
-    "dividend_yield": 9.09,
+    "dividend_yield": 8.82,
     "high_1m": 0.72,
     "low_1m": 0.62,
     "support_levels": [
-      0.52,
-      NaN
+      0.55,
+      0.59,
+      0.64
     ],
     "resistance_levels": [
-      NaN,
-      0.91
+      0.69,
+      0.78,
+      0.85
     ],
     "upcoming_xd": "2026-08-25",
     "upcoming_dividend_amount": 0.03,
@@ -455004,7 +455210,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.68
       }
     ]
   },
@@ -455018,12 +455224,14 @@ var STOCKS_DATABASE = {
     "high_1m": 1.12,
     "low_1m": 0.96,
     "support_levels": [
-      0.52,
-      NaN
+      0.55,
+      0.93,
+      0.98
     ],
     "resistance_levels": [
-      NaN,
-      1.79
+      1.17,
+      1.22,
+      1.5
     ],
     "upcoming_xd": "2026-04-17",
     "upcoming_dividend_amount": 0.01,
@@ -455553,7 +455761,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.0
       }
     ]
   },
@@ -455563,16 +455771,17 @@ var STOCKS_DATABASE = {
     "business_summary": "The Union Mosaic Industry Public Company Limited produces and distributes floor and wall tiles in Thailand and internationally. It operates in two segments, Local Floor Tiles and Wall Tiles, and Export Floor Tiles and Wall Tiles. The company offers floor tiles, wall tiles, porcelain tiles, and non-tile products. It is also involved in the ceramic agent activities; real estate services; and sale of cosmetics, dietary supplements and herbs, as well as minerals and soils. The company was founded in 1973 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.7,
     "pe_ratio": 1.67,
-    "dividend_yield": 5.8,
+    "dividend_yield": 5.71,
     "high_1m": 0.79,
     "low_1m": 0.68,
     "support_levels": [
-      0.59,
-      NaN
+      0.6,
+      0.64
     ],
     "resistance_levels": [
-      NaN,
-      0.99
+      0.74,
+      0.95,
+      0.97
     ],
     "upcoming_xd": "2026-05-11",
     "upcoming_dividend_amount": 0.04,
@@ -456102,7 +456311,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.7
       }
     ]
   },
@@ -456116,12 +456325,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.72,
     "low_1m": 0.57,
     "support_levels": [
-      0.26,
-      NaN
+      0.49,
+      0.52,
+      0.56
     ],
     "resistance_levels": [
-      NaN,
-      1.63
+      0.7,
+      0.73,
+      1.33
     ],
     "upcoming_xd": "2011-12-29",
     "upcoming_dividend_amount": 0.08,
@@ -456647,7 +456858,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.59
       }
     ]
   },
@@ -456657,16 +456868,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Unique Engineering and Construction Public Company Limited, together with its subsidiaries, engages in the construction contracting and real estate development businesses in Thailand. Its projects include construction of steel structure bridges, reinforced concrete bridges, vehicle tunnels under intersections, concrete-surfaced or asphaltic concrete roads, building works, and others. The company also leases machinery; manufactures construction materials; produces concrete readymix and precast concrete; and offers steel fabrication, assembly and survey, and repair and maintenance services for machinery and equipment. In addition, it is involved in the service of infrastructure and systems. The company primarily serves government agencies. Unique Engineering and Construction Public Company Limited was incorporated in 1994 and is based in Nonthaburi, Thailand.",
     "current_price": 2.46,
     "pe_ratio": 15.38,
-    "dividend_yield": 3.23,
+    "dividend_yield": 3.25,
     "high_1m": 2.58,
     "low_1m": 2.4,
     "support_levels": [
-      2.17,
-      NaN
+      2.45
     ],
     "resistance_levels": [
-      NaN,
-      3.22
+      2.65,
+      2.86,
+      3.15
     ],
     "upcoming_xd": "2026-03-16",
     "upcoming_dividend_amount": 0.08,
@@ -457196,7 +457407,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.46
       }
     ]
   },
@@ -457206,16 +457417,18 @@ var STOCKS_DATABASE = {
     "business_summary": "Unique Plastic Industry Public Company Limited manufactures and distributes films and packaging products for consumers, heavy duty sack, and industrial use. The company's products include plastic bags, industrial bags, heavy duty bags, and films for lamination. It engages in the manufacturing of packaging for consumer goods, films and packaging for heavy-duty applications, and films and packaging for general industrial use. The company produces and distributes a wide variety of plastic bags, including Polypropylene, High-Density Polyethylene, Low-Density Polyethylene, Linear Low-Density Polyethylene, and Heavy Duty Sacks, as well as plastic films for lamination for both domestic and international customers. Unique Plastic Industry Public Company Limited was founded in 1977 and is headquartered in Samut Prakan, Thailand.",
     "current_price": 1.97,
     "pe_ratio": 4.8,
-    "dividend_yield": 5.85,
+    "dividend_yield": 5.79,
     "high_1m": 2.02,
     "low_1m": 1.88,
     "support_levels": [
-      1.55,
-      NaN
+      1.6,
+      1.69,
+      1.91
     ],
     "resistance_levels": [
-      NaN,
-      2.72
+      2.26,
+      2.32,
+      2.58
     ],
     "upcoming_xd": "2026-04-29",
     "upcoming_dividend_amount": 0.11,
@@ -457909,7 +458122,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.97
       }
     ]
   },
@@ -457923,12 +458136,12 @@ var STOCKS_DATABASE = {
     "high_1m": 26.0,
     "low_1m": 25.0,
     "support_levels": [
-      18.17,
-      NaN
+      22.1,
+      23.43,
+      25.0
     ],
     "resistance_levels": [
-      NaN,
-      33.0
+      27.75
     ],
     "upcoming_xd": "2026-03-30",
     "upcoming_dividend_amount": 2.5,
@@ -458458,7 +458671,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 25.9
       }
     ]
   },
@@ -458472,11 +458685,12 @@ var STOCKS_DATABASE = {
     "high_1m": 23.9,
     "low_1m": 22.7,
     "support_levels": [
-      19.0,
-      NaN
+      20.1,
+      20.95,
+      22.29
     ],
     "resistance_levels": [
-      NaN,
+      23.83,
       25.0
     ],
     "upcoming_xd": "2025-03-31",
@@ -459007,7 +459221,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 23.8
       }
     ]
   },
@@ -459021,12 +459235,12 @@ var STOCKS_DATABASE = {
     "high_1m": 6.44,
     "low_1m": 6.22,
     "support_levels": [
-      6.04,
-      NaN
+      6.15
     ],
     "resistance_levels": [
-      NaN,
-      8.2
+      6.54,
+      6.87,
+      7.6
     ],
     "upcoming_xd": "2026-03-10",
     "upcoming_dividend_amount": 0.34,
@@ -459556,7 +459770,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 6.4
       }
     ]
   },
@@ -459570,12 +459784,13 @@ var STOCKS_DATABASE = {
     "high_1m": 0.35,
     "low_1m": 0.31,
     "support_levels": [
-      0.25,
-      NaN
+      0.27,
+      0.29
     ],
     "resistance_levels": [
-      NaN,
-      0.52
+      0.37,
+      0.44,
+      0.47
     ],
     "upcoming_xd": "2015-04-29",
     "upcoming_dividend_amount": 0.02,
@@ -460077,7 +460292,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.31
       }
     ]
   },
@@ -460087,16 +460302,16 @@ var STOCKS_DATABASE = {
     "business_summary": "United Paper Public Company Limited engages in the production and distribution of box surface paper and Kraft paper for packaging corrugated boxes in Thailand. The company was incorporated in 1990 and is headquartered in Bangkok, Thailand.",
     "current_price": 8.42,
     "pe_ratio": 8.59,
-    "dividend_yield": 9.48,
+    "dividend_yield": 9.5,
     "high_1m": 8.56,
     "low_1m": 8.2,
     "support_levels": [
-      6.71,
-      NaN
+      7.51,
+      7.85,
+      8.24
     ],
     "resistance_levels": [
-      NaN,
-      9.45
+      9.16
     ],
     "upcoming_xd": "2026-08-26",
     "upcoming_dividend_amount": 0.4,
@@ -460626,7 +460841,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.42
       }
     ]
   },
@@ -460638,14 +460853,15 @@ var STOCKS_DATABASE = {
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 0.84,
-    "low_1m": 0.78,
+    "low_1m": 0.77,
     "support_levels": [
       0.76,
-      NaN
+      0.74
     ],
     "resistance_levels": [
-      NaN,
-      1.17
+      0.87,
+      0.9,
+      0.94
     ],
     "upcoming_xd": "2024-12-12",
     "upcoming_dividend_amount": 0.09,
@@ -461175,7 +461391,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.78
       }
     ]
   },
@@ -461184,17 +461400,17 @@ var STOCKS_DATABASE = {
     "name": "Univanich Palm Oil Public Company Limited",
     "business_summary": "Univanich Palm Oil Public Company Limited, together with its subsidiaries, engages in oil palm plantations, crushing mills, and oil palm research and seed businesses in Thailand and the Philippines. It processes crude palm oil and palm kernel oil. It also offers palm seeds. In addition, the company operates electric power plants with methane capture biogas project. The company was founded in 1968 and is headquartered in Krabi, Thailand.",
     "current_price": 11.95,
-    "pe_ratio": 14.57,
-    "dividend_yield": 9.13,
+    "pe_ratio": 14.75,
+    "dividend_yield": 9.21,
     "high_1m": 12.45,
     "low_1m": 11.5,
     "support_levels": [
-      11.5,
-      NaN
+      11.73
     ],
     "resistance_levels": [
-      NaN,
-      17.49
+      12.12,
+      14.4,
+      14.84
     ],
     "upcoming_xd": "2026-08-27",
     "upcoming_dividend_amount": 0.25,
@@ -461724,7 +461940,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 11.95
       }
     ]
   },
@@ -461738,12 +461954,13 @@ var STOCKS_DATABASE = {
     "high_1m": 4.96,
     "low_1m": 4.7,
     "support_levels": [
-      3.82,
-      NaN
+      3.89,
+      4.22,
+      4.44
     ],
     "resistance_levels": [
-      NaN,
-      7.3
+      5.95,
+      6.75
     ],
     "upcoming_xd": "2019-05-02",
     "upcoming_dividend_amount": 0.17,
@@ -462273,7 +462490,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.84
       }
     ]
   },
@@ -462283,16 +462500,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Vintcom Technology Public Company Limited, together with its subsidiaries, trades in computer and equipment in Thailand, Myanmar, Cambodia, and internationally. The company operates in two segments, Sale of Goods and Rendering of Services. It provides a range of IT solutions and services, including servers, storage units, engineered systems or converged infrastructure solutions, network security, networking devices, database systems, operating systems, virtualization systems, middleware, software development tools, and database management software for data integration, big data management, cloud data management, and data quality and security. The company also offers installation, consulting, and computer system maintenance service; trading computer and equipment including related software; and computer and network security monitoring services. The company was incorporated in 1992 and is based in Nonthaburi, Thailand.",
     "current_price": 3.82,
     "pe_ratio": 8.49,
-    "dividend_yield": 9.84,
+    "dividend_yield": 9.95,
     "high_1m": 3.96,
     "low_1m": 3.76,
     "support_levels": [
-      2.61,
-      NaN
+      3.2,
+      3.62,
+      3.76
     ],
     "resistance_levels": [
-      NaN,
-      4.03
+      3.86,
+      3.99
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.15,
@@ -462822,7 +463040,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.82
       }
     ]
   },
@@ -462834,14 +463052,14 @@ var STOCKS_DATABASE = {
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 0.91,
-    "low_1m": 0.83,
+    "low_1m": 0.82,
     "support_levels": [
-      0.77,
-      NaN
+      0.78
     ],
     "resistance_levels": [
-      NaN,
-      1.42
+      0.95,
+      1.01,
+      1.07
     ],
     "upcoming_xd": "2025-07-29",
     "upcoming_dividend_amount": 0.01,
@@ -463371,7 +463589,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.83
       }
     ]
   },
@@ -463385,12 +463603,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.42,
     "low_1m": 0.32,
     "support_levels": [
-      0.22,
-      NaN
+      0.28,
+      0.33,
+      0.35
     ],
     "resistance_levels": [
-      NaN,
-      0.56
+      0.4,
+      0.42,
+      0.44
     ],
     "upcoming_xd": "2005-04-01",
     "upcoming_dividend_amount": 0.91,
@@ -463888,7 +464108,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.38
       }
     ]
   },
@@ -463898,16 +464118,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Vibhavadi Medical Center Public Company Limited operates a hospital under the Vibhavadi Hospital name in Thailand. It operates through two segments, Hospital General Hospital and Hospital in Social Security; and Others Rental services and rental space. The company provides medical services; and rental services and space rental. It engages in the beauty business; and operation of anti-aging center and specialized disease clinics. The company was founded in 1986 and is based in Bangkok, Thailand.",
     "current_price": 1.3,
     "pe_ratio": 8.67,
-    "dividend_yield": 4.58,
+    "dividend_yield": 4.62,
     "high_1m": 1.34,
     "low_1m": 1.29,
     "support_levels": [
       1.27,
-      NaN
+      1.23
     ],
     "resistance_levels": [
-      NaN,
-      1.41
+      1.36
     ],
     "upcoming_xd": "2026-05-06",
     "upcoming_dividend_amount": 0.06,
@@ -464437,7 +464656,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.3
       }
     ]
   },
@@ -464451,12 +464670,13 @@ var STOCKS_DATABASE = {
     "high_1m": 9.02,
     "low_1m": 8.48,
     "support_levels": [
-      7.42,
-      NaN
+      7.52,
+      8.0,
+      8.39
     ],
     "resistance_levels": [
-      NaN,
-      9.45
+      8.79,
+      9.2
     ],
     "upcoming_xd": "2026-03-13",
     "upcoming_dividend_amount": 0.4,
@@ -464986,7 +465206,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 8.78
       }
     ]
   },
@@ -465001,11 +465221,11 @@ var STOCKS_DATABASE = {
     "low_1m": 0.75,
     "support_levels": [
       0.58,
-      NaN
+      0.73
     ],
     "resistance_levels": [
-      NaN,
-      0.88
+      0.78,
+      0.81
     ],
     "upcoming_xd": "2026-08-24",
     "upcoming_dividend_amount": 0.01,
@@ -465535,7 +465755,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.77
       }
     ]
   },
@@ -465549,12 +465769,12 @@ var STOCKS_DATABASE = {
     "high_1m": 1.81,
     "low_1m": 1.64,
     "support_levels": [
-      1.64,
-      NaN
+      1.68
     ],
     "resistance_levels": [
-      NaN,
-      2.28
+      1.78,
+      1.96,
+      2.17
     ],
     "upcoming_xd": "2025-03-17",
     "upcoming_dividend_amount": 0.05,
@@ -466084,7 +466304,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.72
       }
     ]
   },
@@ -466099,11 +466319,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.27,
     "support_levels": [
       0.27,
-      NaN
+      0.3
     ],
     "resistance_levels": [
-      NaN,
-      0.87
+      0.45,
+      0.48,
+      0.53
     ],
     "upcoming_xd": "2015-04-27",
     "upcoming_dividend_amount": 0.05,
@@ -466597,7 +466818,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.32
       }
     ]
   },
@@ -466607,15 +466828,15 @@ var STOCKS_DATABASE = {
     "business_summary": "Veranda Resort Public Company Limited, together with its subsidiaries, engages in the operation of hotels and resorts in Thailand. The company is involved in the development of properties; rental of hotel properties; and food and beverage business. It also provides human resource outsourcing and management services. Veranda Resort Public Company Limited was founded in 1991 and is headquartered in Bangkok, Thailand.",
     "current_price": 4.16,
     "pe_ratio": 20.8,
-    "dividend_yield": 4.47,
+    "dividend_yield": 4.45,
     "high_1m": 4.32,
     "low_1m": 4.0,
     "support_levels": [
-      3.82,
-      NaN
+      3.94
     ],
     "resistance_levels": [
-      NaN,
+      4.3,
+      4.49,
       4.68
     ],
     "upcoming_xd": "2026-05-05",
@@ -467122,7 +467343,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.16
       }
     ]
   },
@@ -467136,12 +467357,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.38,
     "low_1m": 0.24,
     "support_levels": [
-      0.18,
-      NaN
+      0.23,
+      0.24,
+      0.25
     ],
     "resistance_levels": [
-      NaN,
-      0.54
+      0.28,
+      0.3,
+      0.33
     ],
     "upcoming_xd": "2019-08-22",
     "upcoming_dividend_amount": 0.04,
@@ -467635,7 +467858,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.27
       }
     ]
   },
@@ -467645,16 +467868,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Thai Wacoal Public Company Limited, together with its subsidiaries, is engaged in the manufacturing and selling of finished garment products, consisting of ladies' lingerie, ladies' outerwear, and children's wear products in Thailand and internationally. It offers ladies' lingerie under the Wacoal, WIENNA, B'me, Sgarlet, Presea, and CW-X brand names; children wear under the ENFANT, Little Wacoal, De bon, and Amusant brand names; and ladies' outerwear under the 5.up, Race', and Erawan Uniforms & Workwear brand names. The company also sells its products online. In addition, it exports its products to Japan, the United States, and the ASEAN countries. The company was founded in 1970 and is based in Bangkok, Thailand.",
     "current_price": 15.35,
     "pe_ratio": null,
-    "dividend_yield": 3.53,
+    "dividend_yield": 3.58,
     "high_1m": 16.55,
     "low_1m": 15.35,
     "support_levels": [
       15.2,
-      NaN
+      14.58
     ],
     "resistance_levels": [
-      NaN,
-      20.32
+      16.6,
+      17.5
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.55,
@@ -468184,7 +468407,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 15.35
       }
     ]
   },
@@ -468194,16 +468417,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Warrix Sport Public Company Limited manufactures and sells uniform, clothing, and sport equipment for men, women, and children in Thailand and internationally. It operates in three segments: Credit Selling, Online Selling, and Others. The company offers school/university shirt and foot club shirts; shirts, pants, shoes, socks, bags, and hats; training and gym, football, futsal, run, golf, and basketball attire; backpack, sandals, warm-up suit, tight dress, and pajamas; and accessories and equipment, such as arm sleeves, ball, cap, mask, souvenirs, scarf, shin guards, sprays, and wristband. It also provides tanks, shorts, leggings, visors, jackets, sweaters, sleepwear, and skirts; balls, armbands, yoga blocks, masks, and face shields; training cables and support bra; and running shoes under the Asics and On brands. In addition, the company offers polo shirt, t-shirt, sports jersey, jackets and hoodies, compression suit, shorts, trousers, sweatpants, and underwear; and bakery, bird fanfest, jeans, bunka, comba cool tee, and combat kits. Further, it engages in the retail shop selling, product display segment, and physical therapy clinic business, as well as sale of apparel, clothing, and sports equipment. It offers its products through various distribution channels and online store. Warrix Sport Public Company Limited was incorporated in 2013 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.9,
     "pe_ratio": null,
-    "dividend_yield": 6.33,
+    "dividend_yield": 6.26,
     "high_1m": 0.97,
     "low_1m": 0.85,
     "support_levels": [
-      0.85,
-      NaN
+      0.88
     ],
     "resistance_levels": [
-      NaN,
-      2.09
+      1.29,
+      1.42,
+      1.98
     ],
     "upcoming_xd": "2026-03-17",
     "upcoming_dividend_amount": 0.06,
@@ -468709,7 +468932,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.9
       }
     ]
   },
@@ -468721,14 +468944,15 @@ var STOCKS_DATABASE = {
     "pe_ratio": 10.56,
     "dividend_yield": 4.51,
     "high_1m": 3.61,
-    "low_1m": 3.38,
+    "low_1m": 3.36,
     "support_levels": [
       3.32,
-      NaN
+      3.21
     ],
     "resistance_levels": [
-      NaN,
-      5.61
+      3.64,
+      4.01,
+      5.27
     ],
     "upcoming_xd": "2026-11-24",
     "upcoming_dividend_amount": 0.05,
@@ -469230,7 +469454,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.38
       }
     ]
   },
@@ -469245,10 +469469,11 @@ var STOCKS_DATABASE = {
     "low_1m": 0.02,
     "support_levels": [
       0.01,
-      NaN
+      0.02
     ],
     "resistance_levels": [
-      NaN,
+      0.03,
+      0.04,
       0.05
     ],
     "upcoming_xd": "2007-04-04",
@@ -469759,7 +469984,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.02
       }
     ]
   },
@@ -469773,12 +469998,12 @@ var STOCKS_DATABASE = {
     "high_1m": 1.13,
     "low_1m": 0.91,
     "support_levels": [
-      0.49,
-      NaN
+      0.66,
+      0.95
     ],
     "resistance_levels": [
-      NaN,
-      1.44
+      1.22,
+      1.29
     ],
     "upcoming_xd": "2023-04-25",
     "upcoming_dividend_amount": 0.21,
@@ -470280,7 +470505,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.05
       }
     ]
   },
@@ -470294,12 +470519,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.72,
     "low_1m": 0.62,
     "support_levels": [
-      0.6,
-      NaN
+      0.61
     ],
     "resistance_levels": [
-      NaN,
-      0.98
+      0.7,
+      0.74,
+      0.76
     ],
     "upcoming_xd": "2022-04-28",
     "upcoming_dividend_amount": 0.05,
@@ -470793,7 +471018,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.64
       }
     ]
   },
@@ -470803,16 +471028,17 @@ var STOCKS_DATABASE = {
     "business_summary": "WHA Corporation Public Company Limited, together with its subsidiaries, develops, rents, and sells lands, buildings, factories, warehouses, and other properties in Thailand and internationally. It also develops and manages properties in industrial estates and zones. In addition, the company provides digital, data center, Internet connection, and other IT services; and public utilities, facilities, and other related services. Further, it is involved in the water utility and power, mobility, and logistics businesses. WHA Corporation Public Company Limited was founded in 2003 and is headquartered in Samut Prakan, Thailand.",
     "current_price": 4.38,
     "pe_ratio": 15.1,
-    "dividend_yield": 4.83,
+    "dividend_yield": 4.81,
     "high_1m": 4.8,
     "low_1m": 4.04,
     "support_levels": [
-      2.98,
-      NaN
+      3.0,
+      3.76,
+      4.14
     ],
     "resistance_levels": [
-      NaN,
-      5.51
+      4.98,
+      5.37
     ],
     "upcoming_xd": "2026-11-26",
     "upcoming_dividend_amount": 0.07,
@@ -471342,7 +471568,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 4.38
       }
     ]
   },
@@ -471352,16 +471578,16 @@ var STOCKS_DATABASE = {
     "business_summary": "WHA Utilities and Power Public Company Limited provides utilities and water solutions in Thailand and internationally. It produces and distributes industrial water; and provides waste water treatment and management services to industrial estates. The company engages in the solar power business; investment in water and power businesses; natural gas distribution; emission reduction services; and coal, gas, hydro, solar, and alternative power generation. The company was formerly known as Hemaraj Clean Water Company Limited and changed its name to WHA Utilities and Power Public Company Limited in August 2016. WHA Utilities and Power Public Company Limited was founded in 2008 and is headquartered in Samut Prakan, Thailand. The company is a subsidiary of WHA Industrial Development Public Company Limited.",
     "current_price": 6.3,
     "pe_ratio": 17.03,
-    "dividend_yield": 4.07,
+    "dividend_yield": 4.01,
     "high_1m": 7.29,
     "low_1m": 5.9,
     "support_levels": [
-      3.88,
-      NaN
+      3.95,
+      5.98
     ],
     "resistance_levels": [
-      NaN,
-      8.42
+      7.35,
+      8.15
     ],
     "upcoming_xd": "2026-11-25",
     "upcoming_dividend_amount": 0.06,
@@ -471891,7 +472117,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 6.3
       }
     ]
   },
@@ -471901,16 +472127,18 @@ var STOCKS_DATABASE = {
     "business_summary": "Wice Logistics Public Company Limited, together with its subsidiaries, engages in freight forwarding business in Thailand and internationally. It operates through four segments: Sea Freight, Air Freight, Cross-Border Service, and Supply Chain Solution. The company offers sea freight services, including full and less than container loads; air freight services, such as door-to-door delivery, hand carrier, and customized logistic solutions; and internal transportation services using trailer trucks, dump trucks, lorries, and minivans, as well as cross-border and inland transportation services. It also provides distribution and logistics solutions comprising multi-user warehouses, dedicated warehouses, and warehouse management, as well as logistics services. The company was formerly known as Wice Freight Services (Thailand) Company Limited and changed its name to Wice Logistics Public Company Limited in April 2015. Wice Logistics Public Company Limited was founded in 1993 and is headquartered in Bangkok, Thailand.",
     "current_price": 2.52,
     "pe_ratio": 14.82,
-    "dividend_yield": 5.6,
+    "dividend_yield": 5.56,
     "high_1m": 2.76,
     "low_1m": 2.4,
     "support_levels": [
-      2.08,
-      NaN
+      2.22,
+      2.34,
+      2.44
     ],
     "resistance_levels": [
-      NaN,
-      3.9
+      2.59,
+      3.12,
+      3.26
     ],
     "upcoming_xd": "2026-03-11",
     "upcoming_dividend_amount": 0.14,
@@ -472440,7 +472668,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.52
       }
     ]
   },
@@ -472450,16 +472678,18 @@ var STOCKS_DATABASE = {
     "business_summary": "WIIK Public Company Limited, together with its subsidiaries, engages in the manufacturing and distribution of pipes and related fitting products in Thailand. The company offers high density polyethylene pipes and fittings, including W-HQ pipes and fittings, W-HQ conduit pipes and fittings, W-EQ pipes, W-EP pipes, Weholite pipes and fittings, WehoManholes, and WehoTanks, as well as WIIK real-time data logger. It also provides low density polyethylene, polypropylene, polybutylene, and Weholite spiro pipes, as well as polypropylene pipes and fittings; polyvinyl chloride products, such as PVC pipes for water supply, PVC yellow conduit pipes and fittings, and white PVC pipes for conduits; and green PP-R pipes for plumbing cold/hot water. In addition, the company offers project services comprising butt fusion, hand extrusion, and electrofusion welding services, as well as site hydrostatic pressure test services; and testing analysis services, which include plastic material, thermoplastic pipe, drinking water HDPE pipe testing, and smooth external surface polyethylene structured-wall pipe for underground testing services. Further, it is involved in pipe installation services and water management; water production with ultra filtration and reverse osmosis systems; water distribution and supply system; and design construction and operation of water supply system. The company was formerly known as Wiik & Hoeglund Public Company Limited and changed its name to WIIK Public Company Limited in December 2019. WIIK Public Company Limited was founded in 1983 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.14,
     "pe_ratio": 8.14,
-    "dividend_yield": 5.0,
-    "high_1m": 1.13,
+    "dividend_yield": 4.82,
+    "high_1m": 1.14,
     "low_1m": 1.04,
     "support_levels": [
-      0.75,
-      NaN
+      0.86,
+      1.06,
+      1.09
     ],
     "resistance_levels": [
-      NaN,
-      1.35
+      1.15,
+      1.19,
+      1.3
     ],
     "upcoming_xd": "2026-03-11",
     "upcoming_dividend_amount": 0.06,
@@ -472989,7 +473219,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.14
       }
     ]
   },
@@ -473003,12 +473233,14 @@ var STOCKS_DATABASE = {
     "high_1m": 0.29,
     "low_1m": 0.26,
     "support_levels": [
-      0.22,
-      NaN
+      0.24,
+      0.26,
+      0.27
     ],
     "resistance_levels": [
-      NaN,
-      0.35
+      0.29,
+      0.3,
+      0.31
     ],
     "upcoming_xd": "1991-03-04",
     "upcoming_dividend_amount": null,
@@ -473497,7 +473729,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.28
       }
     ]
   },
@@ -473507,16 +473739,17 @@ var STOCKS_DATABASE = {
     "business_summary": "Window Asia Public Company Limited engages in the manufacturing and selling of doors, windows, fences, roofs, and construction components in Thailand. The company provides UPVC doors, including sliding and bathroom doors; aluminum door, such as aluminum swing, and aluminum sliding; custom-made products, comprising custom cut UPVC and aluminum cut to order. It also offers UPVC Windows, such as window panes, sliding windows, single casement windows; aluminum windows, casement windows, single-casement, window frames, and sliding windows. In addition, it engages in import, sale, installation, and assembly of all types of roofing products. Window Asia Public Company Limited was founded in 2012 and is headquartered in Samut Sakhon, Thailand.",
     "current_price": 0.6,
     "pe_ratio": 10.0,
-    "dividend_yield": 5.08,
+    "dividend_yield": 5.0,
     "high_1m": 0.65,
     "low_1m": 0.59,
     "support_levels": [
       0.59,
-      NaN
+      0.57
     ],
     "resistance_levels": [
-      NaN,
-      0.85
+      0.72,
+      0.74,
+      0.77
     ],
     "upcoming_xd": "2026-05-13",
     "upcoming_dividend_amount": 0.03,
@@ -474018,7 +474251,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.6
       }
     ]
   },
@@ -474028,16 +474261,18 @@ var STOCKS_DATABASE = {
     "business_summary": "Winnergy Medical Public Company Limited engages in the distribution of medical and diagnostic equipment in Thailand. The company imports and distributes technology and diagnostic kits for cervical cancer screening, including cytology examinations using automatic slide preparation machines and testing for human papilloma virus, and colposcopes. It also offers equipment for testing blood quality and blood collection bags for blood donation; blood quality testing products; blood freezers; blood banking, including pathogen inactivation; blood bag tube sealer; blood donor chairs; instrument for counting the number of leukocytes residual in blood; and device used to cut and connect both dry and wet blood bags. In addition, the company sells mosquito trappers for outdoor and indoor use; and offers HPV and STI self-collect test kits under AVA name. The company was formerly known as Winnergy Medical Co., Ltd. and changed its name to Winnergy Medical Public Company Limited in September 2020. Winnergy Medical Public Company Limited was incorporated in 2004 and is headquartered in Bangkok, Thailand.",
     "current_price": 1.15,
     "pe_ratio": 23.0,
-    "dividend_yield": 1.1,
+    "dividend_yield": 1.09,
     "high_1m": 1.19,
     "low_1m": 1.11,
     "support_levels": [
-      0.74,
-      NaN
+      0.77,
+      0.87,
+      1.12
     ],
     "resistance_levels": [
-      NaN,
-      1.51
+      1.24,
+      1.31,
+      1.36
     ],
     "upcoming_xd": "2026-03-16",
     "upcoming_dividend_amount": 0.01,
@@ -474547,7 +474782,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 1.15
       }
     ]
   },
@@ -474561,11 +474796,12 @@ var STOCKS_DATABASE = {
     "high_1m": 2.28,
     "low_1m": 2.18,
     "support_levels": [
-      1.82,
-      NaN
+      2.0,
+      2.09,
+      2.19
     ],
     "resistance_levels": [
-      NaN,
+      2.35,
       2.28
     ],
     "upcoming_xd": "2026-08-27",
@@ -475096,7 +475332,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.24
       }
     ]
   },
@@ -475110,12 +475346,12 @@ var STOCKS_DATABASE = {
     "high_1m": 3.02,
     "low_1m": 2.8,
     "support_levels": [
-      2.8,
-      NaN
+      2.8
     ],
     "resistance_levels": [
-      NaN,
-      4.08
+      3.38,
+      3.53,
+      3.7
     ],
     "upcoming_xd": "2024-03-06",
     "upcoming_dividend_amount": 0.09,
@@ -475645,7 +475881,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 2.9
       }
     ]
   },
@@ -475659,12 +475895,11 @@ var STOCKS_DATABASE = {
     "high_1m": 3.76,
     "low_1m": 3.6,
     "support_levels": [
-      3.37,
-      NaN
+      3.47,
+      3.65
     ],
     "resistance_levels": [
-      NaN,
-      3.9
+      3.88
     ],
     "upcoming_xd": "2026-05-07",
     "upcoming_dividend_amount": 0.3,
@@ -476186,7 +476421,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 3.72
       }
     ]
   },
@@ -476196,16 +476431,14 @@ var STOCKS_DATABASE = {
     "business_summary": "Wattanapat Hospital Trang Public Company Limited, together with its subsidiaries, provides medical services in Thailand. It operates orthopedic, neurosurgery, neurology, surgery, cardiology, internal medicine, obstetrics and gynecology, gastrointestinal and liver, pediatric, ophthalmology, ear nose and throat, dental, and skin and beauty, hyperbaric oxygen therapy, kidney clinic and hemodialysis, diabetes thyroid and endocrinology, physical therapy, and orthopedic clinics, as well as wellness, hyperbaric oxygen therapy, X-Ray and MRI, emergency, WPH emergency centers. The company was founded in 1957 and is headquartered in Trang, Thailand.",
     "current_price": 6.7,
     "pe_ratio": 13.67,
-    "dividend_yield": 1.08,
+    "dividend_yield": 1.09,
     "high_1m": 7.0,
     "low_1m": 5.84,
     "support_levels": [
-      5.38,
-      NaN
+      5.63
     ],
     "resistance_levels": [
-      NaN,
-      7.81
+      7.61
     ],
     "upcoming_xd": "2026-03-11",
     "upcoming_dividend_amount": 0.07,
@@ -476731,7 +476964,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 6.7
       }
     ]
   },
@@ -477269,12 +477502,12 @@ var STOCKS_DATABASE = {
     "high_1m": 0.05,
     "low_1m": 0.03,
     "support_levels": [
-      0.03,
-      NaN
+      0.03
     ],
     "resistance_levels": [
-      NaN,
-      0.18
+      0.06,
+      0.07,
+      0.09
     ],
     "upcoming_xd": "2012-03-13",
     "upcoming_dividend_amount": 2.64,
@@ -477788,7 +478021,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.04
       }
     ]
   },
@@ -477798,15 +478031,16 @@ var STOCKS_DATABASE = {
     "business_summary": "Exotic Food Public Company Limited manufactures and distributes various food products in Europe, the United States, and internationally. The company operates through two segments, Seasoning and Dipping Sauces and Cooking Paste. It offers dipping and cooking marinade sauces, salad and dressing oils, wok sauces, cooking pastes and essentials, herbs and spices, fruits and vegetables, heat and serve canned food and soup, noodles, stir fry and curry sauces, snacks, and Japanese and service range of products. The company offers its products under the Exotic Food, Thai Pride, and Coco-Loto brands. The company was founded in 1999 and is headquartered in Bangkok, Thailand.",
     "current_price": 21.65,
     "pe_ratio": 15.8,
-    "dividend_yield": 3.4,
+    "dividend_yield": 3.49,
     "high_1m": 23.2,
     "low_1m": 18.95,
     "support_levels": [
-      12.46,
-      NaN
+      13.33,
+      17.73,
+      18.5
     ],
     "resistance_levels": [
-      NaN,
+      22.73,
       23.2
     ],
     "upcoming_xd": "2026-08-24",
@@ -478337,7 +478571,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 21.65
       }
     ]
   },
@@ -478347,16 +478581,17 @@ var STOCKS_DATABASE = {
     "business_summary": "XSpring Capital Public Company Limited, together with its subsidiaries, engages in the investment and securities businesses in Thailand and internationally. It operates through five segments: Securities, Fund Asset Management, Digital Assets, Asset Management, and Investment and Other. The company offers securities brokerage, trading, borrowing, and lending, as well as debt securities trading; derivatives agents and warrants; foreign exchange; private fund; financial advisory; and underwriting. It also manages mutual, private, and provident funds; and operates as REIT manager, limited broker, dealer, and underwriter. In addition, the company acquires non-performing loans and non-performing assets; manages portfolio and assets; and operates as digital assets broker and dealer which provides initial coin offering portal, cryptocurrency, and digital token, as well as digital token advisory and fund raising and underwriting. Further, it offers consultancy services; and invests in real estate properties. The company was formerly known as Zmico Securities Public Company Limited and changed its name to XSpring Capital Public Company Limited in March 2021. XSpring Capital Public Company Limited was founded in 1974 and is headquartered in Bangkok, Thailand.",
     "current_price": 0.48,
     "pe_ratio": 16.0,
-    "dividend_yield": 2.13,
+    "dividend_yield": 2.08,
     "high_1m": 0.52,
     "low_1m": 0.47,
     "support_levels": [
-      0.37,
-      NaN
+      0.4,
+      0.44
     ],
     "resistance_levels": [
-      NaN,
-      0.58
+      0.48,
+      0.52,
+      0.55
     ],
     "upcoming_xd": "2026-03-16",
     "upcoming_dividend_amount": 0.01,
@@ -478886,7 +479121,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.48
       }
     ]
   },
@@ -478901,11 +479136,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.19,
     "support_levels": [
       0.19,
-      NaN
+      0.19
     ],
     "resistance_levels": [
-      NaN,
-      0.52
+      0.25,
+      0.27,
+      0.28
     ],
     "upcoming_xd": "2021-12-15",
     "upcoming_dividend_amount": 0.09,
@@ -479435,7 +479671,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.2
       }
     ]
   },
@@ -479447,14 +479683,15 @@ var STOCKS_DATABASE = {
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 0.16,
-    "low_1m": 0.12,
+    "low_1m": 0.11,
     "support_levels": [
-      0.12,
-      NaN
+      0.11,
+      0.11
     ],
     "resistance_levels": [
-      NaN,
-      0.36
+      0.18,
+      0.19,
+      0.2
     ],
     "upcoming_xd": "2023-05-03",
     "upcoming_dividend_amount": 0.07,
@@ -479984,7 +480221,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.12
       }
     ]
   },
@@ -479999,11 +480236,11 @@ var STOCKS_DATABASE = {
     "low_1m": 0.55,
     "support_levels": [
       0.53,
-      NaN
+      0.55
     ],
     "resistance_levels": [
-      NaN,
-      0.79
+      0.72,
+      0.75
     ],
     "upcoming_xd": "2026-03-04",
     "upcoming_dividend_amount": 0.03,
@@ -480509,7 +480746,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.58
       }
     ]
   },
@@ -480523,12 +480760,14 @@ var STOCKS_DATABASE = {
     "high_1m": 15.45,
     "low_1m": 14.4,
     "support_levels": [
-      11.84,
-      NaN
+      12.78,
+      13.68,
+      14.52
     ],
     "resistance_levels": [
-      NaN,
-      17.8
+      14.95,
+      16.0,
+      16.9
     ],
     "upcoming_xd": "2026-04-20",
     "upcoming_dividend_amount": 0.9,
@@ -481058,7 +481297,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 14.7
       }
     ]
   },
@@ -481073,11 +481312,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.69,
     "support_levels": [
       0.69,
-      NaN
+      0.81
     ],
     "resistance_levels": [
-      NaN,
-      2.0
+      1.59,
+      1.73,
+      1.86
     ],
     "upcoming_xd": "2012-02-24",
     "upcoming_dividend_amount": 0.08,
@@ -481579,7 +481819,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.85
       }
     ]
   },
@@ -481593,12 +481833,12 @@ var STOCKS_DATABASE = {
     "high_1m": 5.8,
     "low_1m": 5.4,
     "support_levels": [
-      5.05,
-      NaN
+      5.15,
+      5.39
     ],
     "resistance_levels": [
-      NaN,
-      6.23
+      5.64,
+      5.94
     ],
     "upcoming_xd": "2026-03-11",
     "upcoming_dividend_amount": 0.1,
@@ -482112,7 +482352,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 5.4
       }
     ]
   },
@@ -482127,11 +482367,12 @@ var STOCKS_DATABASE = {
     "low_1m": 0.75,
     "support_levels": [
       0.72,
-      NaN
+      0.74
     ],
     "resistance_levels": [
-      NaN,
-      1.3
+      0.9,
+      0.94,
+      0.96
     ],
     "upcoming_xd": "2021-08-25",
     "upcoming_dividend_amount": 0.13,
@@ -482641,7 +482882,7 @@ var STOCKS_DATABASE = {
       },
       {
         "date": "2026-12-18",
-        "close": NaN
+        "close": 0.78
       }
     ]
   }
