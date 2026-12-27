@@ -43318,7 +43318,7 @@
     "name": "Bluebik Group Public Company Limited",
     "business_summary": "Bluebik Group Public Company Limited is a service provider for software design and development, management strategic consulting, strategic project management, big data implementation and data analytics in Thailand and Laos. It operates through Management Consulting, Digital Excellence and Delivery, Strategic Project Management Office, and Big Data and Advanced Analytics segments. The company offers management consulting services; strategic project management office services, including business requirement gathering and design, change management strategy development, digital transformation roadmap, strategic vendor selection, and demand management services; and digital excellence and delivery services comprising enterprise architecture consulting and software development, automated QA and testing, software and microservice modernization, agile delivery, DevSecOps, cloud migration, multi-/hybrid-cloud implementation, and cloud optimization and managed services. It also provides big data and artificial intelligence services, such as data and AI strategy, data governance, data platform implementation, data lake/data warehouse implementation, data analytics/machine learning modeling, and data visualization services; and cybersecurity and digital trust services, including business-cybersecurity alignment and strategy, cybersecurity assessment, and security hardening and implementation, as well as cyber response, remediation, and forensic. In addition, it offers Dynamics 365 finance and supply chain, business and robotic process automation, and low-code platform implementation services; experience design services comprising user research and persona creation, user journey mapping, information architecture, wireframe and prototype, UI design, and usability test services; and SAP ERP advisory, implementation services, SAP S/4 HANA on-premises & cloud solutions, data extraction & transformation. The company was incorporated in 2013 and is based in Bangkok, Thailand.",
     "current_price": 19.9,
-    "pe_ratio": 10.53,
+    "pe_ratio": 10.93,
     "dividend_yield": 2.41,
     "high_1m": 20.65,
     "low_1m": 15.95,
@@ -56820,9 +56820,9 @@
       0.75,
       0.83
     ],
-    "upcoming_xd": "2027-01-25",
+    "upcoming_xd": "2027-01-26",
     "upcoming_dividend_amount": 0.06,
-    "upcoming_payment_date": "2027-02-09",
+    "upcoming_payment_date": "2027-02-10",
     "dividend_history": [
       {
         "date": "2025-05-26",
@@ -125836,9 +125836,9 @@
     "resistance_levels": [
       67.75
     ],
-    "upcoming_xd": "2027-01-25",
+    "upcoming_xd": "2027-01-26",
     "upcoming_dividend_amount": 2.55,
-    "upcoming_payment_date": "2027-02-09",
+    "upcoming_payment_date": "2027-02-10",
     "dividend_history": [
       {
         "date": "2025-04-22",
@@ -187072,7 +187072,7 @@
     "name": "KCE Electronics Public Company Limited",
     "business_summary": "KCE Electronics Public Company Limited together with its subsidiaries, manufactures and distributes electric printed circuit boards (PCBs) under the KCE trademark in America, Europe, and Asia. It operates in three segments: Manufacturing and Selling Prepreg and Laminate, Printed Circuit Board, and Chemical products. The company's PCBs are manufactured from copper clad laminates that are used in various applications, including automotive, industrial, computer, and telecom systems. It also manufactures and distributes prefix and laminate, printed circuit boards, and chemicals products, as well as involved in the rental out residences. In addition, the company operates a network of sales offices in Singapore, Mexico, Japan, Korea, China, and Thailand. The company was formerly known as Kuang Charoen Electronics Company Limited. KCE Electronics Public Company Limited was founded in 1982 and is based in Bangkok, Thailand.",
     "current_price": 60.75,
-    "pe_ratio": 63.95,
+    "pe_ratio": 64.63,
     "dividend_yield": 1.98,
     "high_1m": 61.0,
     "low_1m": 51.25,
@@ -227278,7 +227278,7 @@
     "name": "Micro Leasing Public Company Limited",
     "business_summary": "Micro Leasing Public Company Limited, together with its subsidiaries, provides hire-purchase financial services for trucks and motorcycles in Thailand. The company offers loans for second-hand trucks, such as six-wheel trucks, ten-wheel trucks, twelve-wheel trucks, tow trucks, trailers, and tractor trucks. It also provides liquidity enhancing loans or secured loans; refinancing loans; motorcycle leasing loan; truck registration loan; insurance broker; personal loan; and truck auction services. Micro Leasing Public Company Limited was founded in 1994 and is headquartered in Nakhon Pathom, Thailand.",
     "current_price": 1.06,
-    "pe_ratio": 10.6,
+    "pe_ratio": 8.83,
     "dividend_yield": 2.55,
     "high_1m": 1.24,
     "low_1m": 1.03,
@@ -274300,7 +274300,7 @@
     "business_summary": "Pico (Thailand) Public Company Limited, together with its subsidiaries, provides exhibition management and services in Thailand. The company operates through five segments: Exhibition Business, Event Marketing Business, Learning Center and Museum Business, Knowledge Communication Business, and Other Business. It is also involved in the event marketing and branding, and knowledge communication businesses, as well as production and distribution of digital content and media. In addition, the company engages in public relations activities, and the fabrication of booths in trade shows and exhibitions, as well as rental of related equipment. Further, it provides museum design and decoration services comprising various kinds of exhibition design and fabrication, and other related businesses. The company was founded in 1981 and is based in Bangkok, Thailand.",
     "current_price": 4.2,
     "pe_ratio": 46.67,
-    "dividend_yield": 1.19,
+    "dividend_yield": 0.0,
     "high_1m": 4.2,
     "low_1m": 4.2,
     "support_levels": [
@@ -336753,7 +336753,7 @@
     "symbol": "SEAGATE23",
     "name": "Seagate Technology Holdings plc",
     "business_summary": "Seagate Technology Holdings plc engages in providing data storage solutions in Singapore, the United States, the Netherlands, and internationally. The company offers External and internal hard drives; external and internal solid-state drives (SSDs); enterprise hard drives and SSDs; data storage systems; network attached storage (NAS) hard drives; video and analytics hard drives; and hyperscale and cloud solution. It offers its products for Healthcare, Media & Entertainment, Surveillance & Security, and telecommunication industry. The company sells its products primarily to original equipment manufacturers, distributors, and retailers. The company was founded in 1978 and is based in Singapore.",
-    "current_price": 4.2,
+    "current_price": 4.3,
     "pe_ratio": null,
     "dividend_yield": 0.69,
     "high_1m": 4.48,
@@ -363547,7 +363547,7 @@
     "symbol": "SP500US80",
     "name": "SP500US80_DR SP500US#KTB",
     "business_summary": "SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF is an exchange traded fund launched by State Street Global Advisors, Inc. The fund is managed by SSGA Funds Management, Inc. It invests in public equity markets of the United States. It invests in stocks of companies operating across diversified sectors. It invests in growth and value stocks of large-cap companies. It seeks to track the performance of the S&P 500 Index, by using representative sampling technique. SPDR Series Trust - State Street SPDR Portfolio S&P 500 ETF was formed on November 8, 2005 and is domiciled in the United States.",
-    "current_price": 2.96,
+    "current_price": 2.98,
     "pe_ratio": null,
     "dividend_yield": 0.0,
     "high_1m": 2.98,
@@ -371137,7 +371137,7 @@
     "name": "Sriracha Construction Public Company Limited",
     "business_summary": "Sriracha Construction Public Company Limited engages in the construction, rendering manpower, and maintenance service businesses in Thailand and internationally. It also offers outsourcing and outsourcing maintenance services. The company was formerly known as Sriracha Construction (1994) Co. Ltd and changed its name to Sriracha Construction Public Company Limited in December 2011. Sriracha Construction Public Company Limited was founded in 1994 and is headquartered in Chonburi, Thailand.",
     "current_price": 18.25,
-    "pe_ratio": 3.31,
+    "pe_ratio": 3.3,
     "dividend_yield": 21.92,
     "high_1m": 18.55,
     "low_1m": 16.6,
@@ -390299,9 +390299,9 @@
       0.57,
       0.54
     ],
-    "upcoming_xd": "2027-01-25",
+    "upcoming_xd": "2027-01-26",
     "upcoming_dividend_amount": 0.04,
-    "upcoming_payment_date": "2027-02-09",
+    "upcoming_payment_date": "2027-02-10",
     "dividend_history": [
       {
         "date": "2024-04-17",
@@ -409718,7 +409718,7 @@
     "name": "Tidlor Holdings Public Company Limited",
     "business_summary": "Tidlor Holdings Public Company Limited provides loans and insurance brokerage services in Thailand. The company offers vehicle title loans for motorcycles, cars, pickups trucks, and commercial trucks; and various insurance products, such as car, electric vehicle, personal accident, travel, home, accident, life, and health under the Shield Insurance Broker, Areegator, and heygoody brands. It also provides hire purchase for vehicles. Tidlor Holdings Public Company Limited was incorporated in 2006 and is based in Bangkok, Thailand.",
     "current_price": 15.8,
-    "pe_ratio": 8.32,
+    "pe_ratio": 8.06,
     "dividend_yield": 4.37,
     "high_1m": 17.45,
     "low_1m": 15.5,
@@ -441880,9 +441880,9 @@
       0.14,
       0.15
     ],
-    "upcoming_xd": "2027-01-25",
+    "upcoming_xd": "2027-01-26",
     "upcoming_dividend_amount": 0.01,
-    "upcoming_payment_date": "2027-02-09",
+    "upcoming_payment_date": "2027-02-10",
     "dividend_history": [
       {
         "date": "2023-05-03",
